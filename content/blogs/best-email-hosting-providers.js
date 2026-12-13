@@ -75,7 +75,7 @@ const EmailHostingContent = () => {
                 BL
               </div>
               <div className="ml-4">
-                <h3 className="font-bold text-gray-900">RankStack Email Hosting Analysis</h3>
+                <h3 className="font-bold text-gray-900">PeoNode Email Hosting Analysis</h3>
                 <p className="text-sm text-gray-600">6 Months of Testing • 100GB+ Email Testing • Security Audits</p>
               </div>
             </div>
@@ -988,7 +988,7 @@ const EmailHostingContent = () => {
             <p className="text-lg text-center opacity-90">
               "After 6 months of testing, Google Workspace delivers the best overall business email experience with perfect uptime and seamless integration. For budget-conscious businesses, Zoho Mail offers incredible value, while Proton Mail provides unmatched security. Remember: professional email isn't an expense - it's an investment that pays for itself through increased credibility and productivity."
             </p>
-            <p className="text-center mt-4 text-blue-200">— RankStack Email Hosting Analysis, January 2026</p>
+            <p className="text-center mt-4 text-blue-200">— PeoNode Email Hosting Analysis, January 2026</p>
           </div>
         </div>
 
@@ -1127,7 +1127,7 @@ const EmailHostingContent = () => {
 const emailHosting = {
   slug: "best-email-hosting-providers",
   title: "Best Email Hosting Providers for Business: Compare Key Features",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 25, 2026",
   description: "Comprehensive guide to the best email hosting providers for 2026. We tested 12 providers for 6 months. Compare Google Workspace, Microsoft 365, Zoho Mail, Proton Mail, Titan Email for business, security, and value.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1769670616/Email_hosting_mpjsmg.png",

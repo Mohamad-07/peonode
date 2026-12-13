@@ -375,6 +375,23 @@
   padding-bottom: 0.6rem;
 }
 
+/* ---------- Reading measure --------------------------------------------
+   Plain articles without layout wrappers otherwise run every paragraph and
+   heading the full container width (well past 100 characters per line).
+   Cap classless prose blocks to the site's standard measure while tables,
+   figures, cards and centered/grid/flex layouts keep their full width. */
+
+.blog-article
+  :is(p, h2, h3, h4, ul, ol, blockquote, hr)
+  :not([class])
+  :not(:where([class*="max-w-"]:not([class*="max-w-none"]) *))
+  :not(:where([class*="text-center"] *))
+  :not(:where([class*="items-center"] *))
+  :not(:where([class*="grid"] *))
+  :not(:where([class*="flex"] *)) {
+  max-width: 48rem;
+}
+
 /* ---------- Links & buttons ---------- */
 
 .blog-article :is(p, li, td) a:not([class*="bg-"]):not(.text-white) {

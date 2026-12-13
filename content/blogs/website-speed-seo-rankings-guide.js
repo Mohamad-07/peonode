@@ -652,7 +652,7 @@ const WebsiteSpeedSEORankingsContent = () => {
           <li><a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer">web.dev: Web Vitals and current Core Web Vitals thresholds</a></li>
           <li><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer">Google Search Central: Page experience in Search</a></li>
           <li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer">Google Search Central: SEO Starter Guide</a></li>
-          <li><Link href="/free-tools/image-compressor">RankStack image compressor</Link></li>
+          <li><Link href="/free-tools/image-compressor">PeoNode image compressor</Link></li>
         </ul>
 
         {/* CTA */}
@@ -660,7 +660,7 @@ const WebsiteSpeedSEORankingsContent = () => {
           heading="Ready to Turn Speed into Rankings?"
           offer="🚀 Get Our Free Site Speed Audit & Hosting Recommendation"
           buttonText="Get Free Speed Analysis"
-          buttonLink="https://rankstack.dev/speed-audit"
+          buttonLink="https://peonode.com/speed-audit"
         />
       </section>
     </main>
@@ -671,7 +671,7 @@ const WebsiteSpeedSEORankingsContent = () => {
 const websiteSpeedSEORankingsGuide = {
   slug: "website-speed-seo-rankings-guide",
   title: "How Website Speed Affects SEO: Core Web Vitals Guide",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 24, 2026",
   updatedDate: "November 12, 2026",
   type: "guide",

@@ -72,7 +72,7 @@ const FAQS = [
   {
     question: 'Will a VPN leak test expose my real IP?',
     answer:
-      'No. The WebRTC leak test only reports candidate addresses to you in this tab. It does not send them to RankStack or store them on a server.',
+      'No. The WebRTC leak test only reports candidate addresses to you in this tab. It does not send them to PeoNode or store them on a server.',
   },
   {
     question: 'Why do I see a timezone mismatch check result?',
@@ -200,7 +200,7 @@ function runWebRtcLeakCheck() {
     connection.onicecandidateerror = () => {};
 
     try {
-      connection.createDataChannel('rankstack-leak-check');
+      connection.createDataChannel('peonode-leak-check');
       connection
         .createOffer()
         .then((offer) => connection.setLocalDescription(offer))
@@ -402,7 +402,7 @@ export default function ProxyDetectorPage() {
     applicationCategory: 'NetworkApplication',
     description:
       'Run a proxy checker and VPN leak test for WebRTC leaks, timezone mismatch, IP-versus-GPS location, and anonymity signals in your browser.',
-    url: 'https://rankstack.dev/free-tools/proxy-detector',
+    url: 'https://peonode.com/free-tools/proxy-detector',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 

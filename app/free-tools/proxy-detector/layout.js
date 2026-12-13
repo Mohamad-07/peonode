@@ -16,7 +16,7 @@ export const metadata = createMetadata({
   ],
   image:
     "https://res.cloudinary.com/dpgspconw/image/upload/v1759154339/web-hosting-for-bloggers_cbnl6u.avif",
-  imageAlt: "RankStack proxy and location mismatch detector",
+  imageAlt: "PeoNode proxy and location mismatch detector",
 });
 
 export default function ProxyDetectorLayout({ children }) {

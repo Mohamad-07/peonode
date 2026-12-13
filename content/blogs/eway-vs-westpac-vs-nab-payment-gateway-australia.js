@@ -614,7 +614,7 @@ const EwayVsWestpacVsNabContent = () => (
 const article = {
   slug: "eway-vs-westpac-vs-nab-payment-gateway-australia",
   title: "eWAY vs Westpac vs NAB Payment Gateway: Which Is Best for Australian Stores? (2026)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-23",
   updatedDate: "2026-11-23",
   type: "Comparison",

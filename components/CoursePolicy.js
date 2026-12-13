@@ -13,7 +13,7 @@ const CoursePolicy = () => {
                                         Course Policy
                                     </span>
                                     <h1 className="text-4xl font-bold tracking-tight text-black sm:text-5xl md:text-6xl">
-                                        <span className="sm:text-6xl"></span> RankStack 
+                                        <span className="sm:text-6xl"></span> PeoNode 
                                         <span className="font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-pink-600"> offers
                                         </span>
                                         <br />
@@ -22,7 +22,7 @@ const CoursePolicy = () => {
                                 </div>
 
                                 <p className="text-gray-700">
-                                    At RankStack, we are committed to your success. Our courses are designed to provide you with the skills and knowledge needed to excel in your career.
+                                    At PeoNode, we are committed to your success. Our courses are designed to provide you with the skills and knowledge needed to excel in your career.
                                     If you do not achieve your desired results and are unable to earn within one month of completing the course, we will refund all your course fees, no questions asked.
                                     Our goal is to ensure that you have the best possible learning experience and the support you need to succeed.
                                 </p>

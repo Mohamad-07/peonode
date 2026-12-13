@@ -1,5 +1,5 @@
 # ==============================================================================
-# RankStack affiliate links — SINGLE SOURCE OF TRUTH
+# PeoNode affiliate links — SINGLE SOURCE OF TRUTH
 # ------------------------------------------------------------------------------
 # Edit ONLY this file to add, replace, or retire affiliate destinations.
 # After editing, run: npm run affiliates:sync

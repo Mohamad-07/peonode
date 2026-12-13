@@ -1,15 +1,16 @@
-# RankStack
+# PeoNode
 
-RankStack is an AI-powered developer utility platform for network diagnostics, asset optimization, hosting research, and technical SEO. The site combines free browser tools with practical guides and comparison content for developers, site owners, and SEO teams.
+PeoNode is a technology resources platform covering hosting research, domain and DNS guides, developer tutorials, technical SEO, and free online tools. The site combines browser-based utilities with practical guides and comparison content for developers, site owners, and SEO teams.
 
 ## Features
 
 - DNS propagation checker with global resolver coverage
 - IP checker and IP lookup tools
-- AI image compressor with JPG, PNG, and WebP support
+- Image compressor with JPG, PNG, and WebP support
 - AI hosting recommender quiz
 - Hosting reviews, comparisons, and deal pages
-- Technical SEO and programmable SEO content
+- Domain registration guides and comparisons
+- Developer tutorials and technical SEO content
 - English-only editorial content
 - Structured data, dynamic sitemap, and metadata-driven SEO
 
@@ -100,5 +101,21 @@ public/              Static assets, favicon set, and manifests
 
 ## Deployment
 
-The project is configured for Vercel. Add `TINYPNG_API_KEY` and `IPINFO_TOKEN` to the project environment variables before deploying. The canonical production domain is `https://rankstack.dev`.
-# rankstack
+The project builds for Vercel (`npm run build`). Add `TINYPNG_API_KEY` and
+`IPINFO_TOKEN` to the project environment variables before deploying. The canonical
+production domain is `https://peonode.com`.
+
+### Domain migration (rankstack.dev → peonode.com)
+
+All canonical URLs, Open Graph URLs, the sitemap, `robots.txt`, and JSON-LD are
+generated from `SITE_URL` in `lib/seo.js`. `middleware.js` issues a 301 from the
+old host to `https://peonode.com`, preserving the path and query string.
+
+Still required outside this repository:
+
+1. Point `rankstack.dev` at the same deployment (or configure the host-level 301
+   at the DNS/CDN provider) so old links keep resolving.
+2. Add `peonode.com` (and `www.peonode.com`, if used) to the hosting provider.
+3. Update the Google/Bing verification tokens in `app/layout.js`.
+4. Update the ads.txt service key in `next.config.mjs` if the ad network issues
+   one for the new domain.

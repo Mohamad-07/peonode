@@ -239,7 +239,7 @@ const InterserverToNetworkSolutionsContent = () => {
 const interserverDomainBlog = {
   slug: "point-interserver-domain-to-network-solutions",
   title: "How to Point Your InterServer Domain to Network Solutions (Beginner’s Guide)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "September 25, 2025",
   type: "tutorial", // tutorial, guide, case-study
   description:

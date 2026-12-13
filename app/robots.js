@@ -1,5 +1,7 @@
+import { SITE_URL } from "@/lib/seo";
+
 export default function robots() {
-  const baseUrl = 'https://rankstack.dev';
+  const baseUrl = SITE_URL;
 
   return {
     rules: [

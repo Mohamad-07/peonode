@@ -4,11 +4,11 @@ import ContactUs from "@/components/ContactUs";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "Contact RankStack",
+  title: "Contact PeoNode",
   description:
-    "Contact RankStack for support with developer tools, DNS and IP diagnostics, image compression, technical SEO, and hosting questions.",
+    "Contact PeoNode for support with our free tools, DNS and IP diagnostics, image compression, technical SEO, and hosting questions.",
   path: "/contact",
-  keywords: ["contact RankStack", "RankStack support", "technical SEO help"],
+  keywords: ["contact PeoNode", "PeoNode support", "technical SEO help"],
 });
 
 const ContactPage = () => {

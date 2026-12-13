@@ -517,7 +517,7 @@ const SquarePaymentGatewayAustraliaContent = () => (
 const article = {
   slug: "square-payment-gateway-australia",
   title: "Square Payment Gateway in Australia: Fees, Features and Setup Guide (2026)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-23",
   updatedDate: "2026-11-23",
   type: "Guide",

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="PeoNode">
+  <title>PeoNode</title>
+  <defs>
+    <linearGradient id="pnIcon" x1="0" y1="512" x2="512" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.5" stop-color="#6366F1" />
+      <stop offset="1" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#pnIcon)" />
+  <g stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" fill="none">
+    <path d="M256 178 L168 336" />
+    <path d="M256 178 L344 336" />
+    <path d="M168 336 L344 336" />
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="256" cy="178" r="44" />
+    <circle cx="168" cy="336" r="44" />
+    <circle cx="344" cy="336" r="44" />
+  </g>
+</svg>

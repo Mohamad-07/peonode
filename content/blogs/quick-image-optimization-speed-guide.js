@@ -483,7 +483,7 @@ const QuickImageOptimizationGuideContent = () => {
 const quickImageOptimizationGuide = {
   slug: "quick-image-optimization-speed-guide",
   title: "Fix Slow Website in 15 Minutes: Image Optimization Quick Win",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 24, 2026",
   type: "tutorial",
   description: "Learn how to inspect, resize, and compress website images, choose formats, preserve visual quality, and measure page performance after each change.",

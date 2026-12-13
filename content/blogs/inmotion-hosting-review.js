@@ -34,13 +34,13 @@ const ReviewJsonLd = () => {
     "headline": "InMotion Hosting Review: Enterprise Performance at Shared Hosting Prices",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2025-11-20",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
         "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1762351592/inmotion-hosting-banner_tsbnzr.avif"
@@ -70,7 +70,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/inmotion-hosting-review"
+      "@id": "https://peonode.com/blogs/inmotion-hosting-review"
     }
   };
 
@@ -614,7 +614,7 @@ const InMotionContent = () => {
 const inmotionReview = {
   slug: "inmotion-hosting-review",
   title: "InMotion Hosting Review: Read This Before You Choose SiteGround or Bluehost",
-  author: "RankStack",
+  author: "PeoNode",
   date: "November 10, 2025",
   description: "8-month enterprise testing reveals InMotion Hosting's shocking performance: sub-100ms TTFB, 99.99% uptime, and support that outclasses every competitor. Raw data included.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1762351592/inmotion-hosting-banner_tsbnzr.avif",

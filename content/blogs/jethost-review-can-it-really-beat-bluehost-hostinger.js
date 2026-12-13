@@ -14,7 +14,7 @@ const JetHostReviewContent = () => {
       <section className="relative w-full h-72 md:h-96 flex items-center justify-center  text-white">
         <img
           src="https://res.cloudinary.com/dpgspconw/image/upload/v1762264498/JetHost-banner_hwtxwt.avif"
-          alt="jetweb hosting review by RankStack cover"
+          alt="jetweb hosting review by PeoNode cover"
           className="absolute inset-0 w-full h-full object-fit: cover"
         />
 
@@ -388,7 +388,7 @@ const JetHostReviewContent = () => {
 const JetHostReview = {
   slug: "jethost-review-can-it-really-beat-bluehost-hostinger",
   title: "JetHost Review: Can It Really Beat Bluehost & Hostinger?",
-  author: "RankStack",
+  author: "PeoNode",
   date: "November 10, 2025",
   description:
     "Thinking about JetHost? Read our honest, experience-based review covering uptime, customer support, ease of use, and pricing.",

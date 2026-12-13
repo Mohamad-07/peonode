@@ -1,7 +1,7 @@
 # Affiliate Link Maintenance (single source of truth)
 
 This guide is for anyone who needs to add, replace, or update an affiliate
-destination on RankStack. You only need to edit **one** file:
+destination on PeoNode. You only need to edit **one** file:
 
 ```
 affiliatelinks.txt
@@ -231,7 +231,7 @@ the supplied variants above exist.
 
 ---
 
-## Automatic sync hooks and Cloudflare / OpenNext
+## Automatic sync hooks
 
 `package.json` runs the sync automatically for every real command:
 
@@ -239,24 +239,18 @@ the supplied variants above exist.
 | --- | --- | --- |
 | `npm run dev` | `predev` | Sync before local development starts. |
 | `npm run build` | `prebuild` | Sync before the production build. |
-| `npm run preview` | `prepreview` | Sync before the Cloudflare preview build. |
-| `npm run deploy` | `predeploy` | Sync before the Cloudflare deploy build. |
 
-`npm run affiliates:sync` itself is a plain Node script and needs no Cloudflare
+`npm run affiliates:sync` itself is a plain Node script with no external
 credentials.
 
-**If your Cloudflare pipeline bypasses npm lifecycle hooks** (for example it runs
-`npx opennextjs-cloudflare deploy`, `npx wrangler deploy`, or a dashboard build
-with a raw command), `predeploy` / `prebuild` will not fire. Add the sync as an
-explicit step before the OpenNext build:
+**If your deployment pipeline bypasses npm lifecycle hooks** (for example it runs
+a raw build command from a dashboard), `prebuild` will not fire. Add the sync as
+an explicit step before the build:
 
 ```
 npm run affiliates:sync
-npm run build          # or: npx opennextjs-cloudflare build
-npx opennextjs-cloudflare deploy
+npm run build
 ```
 
-For a Cloudflare dashboard build command, use `npm run build` (which triggers
-`prebuild`) or `npm run affiliates:sync && npm run build`. Always rebuild the
-`.open-next` output after editing `affiliatelinks.txt`; the OpenNext Cloudflare
-plugin remains unchanged and compatible — only the source data is regenerated.
+Always rebuild after editing `affiliatelinks.txt`; only the source data is
+regenerated — components and blog posts are never touched.

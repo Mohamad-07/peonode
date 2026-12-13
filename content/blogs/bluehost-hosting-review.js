@@ -59,13 +59,13 @@ const BlueHostReviewContent = () => {
             },
             "author": {
               "@type": "Person",
-              "name": "RankStack",
+              "name": "PeoNode",
               "jobTitle": "Web Hosting Expert",
               "description": "Independent hosting analyst with 3 years of testing experience"
             },
             "publisher": {
               "@type": "Organization",
-              "name": "RankStack",
+              "name": "PeoNode",
               "logo": {
                 "@type": "ImageObject",
                 "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1762348026/Untitled-design-_1__jj2e4n.avif"
@@ -75,7 +75,7 @@ const BlueHostReviewContent = () => {
             "dateModified": new Date().toISOString().slice(0, 10),
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://rankstack.dev/blogs/bluehost-review"
+              "@id": "https://peonode.com/blogs/bluehost-review"
             },
             "reviewAspect": ["Performance", "Pricing", "Features", "Support", "Ease of Use"],
             "positiveNotes": "Beginner-friendly, WordPress recommended, free domain first year",
@@ -159,7 +159,7 @@ const BlueHostReviewContent = () => {
                 BL
               </div>
               <div>
-                <div className="font-bold text-xl">RankStack Hosting Analysis</div>
+                <div className="font-bold text-xl">PeoNode Hosting Analysis</div>
                 <div className="text-gray-600">90 Days Real Testing • 15 WordPress Sites • 3.8M Websites Analyzed</div>
                 <div className="flex items-center mt-2">
                   <span className="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded mr-2">Hosting Expert</span>
@@ -2217,7 +2217,7 @@ const BlueHostReviewContent = () => {
 const BlueHostReview = {
   slug: "bluehost-review",
   title: "Bluehost Review: WordPress Hosting, Pricing, and Trade-offs",
-  author: "RankStack Hosting Experts",
+  author: "PeoNode Hosting Experts",
   date: "November 5, 2025",
   updatedDate: "November 5, 2025",
   description: "Review Bluehost's WordPress hosting features, current plan terms, and performance considerations. Compare renewal pricing, resources, backups, and support before choosing.",

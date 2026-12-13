@@ -514,7 +514,7 @@ const NmiPaymentGatewayAustraliaContent = () => (
 const article = {
   slug: "nmi-payment-gateway-australia",
   title: "NMI Payment Gateway in Australia: How the Partner Model Works (2026)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-23",
   updatedDate: "2026-11-23",
   type: "Guide",

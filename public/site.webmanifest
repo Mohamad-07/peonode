@@ -1,7 +1,7 @@
 {
-  "name": "RankStack",
-  "short_name": "RankStack",
-  "description": "AI-powered developer utilities, network diagnostics, and technical SEO tools.",
+  "name": "PeoNode",
+  "short_name": "PeoNode",
+  "description": "Technology resources, hosting reviews, tutorials, and free online tools.",
   "start_url": "/",
   "icons": [
     {

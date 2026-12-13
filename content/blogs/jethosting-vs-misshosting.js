@@ -329,7 +329,7 @@ const JetHostVsMissHostingContent = () => {
 const jetVsMissHosting = {
   slug: "jet-web-hosting-vs-misshosting",
   title: "JetHost vs MissHosting: Hosting Features and Pricing Compared",
-  author: "RankStack",
+  author: "PeoNode",
   date: "November 10, 2025",
   updatedDate: "2026-11-12",
   description:

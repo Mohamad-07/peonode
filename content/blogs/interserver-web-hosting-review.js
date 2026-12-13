@@ -31,13 +31,13 @@ const ReviewJsonLd = () => {
     "headline": "InterServer Review: Plans, Performance, and Trade-offs",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2025-10-02",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
         "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1759425714/interserver-review_mgxseq.avif"
@@ -67,7 +67,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/interserver-web-hosting-review"
+      "@id": "https://peonode.com/blogs/interserver-web-hosting-review"
     }
   };
 
@@ -366,7 +366,7 @@ const InterServerContent = () => {
 
         <p>
           The best deal is to lock in a two-year plan. You can also use our link with the code 
-          <strong> RankStack</strong> to get your <strong>first month for just one cent</strong>, 
+          <strong> PeoNode</strong> to get your <strong>first month for just one cent</strong>, 
           bringing the total for two years to around $57. You can deactivate the add-ons during 
           checkout to save even more cash.
         </p>
@@ -651,7 +651,7 @@ const InterServerContent = () => {
 const interServerReview = {
   slug: "interserver-web-hosting-review",
   title: "InterServer Review: Plans, Performance, and Trade-offs",
-  author: "RankStack",
+  author: "PeoNode",
   date: "October 2, 2025",
   description: "After 9 months of rigorous testing, discover if InterServer's $2.50/month hosting is worth it. Real performance data, speed tests vs Bluehost & Hostinger, and honest pros/cons.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1759425714/interserver-review_mgxseq.avif",

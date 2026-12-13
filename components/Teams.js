@@ -13,7 +13,7 @@ const Teams = () => {
       <div className="shell">
         <div className="mx-auto max-w-2xl text-center">
           <span className="eyebrow">Our team</span>
-          <h2 className="section-title mt-4">Meet the people behind RankStack</h2>
+          <h2 className="section-title mt-4">Meet the people behind PeoNode</h2>
           <p className="section-copy mt-4">
             A small team of developers, writers, and SEO specialists who test
             what we publish.
@@ -22,7 +22,7 @@ const Teams = () => {
 
         <div
           role="list"
-          aria-label="RankStack team members"
+          aria-label="PeoNode team members"
           className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
         >
           {visibleMembers.map((member) => (

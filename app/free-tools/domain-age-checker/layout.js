@@ -12,8 +12,8 @@ export const metadata = createMetadata({
     "domain creation date lookup",
     "how old is a domain",
   ],
-  image: "https://rankstack.dev/rankstack-logo.png",
-  imageAlt: "RankStack domain age checker",
+  image: "https://peonode.com/peonode-logo.png",
+  imageAlt: "PeoNode domain age checker",
 });
 
 export default function DomainAgeCheckerLayout({ children }) {

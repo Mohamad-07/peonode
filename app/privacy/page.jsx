@@ -7,9 +7,9 @@ import { createMetadata } from '@/lib/seo';
 export const metadata = createMetadata({
   title: 'Privacy Policy',
   description:
-    'Read the RankStack privacy policy to understand how we handle data for our developer utilities, network diagnostics, and SEO tools.',
+    'Read the PeoNode privacy policy to understand how we handle data when you use our website, free tools, and contact channels.',
   path: '/privacy',
-  keywords: ['RankStack privacy policy', 'data privacy', 'tool privacy'],
+  keywords: ['PeoNode privacy policy', 'data privacy', 'tool privacy'],
 });
 
 const Privacy = () => {
@@ -22,8 +22,8 @@ const Privacy = () => {
                   "@context": "https://schema.org",
                   "@type": "BreadcrumbList",
                   itemListElement: [
-                    { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-                    { "@type": "ListItem", position: 2, name: "Privacy", item: "https://rankstack.dev/privacy" },
+                    { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+                    { "@type": "ListItem", position: 2, name: "Privacy", item: "https://peonode.com/privacy" },
                   ],
                 }),
               }}
@@ -35,7 +35,7 @@ const Privacy = () => {
         <PageHero
           eyebrow="Legal"
           title="Privacy Policy"
-          description="How RankStack handles information when you use our website, tools, and contact channels."
+          description="How PeoNode handles information when you use our website, tools, and contact channels."
           breadcrumb={[
             { label: "Home", href: "/" },
             { label: "Privacy" },
@@ -46,7 +46,7 @@ const Privacy = () => {
           <div className="shell max-w-3xl prose-site">
 
                 <p >
-                    At <strong>RankStack</strong>, we are committed to providing high-quality web development, SEO, and digital marketing services designed to enhance your online presence and drive growth.
+                    At <strong>PeoNode</strong>, we publish technology resources, reviews, tutorials, and free online tools, and we are committed to handling the information you share with care.
                 </p>
 
                 <p >
@@ -54,7 +54,7 @@ const Privacy = () => {
                 </p>
 
                 <p >
-                    This privacy policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collected in RankStack. This policy is not applicable to any information collected offline or via channels other than this website.
+                    This privacy policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collected in PeoNode. This policy is not applicable to any information collected offline or via channels other than this website.
                 </p>
 
                 <hr className="my-4 border-gray-300" />
@@ -93,14 +93,14 @@ const Privacy = () => {
                     Log Files
                 </h3>
                 <p >
-                    RankStack follows a standard procedure for using log files. These files log visitors visit to websites. All hosting companies do this and are a part of hosting services’ analytics. The information collected by log files includes internet protocol (IP) addresses, browser type, Internet Service Provider (ISP), date and time stamp, referring and exit pages, and possibly the number of clicks. These are not linked to any information that is personally identifiable. The purpose of the information is for analysing trends, administering the site, tracking users movements on the website, and gathering demographic information.
+                    PeoNode follows a standard procedure for using log files. These files log visitors visit to websites. All hosting companies do this and are a part of hosting services’ analytics. The information collected by log files includes internet protocol (IP) addresses, browser type, Internet Service Provider (ISP), date and time stamp, referring and exit pages, and possibly the number of clicks. These are not linked to any information that is personally identifiable. The purpose of the information is for analysing trends, administering the site, tracking users movements on the website, and gathering demographic information.
                 </p>
 
                 <h3 >
                     Cookies and web beacons
                 </h3>
                 <p >
-                    Like any other website, RankStack uses “cookies”. These cookies are used to store information, including visitors preferences and the pages on the website that the visitor accessed or visited. The information is used to optimise the users experience by customising our web page content based on visitors browser type and/or other information.
+                    Like any other website, PeoNode uses “cookies”. These cookies are used to store information, including visitors preferences and the pages on the website that the visitor accessed or visited. The information is used to optimise the users experience by customising our web page content based on visitors browser type and/or other information.
                 </p>
 
                 <h3 >
@@ -117,7 +117,7 @@ const Privacy = () => {
                     Third-party privacy policies
                 </h3>
                 <p >
-                    RankStacks Privacy Policy does not apply to other advertisers or websites. Thus, we are advising you to consult the respective privacy policies of these third-party ad servers for more detailed information. It may include their practises and instructions about how to opt out of certain options.
+                    PeoNodes Privacy Policy does not apply to other advertisers or websites. Thus, we are advising you to consult the respective privacy policies of these third-party ad servers for more detailed information. It may include their practises and instructions about how to opt out of certain options.
                 </p>
                 <p >
                     You can choose to disable cookies through your individual browser options. For more detailed information about cookie management with specific web browsers, it can be found at the browsers’ respective websites.

@@ -9,7 +9,7 @@ import { modifiedDate, publishedDate, toIso } from "@/lib/blog-dates";
 export const metadata = createMetadata({
   title: "Hosting, SEO & Developer Blog",
   description:
-    "Read RankStack guides on web hosting, DNS, IP diagnostics, image optimization, technical SEO audits, and programmable SEO.",
+    "Read PeoNode guides on web hosting, DNS, IP diagnostics, image optimization, technical SEO audits, and programmable SEO.",
   path: "/blogs",
   keywords: [
     "hosting reviews",
@@ -52,9 +52,9 @@ const BlogsPage = () => {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Blog",
-            name: "RankStack Blog",
+            name: "PeoNode Blog",
             description:
-              "Hosting reviews, technical SEO guides, and practical developer tutorials from RankStack.",
+              "Hosting reviews, technical SEO guides, and practical developer tutorials from PeoNode.",
             url: siteUrl,
             blogPost: posts.slice(0, 12).map((blog) => ({
               "@type": "BlogPosting",
@@ -77,7 +77,7 @@ const BlogsPage = () => {
 
       <main>
         <PageHero
-          eyebrow="RankStack journal"
+          eyebrow="PeoNode journal"
           title="Hosting, SEO, and developer guides"
           description="Evidence-based reviews and practical tutorials to help you choose better infrastructure, fix technical issues, and grow organic traffic."
           breadcrumb={[

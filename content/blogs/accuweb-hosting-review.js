@@ -50,13 +50,13 @@ const ReviewJsonLd = () => {
     "headline": "AccuWeb Hosting Review: Features, Performance, and Pricing",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2024-12-10",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
         "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1759513309/accuweb-hosting-review-banner.avif"
@@ -86,7 +86,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/accuweb-hosting-review"
+      "@id": "https://peonode.com/blogs/accuweb-hosting-review"
     }
   };
 
@@ -922,10 +922,10 @@ const AccuWebHostingContent = () => {
       {/* Author Box */}
       <section className="max-w-4xl mx-auto px-5 md:px-0 py-6">
         <div className="flex items-center gap-4 bg-white border rounded-lg p-4 shadow-sm">
-          <img src="https://res.cloudinary.com/dpgspconw/image/upload/v1759154339/web-hosting-for-bloggers_cbnl6u.avif" alt="RankStack" className="w-16 h-16 rounded-md object-cover" />
+          <img src="https://res.cloudinary.com/dpgspconw/image/upload/v1759154339/web-hosting-for-bloggers_cbnl6u.avif" alt="PeoNode" className="w-16 h-16 rounded-md object-cover" />
           <div>
             <div className="text-sm text-gray-600">By</div>
-            <div className="text-base font-semibold">RankStack</div>
+            <div className="text-base font-semibold">PeoNode</div>
             <div className="text-sm text-gray-600 mt-1">Senior content writer, SEO expert, and hands-on hosting tester who runs long-term hosting tests to surface real-world performance.</div>
           </div>
         </div>
@@ -991,7 +991,7 @@ const AccuWebHostingContent = () => {
 const accuweb = {
   slug: "accuweb-hosting-review",
   title: "AccuWeb Hosting Review: Features, Performance, and Pricing",
-  author: "RankStack",
+  author: "PeoNode",
   date: "December 10, 2024",
   updatedDate: "2026-11-12",
   description: "Four months of hands-on AccuWeb Hosting tests: consistent speeds, 20+ data centers, multi-language support and same-rate renewal pricing, with a clear verdict.",

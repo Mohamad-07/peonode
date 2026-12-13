@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "@/public/rankstack-logo.png";
+import logo from "@/public/peonode-logo.png";
 
 const exploreLinks = [
   { label: "Web Hosting", href: "/hosting" },
@@ -67,11 +67,11 @@ const Footer = () => {
             <Link
               href="/"
               className="inline-flex rounded-xl bg-white px-3 py-2 shadow-sm"
-              aria-label="RankStack home"
+              aria-label="PeoNode home"
             >
               <Image
                 src={logo}
-                alt="RankStack"
+                alt="PeoNode"
                 className="h-8 w-auto"
                 width={640}
                 height={109}
@@ -79,14 +79,14 @@ const Footer = () => {
               />
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-400">
-              Practical developer utilities, network diagnostics, hosting research,
-              and technical SEO resources built for people who ship.
+              Technology resources, hosting research, free online tools, and
+              practical tutorials for people who build and grow online.
             </p>
             <a
-              href="mailto:hello@rankstack.dev"
+              href="mailto:hello@peonode.com"
               className="mt-5 inline-flex text-sm font-medium text-indigo-300 transition hover:text-white"
             >
-              hello@rankstack.dev
+              hello@peonode.com
             </a>
           </div>
 
@@ -128,7 +128,7 @@ const Footer = () => {
 
         <div className="mt-12 flex flex-col gap-5 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-slate-500 sm:text-sm">
-            © {new Date().getFullYear()} RankStack. All rights reserved.
+            © {new Date().getFullYear()} PeoNode. All rights reserved.
           </p>
 
           <div className="flex items-center gap-2">
@@ -138,7 +138,7 @@ const Footer = () => {
                 href={social.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`RankStack on ${social.label}`}
+                aria-label={`PeoNode on ${social.label}`}
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 transition hover:border-indigo-400/40 hover:bg-white/10 hover:text-white"
               >
                 <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4" aria-hidden="true">

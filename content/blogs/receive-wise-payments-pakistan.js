@@ -36,7 +36,7 @@ const WisePakistanContent = () => (
 
       <h2 className="text-2xl font-bold">If Wise details are not available to you</h2>
       <p>Ask the client which compliant payment methods their accounts-payable team supports, then compare a direct bank transfer with regulated freelancer payment providers that accept your real country of residence. Verify the provider's current Pakistan onboarding, withdrawal rails, fees, and identity requirements on its own website. Never route business proceeds through a friend or relative just to obtain foreign account details; the account owner, tax records, and payment purpose can then fail verification or create legal and reporting problems.</p>
-      <p>RankStack has not tested a Wise-to-Pakistan transfer for this guide, so we do not claim a live rate, processing time, or successful personal-account workaround. Wise features and country rules can change. Recheck the linked official help pages and your in-app account before acting.</p>
+      <p>PeoNode has not tested a Wise-to-Pakistan transfer for this guide, so we do not claim a live rate, processing time, or successful personal-account workaround. Wise features and country rules can change. Recheck the linked official help pages and your in-app account before acting.</p>
 
       <h2 className="text-2xl font-bold">Frequently asked questions</h2>
       <h3 className="text-xl font-semibold">Can a client send money from Wise to my Pakistani bank?</h3>
@@ -55,7 +55,7 @@ const WisePakistanContent = () => (
         </ul>
       </aside>
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. This is general information, not financial, tax, or legal advice. Provider terms and eligibility can change.</p>
-      <p className="text-base"><Link href="/contact" className="text-emerald-800 underline">Contact RankStack</Link> with corrections or source updates.</p>
+      <p className="text-base"><Link href="/contact" className="text-emerald-800 underline">Contact PeoNode</Link> with corrections or source updates.</p>
     </article>
   </main>
 );
@@ -63,7 +63,7 @@ const WisePakistanContent = () => (
 const article = {
   slug: "receive-wise-payments-pakistan",
   title: "How to Receive Wise Payments in Pakistan: Eligibility and Alternatives",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-12",
   updatedDate: "2026-11-12",
   type: "Guide",

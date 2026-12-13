@@ -14,7 +14,7 @@ import { getAffiliateUrl } from "@/lib/affiliates";
 export const metadata = createMetadata({
   title: "Domain Registration Offers & Promo Codes",
   description:
-    "Compare verified domain registration deals from Namecheap, Domain.com, Hostinger, and Name.com. Register your next domain for less with RankStack.",
+    "Compare verified domain registration deals from Namecheap, Domain.com, Hostinger, and Name.com. Register your next domain for less with PeoNode.",
   path: "/domain",
   keywords: [
     "domain registration",
@@ -69,8 +69,8 @@ const Domain = () => {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "Domain Partners", item: "https://rankstack.dev/domain" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "Domain Partners", item: "https://peonode.com/domain" },
             ],
           }),
         }}
@@ -89,7 +89,7 @@ const Domain = () => {
               name: card.buttonText,
               url: card.link,
               description:
-                "Domain registration offer and promo code available via RankStack partner links.",
+                "Domain registration offer and promo code available via PeoNode partner links.",
             })),
           }),
         }}

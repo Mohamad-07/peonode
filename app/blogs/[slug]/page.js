@@ -77,7 +77,7 @@ const buildJsonLd = (blog) => {
       url: SITE_URL,
       logo: {
         '@type': 'ImageObject',
-        url: `${SITE_URL}/rankstack-logo.png`,
+        url: `${SITE_URL}/peonode-logo.png`,
       },
     },
     datePublished: toIso(publishedDate(blog)),

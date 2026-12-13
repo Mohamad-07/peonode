@@ -778,7 +778,7 @@ const PaymentGatewayPakistanContent = () => (
 const article = {
   slug: "payment-gateway-in-pakistan",
   title: "Payment Gateway in Pakistan: A Complete Guide to Online Payment Solutions in 2026",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-22",
   updatedDate: "2026-11-22",
   type: "Guide",

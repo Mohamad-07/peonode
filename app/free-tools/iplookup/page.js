@@ -57,16 +57,16 @@ export default function IpLookup() {
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
     description:
-      "Find ISP, location, timezone, and network details for any public IP address with RankStack's free IP Lookup Tool.",
-    url: "https://rankstack.dev/free-tools/iplookup",
+      "Find ISP, location, timezone, and network details for any public IP address with PeoNode's free IP Lookup Tool.",
+    url: "https://peonode.com/free-tools/iplookup",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     publisher: {
       "@type": "Organization",
-      name: "RankStack",
-      url: "https://rankstack.dev",
+      name: "PeoNode",
+      url: "https://peonode.com",
       logo: {
         "@type": "ImageObject",
-        url: "https://rankstack.dev/rankstack-logo.png",
+        url: "https://peonode.com/peonode-logo.png",
       },
     },
   };
@@ -75,9 +75,9 @@ export default function IpLookup() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-      { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://rankstack.dev/free-tools" },
-      { "@type": "ListItem", position: 3, name: "IP Lookup", item: "https://rankstack.dev/free-tools/iplookup" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+      { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://peonode.com/free-tools" },
+      { "@type": "ListItem", position: 3, name: "IP Lookup", item: "https://peonode.com/free-tools/iplookup" },
     ],
   };
 
@@ -90,7 +90,7 @@ export default function IpLookup() {
         name: "What does the IP Lookup Tool do?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The IP Lookup Tool by RankStack lets you find the ISP, city, region, and timezone associated with any public IP address.",
+          text: "The IP Lookup Tool by PeoNode lets you find the ISP, city, region, and timezone associated with any public IP address.",
         },
       },
       {
@@ -103,10 +103,10 @@ export default function IpLookup() {
       },
       {
         "@type": "Question",
-        name: "Does RankStack track or store my IP searches?",
+        name: "Does PeoNode track or store my IP searches?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "RankStack does not use your IP lookups to build a personal profile. Standard server logs may be retained for security and abuse prevention.",
+          text: "PeoNode does not use your IP lookups to build a personal profile. Standard server logs may be retained for security and abuse prevention.",
         },
       },
     ],
@@ -175,7 +175,7 @@ export default function IpLookup() {
 
               <p className="mt-3 text-xs text-slate-500">
                 Examples: <code className="rounded bg-slate-100 px-1.5 py-0.5">8.8.8.8</code>{" "}
-                or <code className="rounded bg-slate-100 px-1.5 py-0.5">rankstack.dev</code>
+                or <code className="rounded bg-slate-100 px-1.5 py-0.5">peonode.dev</code>
               </p>
 
               {error ? (

@@ -173,7 +173,7 @@ export default function PrivacyAuditPage() {
     applicationCategory: 'PrivacyApplication',
     description:
       'Run a browser privacy test to see what your browser reveals, review your digital footprint, and check IP and location exposure.',
-    url: 'https://rankstack.dev/free-tools/privacy-audit',
+    url: 'https://peonode.com/free-tools/privacy-audit',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 

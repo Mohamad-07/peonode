@@ -497,7 +497,7 @@ echo "Cache warming complete!"`}
 const ultimateWebsiteCachingGuide = {
   slug: "ultimate-website-caching-guide-hosting",
   title: "Website Caching Guide: Browser, Server, and CDN Strategies",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 24, 2026",
   type: "tutorial",
   description: "Learn how browser, server, and CDN caching work, how to configure cache headers safely, and how to verify cache behavior without assuming a fixed speed improvement.",

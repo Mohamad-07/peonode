@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
-import logo from "@/public/rankstack-logo.png";
+import logo from "@/public/peonode-logo.png";
 
 const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
   useEffect(() => {
@@ -43,10 +43,10 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
         aria-label="Mobile navigation"
       >
         <div className="flex h-16 items-center justify-between border-b border-slate-100 px-5">
-          <Link href="/" onClick={onClose} aria-label="RankStack home">
+          <Link href="/" onClick={onClose} aria-label="PeoNode home">
             <Image
               src={logo}
-              alt="RankStack"
+              alt="PeoNode"
               className="h-8 w-auto"
               width={640}
               height={109}
@@ -115,7 +115,7 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
             Let&apos;s Connect
           </Link>
           <p className="mt-3 text-center text-xs text-slate-500">
-            hello@rankstack.dev
+            hello@peonode.com
           </p>
         </div>
       </motion.aside>

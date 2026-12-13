@@ -7,9 +7,9 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Portfolio",
   description:
-    "Explore RankStack projects spanning web development, technical SEO, performance optimization, and developer tooling.",
+    "Explore PeoNode projects spanning web development, technical SEO, performance optimization, and developer tooling.",
   path: "/portfolio",
-  keywords: ["RankStack portfolio", "web development projects", "SEO case studies"],
+  keywords: ["PeoNode portfolio", "web development projects", "SEO case studies"],
 });
 
 const Portfolio = () => {
@@ -22,8 +22,8 @@ const Portfolio = () => {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "Portfolio", item: "https://rankstack.dev/portfolio" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "Portfolio", item: "https://peonode.com/portfolio" },
             ],
           }),
         }}

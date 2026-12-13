@@ -36,7 +36,7 @@ import { getAffiliateUrl, getAffiliateVariantUrl } from "@/lib/affiliates";
 export const metadata = createMetadata({
   title: 'Best Web Hosting Providers & Reviews',
   description:
-    'Compare top web hosting providers by speed, uptime, support, and pricing. Read RankStack reviews of Bluehost, Hostinger, Scala Hosting, FastComet, and more.',
+    'Compare top web hosting providers by speed, uptime, support, and pricing. Read PeoNode reviews of Bluehost, Hostinger, Scala Hosting, FastComet, and more.',
   path: '/hosting',
   keywords: [
     'best web hosting',
@@ -103,7 +103,7 @@ const Hosting = () => {
     {
       title: "Top Web Hosting Providers",
       imageUrl: contentImage05,
-      content: "RankStack compares the best web hosting providers — Bluehost, Hostinger, Scala Hosting, and more. Find balanced performance, security, and pricing for your website needs.",
+      content: "PeoNode compares the best web hosting providers — Bluehost, Hostinger, Scala Hosting, and more. Find balanced performance, security, and pricing for your website needs.",
       btnText: "Visit Inmotion",
       btnLink: getAffiliateUrl("inmotion-hosting")
     },
@@ -153,8 +153,8 @@ const Hosting = () => {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "Web Hosting", item: "https://rankstack.dev/hosting" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "Web Hosting", item: "https://peonode.com/hosting" },
             ],
           }),
         }}

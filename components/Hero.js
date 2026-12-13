@@ -3,7 +3,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { SITE_TAGLINE, TARGET_KEYWORDS } from "@/lib/seo";
 
 const stats = [
-  { value: "7", label: "Free web tools" },
+  { value: "10", label: "Free web tools" },
   { value: "3", label: "Diagnostic engines" },
   { value: "100%", label: "Free to use" },
 ];
@@ -12,7 +12,7 @@ const HeroSection = () => {
   return (
     <section
       className="relative isolate overflow-hidden bg-slate-950"
-      aria-label="RankStack hero"
+      aria-label="PeoNode hero"
     >
       <div className="absolute inset-0 -z-10 bg-gradient-radial" />
       <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(148,163,184,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.06)_1px,transparent_1px)] bg-[length:64px_64px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_60%,transparent_100%)]" />
@@ -24,13 +24,13 @@ const HeroSection = () => {
         <div className="mx-auto max-w-4xl text-center">
           <div className="eyebrow-dark mx-auto">
             <span className="h-2 w-2 rounded-full bg-emerald-400" />
-            Diagnostics, optimization, and technical SEO in one stack
+            Reviews, comparisons, tutorials, and free tools in one place
           </div>
 
           <h1 className="mt-7 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-[3.75rem] lg:leading-[1.05]">
-            AI-powered developer utilities
+            Technology resources for
             <span className="mt-2 block text-gradient">
-              and a technical SEO engine
+              the modern web
             </span>
           </h1>
 
@@ -39,16 +39,16 @@ const HeroSection = () => {
           </p>
 
           <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-slate-400 sm:text-base">
-            Run a {TARGET_KEYWORDS[1]}, use an {TARGET_KEYWORDS[2]}, compress
-            assets with a free {TARGET_KEYWORDS[3]}, and turn every{" "}
-            {TARGET_KEYWORDS[4]} into a repeatable {TARGET_KEYWORDS[5]} workflow.
+            Compare web hosting, research domains, follow practical tutorials,
+            and run a {TARGET_KEYWORDS[1]}, an {TARGET_KEYWORDS[2]}, or a free{" "}
+            {TARGET_KEYWORDS[3]} &mdash; no signup, no paywall.
           </p>
 
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <Link
               href="/free-tools"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-indigo-50 sm:text-base"
-              aria-label="Explore RankStack free tools"
+              aria-label="Explore PeoNode free tools"
             >
               Explore free tools
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

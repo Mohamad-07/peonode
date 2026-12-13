@@ -1,16 +1,16 @@
 import { createMetadata } from '@/lib/seo';
 
 export const metadata = createMetadata({
-  title: 'AI-Powered Developer Utilities & Technical SEO',
+  title: 'Technology Resources, Hosting Reviews & Free Online Tools',
   description:
-    'RankStack brings free web tools, network diagnostics, hosting reviews, and programmable SEO resources together for developers and site owners.',
+    'PeoNode brings together hosting reviews, domain research, developer tutorials, technical SEO guides, and free online tools for site owners and developers.',
   path: '/',
   keywords: [
-    'developer utilities',
-    'network diagnostics',
-    'technical SEO',
-    'programmable SEO',
+    'technology resources',
     'web hosting reviews',
+    'free online tools',
+    'technical SEO',
+    'domain research',
   ],
 });
 

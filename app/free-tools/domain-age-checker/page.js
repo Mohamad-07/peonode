@@ -56,11 +56,11 @@ function getNextAnniversary(start, now) {
 const toolSchema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "RankStack Domain Age Checker",
+  name: "PeoNode Domain Age Checker",
   applicationCategory: "NetworkApplication",
   operatingSystem: "Any",
   description: "Calculate a domain's age from the registration event reported by its authoritative RDAP registry.",
-  url: "https://rankstack.dev/free-tools/domain-age-checker",
+  url: "https://peonode.com/free-tools/domain-age-checker",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
 };
 
@@ -68,9 +68,9 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev/" },
-    { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://rankstack.dev/free-tools" },
-    { "@type": "ListItem", position: 3, name: "Domain Age Checker", item: "https://rankstack.dev/free-tools/domain-age-checker" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com/" },
+    { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://peonode.com/free-tools" },
+    { "@type": "ListItem", position: 3, name: "Domain Age Checker", item: "https://peonode.com/free-tools/domain-age-checker" },
   ],
 };
 

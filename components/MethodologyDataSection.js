@@ -1,5 +1,6 @@
 import React from "react";
 import { Download, BarChart3, Clock, Cpu } from "lucide-react";
+import { SITE_URL } from "@/lib/seo";
 
 const encodeCSV = (s) => encodeURIComponent(s);
 
@@ -25,7 +26,7 @@ const MethodologyDataSection = ({
   }
 }) => {
   // Add credit to the CSV data
-  const csvWithCredit = `${rawCsv}\n\nData provided by RankStack - https://rankstack.dev`;
+  const csvWithCredit = `${rawCsv}\n\nData provided by PeoNode - ${SITE_URL}`;
 
   return (
     <section id="methodology" className="mt-8 bg-white p-4 rounded-lg shadow-sm border">
@@ -180,12 +181,12 @@ const MethodologyDataSection = ({
         <p className="text-xs text-blue-700 text-center">
           <strong>Data Source:</strong> All performance data collected and verified by{" "}
           <a 
-            href="https://rankstack.dev" 
+            href={SITE_URL} 
             className="underline hover:text-blue-900 font-medium"
             target="_blank"
             rel="noopener noreferrer"
           >
-            RankStack
+            PeoNode
           </a>
         </p>
       </div>

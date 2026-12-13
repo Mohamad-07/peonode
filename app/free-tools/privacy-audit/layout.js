@@ -14,7 +14,7 @@ export const metadata = createMetadata({
   ],
   image:
     "https://res.cloudinary.com/dpgspconw/image/upload/v1759154339/web-hosting-for-bloggers_cbnl6u.avif",
-  imageAlt: "RankStack web footprint and privacy exposure audit",
+  imageAlt: "PeoNode web footprint and privacy exposure audit",
 });
 
 export default function PrivacyAuditLayout({ children }) {

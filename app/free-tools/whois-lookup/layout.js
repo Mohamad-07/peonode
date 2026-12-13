@@ -13,8 +13,8 @@ export const metadata = createMetadata({
     "domain registrar lookup",
     "domain expiry checker",
   ],
-  image: "https://rankstack.dev/rankstack-logo.png",
-  imageAlt: "RankStack domain WHOIS lookup tool",
+  image: "https://peonode.com/peonode-logo.png",
+  imageAlt: "PeoNode domain WHOIS lookup tool",
 });
 
 export default function WhoisLookupLayout({ children }) {

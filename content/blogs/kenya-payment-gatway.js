@@ -891,7 +891,7 @@ const KenyaPaymentGatewayContent = () => (
 const article = {
   slug: "kenya-payment-gatway",
   title: "Kenya Payment Gateway Options for Small Business Website: African Market Guide (2026)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-22",
   updatedDate: "2026-11-22",
   type: "Guide",

@@ -23,7 +23,7 @@ const BlogCard = ({ blog, featured = false }) => {
       >
         <Image
           src={image}
-          alt={blog.title || "RankStack article cover"}
+          alt={blog.title || "PeoNode article cover"}
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="object-cover transition duration-500 group-hover:scale-105"
@@ -61,7 +61,7 @@ const BlogCard = ({ blog, featured = false }) => {
 
         <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
           <span className="text-xs font-medium text-slate-500">
-            By {blog.author || "RankStack Experts"}
+            By {blog.author || "PeoNode Experts"}
           </span>
           <Link
             href={`/blogs/${blog.slug}`}

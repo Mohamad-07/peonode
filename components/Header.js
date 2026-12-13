@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import dynamic from "next/dynamic";
 import { useState } from "react";
 import { Menu } from "lucide-react";
-import logo from "@/public/rankstack-logo.png";
+import logo from "@/public/peonode-logo.png";
 import NetworkToolsNav from "./NetworkToolsNav";
 import { NETWORK_TOOL_PATHS } from "@/lib/network-tools";
 
@@ -46,11 +46,11 @@ const Header = () => {
           <Link
             href="/"
             className="flex shrink-0 items-center rounded-lg focus-visible:ring-offset-4"
-            aria-label="RankStack home"
+            aria-label="PeoNode home"
           >
             <Image
               src={logo}
-              alt="RankStack"
+              alt="PeoNode"
               className="h-9 w-auto sm:h-10"
               width={640}
               height={109}

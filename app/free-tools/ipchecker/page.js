@@ -74,7 +74,7 @@ const FAQS = [
   {
     question: 'How does this IP address lookup work?',
     answer:
-      'Your browser performs the lookup directly over HTTPS. The response is displayed to you and cached only in this browser tab for fifteen minutes. RankStack servers never receive or log the lookup.',
+      'Your browser performs the lookup directly over HTTPS. The response is displayed to you and cached only in this browser tab for fifteen minutes. PeoNode servers never receive or log the lookup.',
   },
   {
     question: 'Why does the IP location differ from my real location?',
@@ -116,7 +116,7 @@ export default function IPCheckerPage() {
     applicationCategory: "NetworkApplication",
     browserRequirements: "Requires JavaScript. Compatible with all major browsers.",
     description: "Run a free IP address lookup to check my public IP, see IPv4 and IPv6 details, and review approximate location and network information.",
-    url: "https://rankstack.dev/free-tools/ipchecker/",
+    url: "https://peonode.com/free-tools/ipchecker/",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -124,11 +124,11 @@ export default function IPCheckerPage() {
     },
     publisher: {
       "@type": "Organization",
-      name: "RankStack",
-      url: "https://rankstack.dev",
+      name: "PeoNode",
+      url: "https://peonode.com",
       logo: {
         "@type": "ImageObject",
-        url: "https://rankstack.dev/rankstack-logo.png",
+        url: "https://peonode.com/peonode-logo.png",
       },
     },
     featureList: "Public IP detection, ISP Lookup, Geolocation finding, IPv4/IPv6 check",
@@ -157,19 +157,19 @@ export default function IPCheckerPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://rankstack.dev/",
+        item: "https://peonode.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Free Tools",
-        item: "https://rankstack.dev/free-tools",
+        item: "https://peonode.com/free-tools",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "What Is My IP",
-        item: "https://rankstack.dev/free-tools/ipchecker",
+        item: "https://peonode.com/free-tools/ipchecker",
       },
     ],
   };
@@ -568,7 +568,7 @@ export default function IPCheckerPage() {
             <div className="flex flex-col lg:flex-row items-center">
               <div className="lg:w-2/3 lg:pr-8 mb-6 lg:mb-0">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                  Built by RankStack Experts
+                  Built by PeoNode Experts
                 </h3>
                 <p className="text-gray-700 mb-4">
                   Our team of web hosting specialists, network engineers, and cybersecurity experts ensure every tool is:

@@ -8,6 +8,7 @@ import {
   SITE_NAME,
   SITE_TAGLINE,
   SITE_URL,
+  TWITTER_HANDLE,
 } from "@/lib/seo";
 
 const inter = Inter({
@@ -31,11 +32,12 @@ export const metadata = {
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "developer utilities",
-    "network diagnostics",
-    "technical SEO",
+    "technology resources",
     "web hosting reviews",
-    "free developer tools",
+    "free online tools",
+    "DNS propagation checker",
+    "IP lookup tool",
+    "technical SEO",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -62,8 +64,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    site: "@rankstack",
-    creator: "@rankstack",
+    site: TWITTER_HANDLE,
+    creator: TWITTER_HANDLE,
     title: SITE_TAGLINE,
     description: SITE_DESCRIPTION,
     images: [DEFAULT_OG_IMAGE],

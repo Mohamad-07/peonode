@@ -54,7 +54,7 @@ const VirtualCardsPakistanContent = () => (
         <li>Ask how chargebacks, refunds, failed authorizations, and unused balances are handled.</li>
         <li>Keep the original invoice, card statement, funding evidence, and any tax certificate for accounting.</li>
       </ol>
-      <p>For Meta ads, use the payment methods Meta actually offers in your business account and comply with the applicable advertising and payment terms. RankStack has not independently tested any named card against Meta, TikTok, or a SaaS provider, and issuer support can change without notice. We therefore do not rank a card as “guaranteed to work.”</p>
+      <p>For Meta ads, use the payment methods Meta actually offers in your business account and comply with the applicable advertising and payment terms. PeoNode has not independently tested any named card against Meta, TikTok, or a SaaS provider, and issuer support can change without notice. We therefore do not rank a card as “guaranteed to work.”</p>
 
       <h2 className="text-2xl font-bold">Frequently asked questions</h2>
       <h3 className="text-xl font-semibold">Is a virtual dollar card the same as a USD bank account?</h3>
@@ -73,7 +73,7 @@ const VirtualCardsPakistanContent = () => (
         </ul>
       </aside>
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. This is general information, not tax or financial advice. Confirm current terms with the card issuer and FBR.</p>
-      <p className="text-base"><Link href="/services" className="text-emerald-800 underline">See RankStack digital marketing services</Link> for help planning and tracking ad campaigns.</p>
+      <p className="text-base"><Link href="/services" className="text-emerald-800 underline">See PeoNode digital marketing services</Link> for help planning and tracking ad campaigns.</p>
     </article>
   </main>
 );
@@ -81,7 +81,7 @@ const VirtualCardsPakistanContent = () => (
 const article = {
   slug: "virtual-dollar-cards-pakistan",
   title: "Virtual Dollar Cards in Pakistan: Fees, Taxes, and Meta Ads Checks",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-12",
   updatedDate: "2026-11-12",
   type: "Guide",

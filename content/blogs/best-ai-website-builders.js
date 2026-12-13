@@ -156,28 +156,30 @@ const AiWebsiteBuildersContent = () => {
         Quick comparison: the 7 best AI website builders in 2026
       </h2>
 
-      <table>
-        <thead>
-          <tr>
-            <th>Platform</th>
-            <th>Starting price</th>
-            <th>Best for</th>
-            <th>AI features</th>
-            <th>Our score</th>
-          </tr>
-        </thead>
-        <tbody>
-          {comparisonRows.map((row) => (
-            <tr key={row.name}>
-              <td className="font-semibold text-slate-900">{row.name}</td>
-              <td>{row.price}</td>
-              <td>{row.bestFor}</td>
-              <td>{row.ai}</td>
-              <td>{row.score}</td>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>Starting price</th>
+              <th>Best for</th>
+              <th>AI features</th>
+              <th>Our score</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {comparisonRows.map((row) => (
+              <tr key={row.name}>
+                <td className="font-semibold text-slate-900">{row.name}</td>
+                <td>{row.price}</td>
+                <td>{row.bestFor}</td>
+                <td>{row.ai}</td>
+                <td>{row.score}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
       <p className="text-sm text-slate-500">
         Prices are standard monthly rates as of November 2026. Most builders
@@ -187,47 +189,49 @@ const AiWebsiteBuildersContent = () => {
 
       <h2 id="picks">Best AI website builder by use case</h2>
 
-      <table>
-        <thead>
-          <tr>
-            <th>If you want to build...</th>
-            <th>Use this</th>
-            <th>Why</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>A general business site</td>
-            <td className="font-semibold text-slate-900">Wix</td>
-            <td>Strong AI generation plus full manual editing afterward</td>
-          </tr>
-          <tr>
-            <td>An online store</td>
-            <td className="font-semibold text-slate-900">Shopify</td>
-            <td>AI aimed at products, inventory and conversion</td>
-          </tr>
-          <tr>
-            <td>A polished portfolio</td>
-            <td className="font-semibold text-slate-900">Squarespace</td>
-            <td>Best baseline design quality with almost no cleanup</td>
-          </tr>
-          <tr>
-            <td>A site on the tightest budget</td>
-            <td className="font-semibold text-slate-900">Hostinger</td>
-            <td>Builder plus hosting from ~$2.99/month</td>
-          </tr>
-          <tr>
-            <td>A WordPress site with AI onboarding</td>
-            <td className="font-semibold text-slate-900">Bluehost WonderSuite</td>
-            <td>Full WordPress ecosystem without manual setup</td>
-          </tr>
-          <tr>
-            <td>An MVP or prototype</td>
-            <td className="font-semibold text-slate-900">Lovable</td>
-            <td>Working product from a plain-English prompt, fast</td>
-          </tr>
-        </tbody>
-      </table>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>If you want to build...</th>
+              <th>Use this</th>
+              <th>Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A general business site</td>
+              <td className="font-semibold text-slate-900">Wix</td>
+              <td>Strong AI generation plus full manual editing afterward</td>
+            </tr>
+            <tr>
+              <td>An online store</td>
+              <td className="font-semibold text-slate-900">Shopify</td>
+              <td>AI aimed at products, inventory and conversion</td>
+            </tr>
+            <tr>
+              <td>A polished portfolio</td>
+              <td className="font-semibold text-slate-900">Squarespace</td>
+              <td>Best baseline design quality with almost no cleanup</td>
+            </tr>
+            <tr>
+              <td>A site on the tightest budget</td>
+              <td className="font-semibold text-slate-900">Hostinger</td>
+              <td>Builder plus hosting from ~$2.99/month</td>
+            </tr>
+            <tr>
+              <td>A WordPress site with AI onboarding</td>
+              <td className="font-semibold text-slate-900">Bluehost WonderSuite</td>
+              <td>Full WordPress ecosystem without manual setup</td>
+            </tr>
+            <tr>
+              <td>An MVP or prototype</td>
+              <td className="font-semibold text-slate-900">Lovable</td>
+              <td>Working product from a plain-English prompt, fast</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <h2 id="wix">1. Wix: best overall AI website builder</h2>
 
@@ -671,47 +675,49 @@ const AiWebsiteBuildersContent = () => {
         in a developer when the requirements do.
       </p>
 
-      <table>
-        <thead>
-          <tr>
-            <th>Factor</th>
-            <th>AI website builder</th>
-            <th>Professional developer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Timeline</td>
-            <td>Minutes to days</td>
-            <td>Weeks, scoped to the project</td>
-          </tr>
-          <tr>
-            <td>Typical budget</td>
-            <td>$0–$50/month</td>
-            <td>Scales with scope</td>
-          </tr>
-          <tr>
-            <td>Site types</td>
-            <td>Portfolios, blogs, basic stores, MVPs</td>
-            <td>Custom platforms and heavy interaction</td>
-          </tr>
-          <tr>
-            <td>Design control</td>
-            <td>Within the platform&apos;s system</td>
-            <td>Anything you can specify</td>
-          </tr>
-          <tr>
-            <td>Custom functionality</td>
-            <td>What the app store supports</td>
-            <td>Unlimited, including integrations</td>
-          </tr>
-          <tr>
-            <td>Ongoing updates</td>
-            <td>You manage them</td>
-            <td>Maintained or handed over</td>
-          </tr>
-        </tbody>
-      </table>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Factor</th>
+              <th>AI website builder</th>
+              <th>Professional developer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Timeline</td>
+              <td>Minutes to days</td>
+              <td>Weeks, scoped to the project</td>
+            </tr>
+            <tr>
+              <td>Typical budget</td>
+              <td>$0–$50/month</td>
+              <td>Scales with scope</td>
+            </tr>
+            <tr>
+              <td>Site types</td>
+              <td>Portfolios, blogs, basic stores, MVPs</td>
+              <td>Custom platforms and heavy interaction</td>
+            </tr>
+            <tr>
+              <td>Design control</td>
+              <td>Within the platform&apos;s system</td>
+              <td>Anything you can specify</td>
+            </tr>
+            <tr>
+              <td>Custom functionality</td>
+              <td>What the app store supports</td>
+              <td>Unlimited, including integrations</td>
+            </tr>
+            <tr>
+              <td>Ongoing updates</td>
+              <td>You manage them</td>
+              <td>Maintained or handed over</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <p>
         The pragmatic pattern in 2026: launch with an AI builder, validate the
@@ -896,7 +902,7 @@ const AiWebsiteBuildersContent = () => {
 const bestAiWebsiteBuilders = {
   slug: "best-ai-website-builders",
   title: "Best AI Website Builders in 2026: 7 Picks Compared",
-  author: "RankStack",
+  author: "PeoNode",
   date: "November 15, 2026",
   readingTime: "10 min read",
   type: "Listicle",

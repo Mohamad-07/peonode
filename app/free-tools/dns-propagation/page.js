@@ -229,12 +229,12 @@ export default function DNSPropagationPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebApplication",
-            name: "RankStack DNS Propagation Checker",
+            name: "PeoNode DNS Propagation Checker",
             applicationCategory: "NetworkApplication",
             operatingSystem: "Any",
             description:
               "Check how a domain's DNS records resolve across major public resolvers around the world.",
-            url: "https://rankstack.dev/free-tools/dns-propagation",
+            url: "https://peonode.com/free-tools/dns-propagation",
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           }),
         }}
@@ -246,9 +246,9 @@ export default function DNSPropagationPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://rankstack.dev/free-tools" },
-              { "@type": "ListItem", position: 3, name: "DNS Propagation", item: "https://rankstack.dev/free-tools/dns-propagation" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://peonode.com/free-tools" },
+              { "@type": "ListItem", position: 3, name: "DNS Propagation", item: "https://peonode.com/free-tools/dns-propagation" },
             ],
           }),
         }}

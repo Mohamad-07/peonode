@@ -4,7 +4,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import QuickSummary from "@/components/QuickSummary";
 import Toc from "@/components/Toc";
 
-const SITE_URL = "https://rankstack.dev";
+const SITE_URL = "https://peonode.com";
 
 const ExternalLink = ({ href, children }) => (
   <a
@@ -956,7 +956,7 @@ const BestPaymentGatewaysAustraliaContent = () => (
 const article = {
   slug: "best-payment-gateways-australia",
   title: "Best Payment Gateways in Australia (2026 Fee & Feature Comparison)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-23",
   updatedDate: "2026-11-23",
   type: "Comparison",

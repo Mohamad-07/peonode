@@ -11,7 +11,7 @@ export default function AuthorBox() {
       <figure className="shrink-0">
         <Image
           src="https://res.cloudinary.com/dpgspconw/image/upload/v1759154339/web-hosting-for-bloggers_cbnl6u.avif"
-          alt="RankStack editorial team"
+          alt="PeoNode editorial team"
           width={80}
           height={80}
           className="h-20 w-20 rounded-xl object-cover"
@@ -21,16 +21,16 @@ export default function AuthorBox() {
 
       <figcaption className="flex-1">
         <meta itemProp="jobTitle" content="Hosting and SEO Research Team" />
-        <meta itemProp="url" content="https://rankstack.dev/about" />
+        <meta itemProp="url" content="https://peonode.com/about" />
 
         <p className="text-xs font-semibold uppercase tracking-wide text-indigo-600">
           Written by
         </p>
         <h3 className="mt-1 text-lg font-semibold text-slate-950" itemProp="name">
-          RankStack
+          PeoNode
         </h3>
         <p className="mt-2 text-sm leading-relaxed text-slate-600" itemProp="description">
-          The RankStack editorial team tests hosting, SEO, and performance tools
+          The PeoNode editorial team tests hosting, SEO, and performance tools
           hands-on so recommendations reflect real-world results.
         </p>
 
@@ -54,7 +54,7 @@ export default function AuthorBox() {
             LinkedIn
           </a>
           <Link href="/about" className="text-slate-600 hover:text-slate-950">
-            About RankStack
+            About PeoNode
           </Link>
         </div>
       </figcaption>

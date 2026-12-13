@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Courses",
   description:
-    "Build practical skills in technical SEO, hosting, DNS, image optimization, and developer tooling with RankStack courses.",
+    "Build practical skills in technical SEO, hosting, DNS, image optimization, and developer tooling with PeoNode courses.",
   path: "/courses",
   keywords: [
     "SEO courses",

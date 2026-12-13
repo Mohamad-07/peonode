@@ -13,7 +13,7 @@ const faqData = [
     id: 2,
     question: "Is this IP lookup tool free?",
     answer:
-      "Yes. RankStack's IP lookup tool is free to use, requires no account, and has no daily lookup limit.",
+      "Yes. PeoNode's IP lookup tool is free to use, requires no account, and has no daily lookup limit.",
   },
   {
     id: 3,

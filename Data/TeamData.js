@@ -12,7 +12,7 @@ import batoolImg from '@/public/batool.webp'
 export const teamMembers = [
     {
         name: 'Luqman Pervez',
-        role: 'CEO RankStack',
+        role: 'CEO PeoNode',
         description: 'Directs vision and aligns team goals.',
         imageUrl: imgLuqman,
         socialLinks: {

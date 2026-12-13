@@ -82,13 +82,13 @@ export default function AIHostingRecommenderPage() {
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
     description:
-      "Free hosting recommender by RankStack that helps you shortlist web hosting providers based on budget, traffic, and project goals.",
-    url: "https://rankstack.dev/free-tools/hosting-recommender",
+      "Free hosting recommender by PeoNode that helps you shortlist web hosting providers based on budget, traffic, and project goals.",
+    url: "https://peonode.com/free-tools/hosting-recommender",
     creator: {
       "@type": "Organization",
-      name: "RankStack",
-      url: "https://rankstack.dev",
-      logo: "https://rankstack.dev/rankstack-logo.png",
+      name: "PeoNode",
+      url: "https://peonode.com",
+      logo: "https://peonode.com/peonode-logo.png",
     },
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     featureList: [
@@ -112,9 +112,9 @@ export default function AIHostingRecommenderPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://rankstack.dev/free-tools" },
-              { "@type": "ListItem", position: 3, name: "Hosting Recommender", item: "https://rankstack.dev/free-tools/hosting-recommender" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://peonode.com/free-tools" },
+              { "@type": "ListItem", position: 3, name: "Hosting Recommender", item: "https://peonode.com/free-tools/hosting-recommender" },
             ],
           }),
         }}

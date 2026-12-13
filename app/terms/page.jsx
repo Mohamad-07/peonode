@@ -7,9 +7,9 @@ import { createMetadata } from '@/lib/seo'
 export const metadata = createMetadata({
   title: 'Terms and Conditions',
   description:
-    'Review the RankStack terms and conditions for using our developer utilities, diagnostics tools, SEO resources, and website content.',
+    'Review the PeoNode terms and conditions for using our website, free online tools, reviews, tutorials, and website content.',
   path: '/terms',
-  keywords: ['RankStack terms', 'website terms', 'tool terms of service'],
+  keywords: ['PeoNode terms', 'website terms', 'tool terms of service'],
 })
 
 const TermsCondition = () => {
@@ -22,8 +22,8 @@ const TermsCondition = () => {
                   "@context": "https://schema.org",
                   "@type": "BreadcrumbList",
                   itemListElement: [
-                    { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-                    { "@type": "ListItem", position: 2, name: "Terms", item: "https://rankstack.dev/terms" },
+                    { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+                    { "@type": "ListItem", position: 2, name: "Terms", item: "https://peonode.com/terms" },
                   ],
                 }),
               }}
@@ -35,7 +35,7 @@ const TermsCondition = () => {
         <PageHero
           eyebrow="Legal"
           title="Terms and Conditions"
-          description="The rules for using RankStack, including our tools, content, and third-party links."
+          description="The rules for using PeoNode, including our tools, content, and third-party links."
           breadcrumb={[
             { label: "Home", href: "/" },
             { label: "Terms" },
@@ -44,11 +44,11 @@ const TermsCondition = () => {
 
         <section className="section bg-white">
           <div className="shell max-w-3xl prose-site">
-                <small >Welcome to RankStack!</small>
+                <small >Welcome to PeoNode!</small>
 
                 <p >
-                    These terms and conditions outline the rules and regulations for the use of RankStack’s Website, located at https://rankstack.dev.
-                    <br /> <br /> By accessing this website we assume you accept these terms and conditions. Do not continue to use rankstack.dev if you do not agree to take all of the terms and conditions stated on this page.
+                    These terms and conditions outline the rules and regulations for the use of PeoNode’s Website, located at https://peonode.com.
+                    <br /> <br /> By accessing this website we assume you accept these terms and conditions. Do not continue to use peonode.dev if you do not agree to take all of the terms and conditions stated on this page.
                 </p>
 
                 <p >
@@ -59,7 +59,7 @@ const TermsCondition = () => {
                     Cookies:
                 </h3>
                 <p >
-                    We employ the use of cookies. By accessing rankstack.dev, you agree to use cookies in agreement with the RankStack’s Privacy Policy.
+                    We employ the use of cookies. By accessing peonode.dev, you agree to use cookies in agreement with the PeoNode’s Privacy Policy.
                 </p>
                 <p >
                     Most interactive websites use cookies to let us retrieve the user’s details for each visit. Cookies are used by our website to enable the functionality of certain areas to make it easier for people visiting our website. Some of our affiliate/advertising partners may also use cookies.
@@ -69,7 +69,7 @@ const TermsCondition = () => {
                     License:
                 </h3>
                 <p >
-                    Unless otherwise stated, RankStack and/or its licensors own the intellectual property rights for all material on rankstack.dev. All intellectual property rights are reserved. You may access this from rankstack.dev for your personal use subject to restrictions set in these terms and conditions.
+                    Unless otherwise stated, PeoNode and/or its licensors own the intellectual property rights for all material on peonode.dev. All intellectual property rights are reserved. You may access this from peonode.dev for your personal use subject to restrictions set in these terms and conditions.
                 </p>
 
                 <p >
@@ -77,17 +77,17 @@ const TermsCondition = () => {
                 </p>
 
                 <ul>
-                    <li>Republish material from rankstack.dev.</li>
-                    <li>Sell, rent or sub-license material from rankstack.dev.</li>
-                    <li>Reproduce, duplicate or copy material from rankstack.dev.</li>
-                    <li>Redistribute content from rankstack.dev.</li>
+                    <li>Republish material from peonode.dev.</li>
+                    <li>Sell, rent or sub-license material from peonode.dev.</li>
+                    <li>Reproduce, duplicate or copy material from peonode.dev.</li>
+                    <li>Redistribute content from peonode.dev.</li>
                 </ul>
                 <p >
-                    Parts of this website offer an opportunity for users to post and exchange opinions and information in certain areas of the website. RankStack does not filter, edit, publish or review Comments before their presence on the website. Comments do not reflect the views and opinions of RankStack, its agents and/or affiliates. Comments reflect the views and opinions of the person who posts their views and opinions. To the extent permitted by applicable laws, RankStack shall not be liable for the Comments or any liability, damages or expenses caused and/or suffered as a result of any use of and/or posting of and/or appearance of the Comments on this website.
+                    Parts of this website offer an opportunity for users to post and exchange opinions and information in certain areas of the website. PeoNode does not filter, edit, publish or review Comments before their presence on the website. Comments do not reflect the views and opinions of PeoNode, its agents and/or affiliates. Comments reflect the views and opinions of the person who posts their views and opinions. To the extent permitted by applicable laws, PeoNode shall not be liable for the Comments or any liability, damages or expenses caused and/or suffered as a result of any use of and/or posting of and/or appearance of the Comments on this website.
                 </p>
 
                 <p >
-                    RankStack reserves the right to monitor all Comments and to remove any Comments that can be considered inappropriate, offensive or cause a breach of these Terms and Conditions.
+                    PeoNode reserves the right to monitor all Comments and to remove any Comments that can be considered inappropriate, offensive or cause a breach of these Terms and Conditions.
                 </p>
                 <p >
                     You warrant and represent that:
@@ -98,7 +98,7 @@ const TermsCondition = () => {
                     <li>The Comments do not invade any intellectual property right, including without limitation copyright, patent or trademark of any third party;</li>
                     <li>The Comments do not contain any defamatory, libelous, offensive, indecent or otherwise unlawful material which is an invasion of privacy;</li>
                     <li>The Comments will not be used to solicit or promote business or custom or present commercial activities or unlawful activity;</li>
-                    <li>You hereby grant RankStack a non-exclusive license to use, reproduce, edit and authorize others to use, reproduce and edit any of your Comments in any form, format or media.</li>
+                    <li>You hereby grant PeoNode a non-exclusive license to use, reproduce, edit and authorize others to use, reproduce and edit any of your Comments in any form, format or media.</li>
                 </ul>
                 <h3 >
                     Hyperlinking to our Content:
@@ -126,13 +126,13 @@ const TermsCondition = () => {
                     <li>Internet portals;</li>
                     <li>Accounting, law, and consulting firms; and</li>
                     <li>Educational institutions and trade associations.</li>
-                    <li>We will approve link requests from these organizations if we decide that: (a) the link would not make us look unfavorably to ourselves or our accredited businesses; (b) the organization does not have any negative records with us; (c) the benefit to us from the visibility of the hyperlink compensates the absence of RankStack; and (d) the link is in the context of general resource information.</li>
+                    <li>We will approve link requests from these organizations if we decide that: (a) the link would not make us look unfavorably to ourselves or our accredited businesses; (b) the organization does not have any negative records with us; (c) the benefit to us from the visibility of the hyperlink compensates the absence of PeoNode; and (d) the link is in the context of general resource information.</li>
                 </ul>
                 <p >
                     These organizations may link to our home page so long as the link: (a) is not in any way deceptive; (b) does not falsely imply sponsorship, endorsement or approval of the linking party and its products or services; and (c) fits within the context of the linking party’s site.
                 </p>
                 <p >
-                    If you are one of the organizations listed in paragraph 2 above and are interested in linking to our website, you must inform us by sending an e-mail to RankStack. Please include your name, your organization name, and contact information as well as the URL of your site, a list of any URLs from which you intend to link to our Website, and a list of the URLs on our site to which you would like to link. Wait 2-3 weeks for a response.
+                    If you are one of the organizations listed in paragraph 2 above and are interested in linking to our website, you must inform us by sending an e-mail to PeoNode. Please include your name, your organization name, and contact information as well as the URL of your site, a list of any URLs from which you intend to link to our Website, and a list of the URLs on our site to which you would like to link. Wait 2-3 weeks for a response.
                 </p>
                 <p >
                     Approved organizations may hyperlink to our Website as follows:
@@ -141,7 +141,7 @@ const TermsCondition = () => {
                     <li>By use of our corporate name; or</li>
                     <li>By use of the uniform resource locator being linked to; or</li>
                     <li>By use of any other description of our Website being linked to that makes sense within the context and format of content on the linking party’s site.</li>
-                    <li>No use of RankStack’s logo or other artwork will be allowed for linking absent a trademark license agreement.</li>
+                    <li>No use of PeoNode’s logo or other artwork will be allowed for linking absent a trademark license agreement.</li>
                 </ul>
                 <h3 >
                     iFrames:

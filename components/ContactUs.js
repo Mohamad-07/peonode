@@ -12,8 +12,8 @@ const contactDetails = [
   {
     icon: Mail,
     label: "Email",
-    value: "hello@rankstack.dev",
-    href: "mailto:hello@rankstack.dev",
+    value: "hello@peonode.com",
+    href: "mailto:hello@peonode.com",
   },
   {
     icon: Phone,
@@ -35,7 +35,7 @@ const ContactUs = () => {
 
     const subject = encodeURIComponent(`Website enquiry from ${name}`);
     const body = encodeURIComponent(`${message}\n\nFrom: ${name}\nEmail: ${email}`);
-    window.location.href = `mailto:hello@rankstack.dev?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:hello@peonode.com?subject=${subject}&body=${body}`;
     setStatus("Opening your email app…");
   };
 
@@ -60,7 +60,7 @@ const ContactUs = () => {
                   height="100%"
                   className="absolute inset-0"
                   frameBorder="0"
-                  title="RankStack office location"
+                  title="PeoNode office location"
                   marginHeight="0"
                   marginWidth="0"
                   scrolling="no"

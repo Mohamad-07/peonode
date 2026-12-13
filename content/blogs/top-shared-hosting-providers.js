@@ -76,7 +76,7 @@ const SharedHostingContent = () => {
                 BL
               </div>
               <div className="ml-4">
-                <h3 className="font-bold text-gray-900">RankStack Shared Hosting Analysis</h3>
+                <h3 className="font-bold text-gray-900">PeoNode Shared Hosting Analysis</h3>
                 <p className="text-sm text-gray-600">7 Months of Testing • 300+ Performance Tests • Real Websites</p>
               </div>
             </div>
@@ -1095,7 +1095,7 @@ const SharedHostingContent = () => {
             <p className="text-lg text-center opacity-90">
               "After 7 months of testing, Bluehost delivers the best all-around shared hosting experience for most users. For those on a tight budget, Hostinger offers incredible value, while A2 Hosting provides unmatched speed. Remember: shared hosting supports 90% of websites perfectly - don't overpay for VPS until you actually need it."
             </p>
-            <p className="text-center mt-4 text-blue-200">— RankStack Shared Hosting Analysis, January 2026</p>
+            <p className="text-center mt-4 text-blue-200">— PeoNode Shared Hosting Analysis, January 2026</p>
           </div>
         </div>
 
@@ -1234,7 +1234,7 @@ const SharedHostingContent = () => {
 const sharedHosting = {
   slug: "top-shared-hosting-providers",
   title: "Best Shared Hosting Providers: Compare Plans and Features",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 25, 2026",
   description: "Compare shared hosting providers by plan resources, renewal pricing, backups, support, and use case. Check current provider terms before choosing a plan.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1769670605/shared_hosting_vm9lof.png",

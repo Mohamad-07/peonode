@@ -34,13 +34,13 @@ const ReviewJsonLd = () => {
     "headline": "GreenGeeks Review: Eco-Friendly Hosting That Outperforms Traditional Providers",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2025-12-20",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
         "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1765125851/greengeek_web_hosting_review_bnacry.jpg"
@@ -70,7 +70,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/greengeeks-review"
+      "@id": "https://peonode.com/blogs/greengeeks-review"
     }
   };
 
@@ -974,7 +974,7 @@ const GreenGeeksContent = () => {
 const greengeeksReview = {
   slug: "greengeeks-review",
   title: "GreenGeeks Review: Eco-Friendly Hosting Features and Trade-offs",
-  author: "RankStack",
+  author: "PeoNode",
   date: "December 20, 2025",
   updatedDate: "2026-11-12",
   description: "Honest GreenGeeks review for 2026: nine months of speed, uptime and pricing tests on its 300% carbon-neutral hosting, plus pros, cons and who it suits.",

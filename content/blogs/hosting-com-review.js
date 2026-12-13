@@ -14,6 +14,7 @@ const HostingDotComReviewContent = () => {
         <img
           src="https://res.cloudinary.com/dpgspconw/image/upload/v1769324293/14_m4wahy.png"
           alt="hosting.com review cover image showing hosting services and performance metrics"
+          className="w-full h-auto"
         />
       </section>
 
@@ -26,7 +27,7 @@ const HostingDotComReviewContent = () => {
                 BL
               </div>
               <div className="ml-4">
-                <h3 className="font-bold text-gray-900">RankStack Expert Review</h3>
+                <h3 className="font-bold text-gray-900">PeoNode Expert Review</h3>
                 <p className="text-sm text-gray-600">6 Months of Real-World Testing • 142 Performance Tests • 27 Support Tests</p>
               </div>
             </div>
@@ -899,7 +900,7 @@ const HostingDotComReviewContent = () => {
             <p className="text-lg font-semibold text-center text-gray-800">
               "Hosting.com's LiteSpeed + NVMe combo delivers genuine performance at a price that's hard to beat. Yes, the renewal rates sting, but the first-year value is exceptional. For small businesses and WordPress users who need speed without enterprise pricing, Hosting.com is a solid choice."
             </p>
-            <p className="text-center mt-4 text-gray-600">— RankStack, based on 182 days of real-world testing</p>
+            <p className="text-center mt-4 text-gray-600">— PeoNode, based on 182 days of real-world testing</p>
           </div>
         </div>
 
@@ -1104,7 +1105,7 @@ const HostingDotComReviewContent = () => {
 const hostingDotComReview = {
   slug: "hosting-dot-com-review",
   title: "Hosting.com Review: Is the $1.99/Month Deal WORTH It? (Brutal Truth)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 25, 2026",
   type: "review",
   description: "We tested Hosting.com for 6 months. Discover the TRUTH about their $1.99/month LiteSpeed + NVMe hosting. Real performance data, renewal trap warnings, and honest verdict.",

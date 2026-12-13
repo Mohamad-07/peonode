@@ -31,11 +31,11 @@ const formatDate = (value) => {
 const toolSchema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "RankStack WHOIS Domain Lookup",
+  name: "PeoNode WHOIS Domain Lookup",
   applicationCategory: "NetworkApplication",
   operatingSystem: "Any",
   description: "Look up public domain registration data from authoritative RDAP registries.",
-  url: "https://rankstack.dev/free-tools/whois-lookup",
+  url: "https://peonode.com/free-tools/whois-lookup",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
 };
 
@@ -43,9 +43,9 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-    { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://rankstack.dev/free-tools" },
-    { "@type": "ListItem", position: 3, name: "WHOIS Domain Lookup", item: "https://rankstack.dev/free-tools/whois-lookup" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+    { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://peonode.com/free-tools" },
+    { "@type": "ListItem", position: 3, name: "WHOIS Domain Lookup", item: "https://peonode.com/free-tools/whois-lookup" },
   ],
 };
 

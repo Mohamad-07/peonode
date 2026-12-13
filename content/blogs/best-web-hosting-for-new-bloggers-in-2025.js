@@ -461,7 +461,7 @@ const BestHostingContent = () => {
 const bestHosting = {
   slug: "best-web-hosting-for-new-bloggers-in-2025",
   title: "Best Web Hosting for New Bloggers: How to Choose and Compare",
-  author: "RankStack",
+  author: "PeoNode",
   date: "September 29, 2025",
   updatedDate: "November 12, 2026",
   description:

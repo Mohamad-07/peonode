@@ -9,11 +9,11 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "About RankStack",
+  title: "About PeoNode",
   description:
-    "Learn how RankStack helps developers and site owners with AI-powered utilities, network diagnostics, hosting research, and technical SEO.",
+    "Learn how PeoNode helps developers and site owners with hosting research, domain and DNS guides, practical tutorials, technical SEO, and free online tools.",
   path: "/about",
-  keywords: ["about RankStack", "developer tools team", "technical SEO experts"],
+  keywords: ["about PeoNode", "technology resources team", "hosting research"],
 });
 
 const contactCards = [
@@ -26,8 +26,8 @@ const contactCards = [
   {
     icon: Mail,
     title: "Email us",
-    value: "hello@rankstack.dev",
-    href: "mailto:hello@rankstack.dev",
+    value: "hello@peonode.com",
+    href: "mailto:hello@peonode.com",
   },
   {
     icon: Phone,
@@ -47,8 +47,8 @@ const About = () => {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "About", item: "https://rankstack.dev/about" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "About", item: "https://peonode.com/about" },
             ],
           }),
         }}
@@ -58,9 +58,9 @@ const About = () => {
 
       <main>
         <PageHero
-          eyebrow="About RankStack"
+          eyebrow="About PeoNode"
           title="Clear answers for the technical side of the web"
-          description="RankStack began with a simple goal: make sense of inconsistent hosting, DNS, and technical SEO advice by testing what actually works."
+          description="PeoNode began with a simple goal: make sense of inconsistent hosting, DNS, and technical SEO advice by testing what actually works."
           breadcrumb={[
             { label: "Home", href: "/" },
             { label: "About" },
@@ -73,7 +73,7 @@ const About = () => {
               <div className="overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-soft">
                 <Image
                   src={aboutImg}
-                  alt="The RankStack team"
+                  alt="The PeoNode team"
                   className="h-full w-full object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
@@ -86,16 +86,16 @@ const About = () => {
                 </h2>
                 <div className="mt-5 space-y-4 text-base leading-relaxed text-slate-600">
                   <p>
-                    Muhammad Luqman Pervez and Mohammad Shehzad started RankStack
+                    Muhammad Luqman Pervez and Mohammad Shehzad started PeoNode
                     to give developers and site owners a clearer way to evaluate
                     hosting, network configuration, and technical SEO.
                   </p>
                   <p>
-                    Today, RankStack brings network diagnostics, asset
-                    optimization, hosting research, and technical SEO into one
-                    practical toolkit. Whether you are optimizing a WordPress
-                    site, launching a store, or auditing infrastructure, our
-                    tools and guides help you make faster, evidence-based
+                    Today, PeoNode brings hosting research, domain and DNS
+                    guides, developer tutorials, technical SEO, and free online
+                    tools into one practical place. Whether you are choosing a
+                    host, launching a store, or auditing a site, our reviews,
+                    tools, and guides help you make faster, evidence-based
                     decisions.
                   </p>
                 </div>

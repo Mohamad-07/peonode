@@ -552,7 +552,7 @@ const PlatformPaymentGatewaysAustraliaContent = () => (
 const article = {
   slug: "payment-gateways-shopify-woocommerce-australia",
   title: "Best Payment Gateways for Shopify & WooCommerce in Australia (2026)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-23",
   updatedDate: "2026-11-23",
   type: "Guide",

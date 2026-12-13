@@ -33,13 +33,13 @@ const ReviewJsonLd = () => {
     "headline": "CrazyDomains Review: Australian Hosting which beat Hostinger and Webcentral in benchmark",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2025-11-05",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
         "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1762348026/Untitled-design-_1__jj2e4n.avif"
@@ -69,7 +69,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/crazydomains-review"
+      "@id": "https://peonode.com/blogs/crazydomains-review"
     }
   };
 
@@ -712,7 +712,7 @@ const CrazyDomainsContent = () => {
 const crazydomainsReview = {
   slug: "crazydomains-review",
   title: "CrazyDomains Review: Australian Hosting which beat Hostinger and Webcentral in benchmark",
-  author: "RankStack",
+  author: "PeoNode",
   date: "November 5, 2025",
   description: "7-month testing reveals CrazyDomains delivers sub-40ms TTFB in Australia, complete data sovereignty, and compliance advantages that destroy Hostinger for Australian businesses.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1762348026/Untitled-design-_1__jj2e4n.avif",

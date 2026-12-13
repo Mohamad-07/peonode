@@ -32,13 +32,13 @@ const ReviewJsonLd = () => {
     "headline": "WebCentral Review: Australian Hosting Plans and Trade-offs",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2025-12-28",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
         "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1759425714/webcentral-review-cover.avif"
@@ -68,7 +68,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/webcentral-review"
+      "@id": "https://peonode.com/blogs/webcentral-review"
     }
   };
 
@@ -795,7 +795,7 @@ const WebCentralContent = () => {
 const webcentralReview = {
   slug: "webcentral-review",
   title: "WebCentral Review: Australian Hosting That Delivers Enterprise Performance",
-  author: "RankStack",
+  author: "PeoNode",
   date: "December 28, 2025",
   description: "8-month testing reveals WebCentral delivers sub-50ms TTFB in Australia, 150% faster than competitors, with local data centers and Australian compliance advantages.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1765110435/webcentral_web_hosting_fzzm4y.jpg",

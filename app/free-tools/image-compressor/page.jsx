@@ -140,12 +140,12 @@ export default function ImageCompressorPage() {
             applicationCategory: "MultimediaApplication",
             operatingSystem: "Any",
             description:
-              "Compress JPG, PNG, and WebP images instantly with RankStack's free online tool. Reduce file size by up to 80% without quality loss.",
-            url: "https://rankstack.dev/free-tools/image-compressor",
+              "Compress JPG, PNG, and WebP images instantly with PeoNode's free online tool. Reduce file size by up to 80% without quality loss.",
+            url: "https://peonode.com/free-tools/image-compressor",
             creator: {
               "@type": "Organization",
-              name: "RankStack",
-              url: "https://rankstack.dev",
+              name: "PeoNode",
+              url: "https://peonode.com",
             },
             offers: {
               "@type": "Offer",
@@ -170,9 +170,9 @@ export default function ImageCompressorPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://rankstack.dev/free-tools" },
-              { "@type": "ListItem", position: 3, name: "Image Compressor", item: "https://rankstack.dev/free-tools/image-compressor" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "Free Tools", item: "https://peonode.com/free-tools" },
+              { "@type": "ListItem", position: 3, name: "Image Compressor", item: "https://peonode.com/free-tools/image-compressor" },
             ],
           }),
         }}

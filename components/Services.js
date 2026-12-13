@@ -53,7 +53,7 @@ const Services = () => {
     <section id="services" className="section bg-slate-50">
       <div className="shell">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="eyebrow">Why RankStack</span>
+          <span className="eyebrow">Why PeoNode</span>
           <h2 className="section-title mt-4">
             Practical help for the technical side of growth
           </h2>

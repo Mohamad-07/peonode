@@ -20,7 +20,7 @@ import {
 export const metadata = createMetadata({
   title: 'Free Web Tools — WHOIS, IP, DNS & Image Utilities',
   description:
-    'Use free RankStack tools for domain registration lookups, DNS propagation, IP diagnostics, image compression, and hosting recommendations.',
+    'Use free PeoNode tools for domain registration lookups, DNS propagation, IP diagnostics, image compression, and hosting recommendations.',
   path: '/free-tools',
   keywords: [
     'free web tools',
@@ -30,7 +30,7 @@ export const metadata = createMetadata({
     'free online utilities',
   ],
   image: 'https://res.cloudinary.com/dpgspconw/image/upload/v1759154339/web-hosting-for-bloggers_cbnl6u.avif',
-  imageAlt: 'RankStack free web tools',
+  imageAlt: 'PeoNode free web tools',
 });
 
 const ToolsPage = () => {
@@ -126,10 +126,10 @@ const ToolsPage = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Free Online Tools by RankStack",
+    name: "Free Online Tools by PeoNode",
     description:
       "Access free online tools including AI Hosting Recommender, AI Image Compressor, IP Checker, IP Lookup, DNS Propagation Checker, and WHOIS Domain Lookup to analyze and troubleshoot web infrastructure.",
-    url: "https://rankstack.dev/free-tools",
+    url: "https://peonode.com/free-tools",
     itemListElement: cardsData.map((card, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -145,10 +145,10 @@ const ToolsPage = () => {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Are RankStack tools free to use?",
+        name: "Are PeoNode tools free to use?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, all RankStack tools are 100% free with no registration required.",
+          text: "Yes, all PeoNode tools are 100% free with no registration required.",
         },
       },
       {
@@ -210,13 +210,13 @@ const ToolsPage = () => {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://rankstack.dev/",
+        item: "https://peonode.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Free Tools",
-        item: "https://rankstack.dev/free-tools",
+        item: "https://peonode.com/free-tools",
       },
     ],
   };
@@ -423,7 +423,7 @@ const ToolsPage = () => {
             <p className="mx-auto mt-10 max-w-2xl text-center text-sm leading-relaxed text-slate-600">
               Built and maintained by{" "}
               <Link href="/about" className="link-inline">
-                RankStack Experts
+                PeoNode Experts
               </Link>{" "}
               using real-world hosting, SEO, and performance testing experience.
             </p>

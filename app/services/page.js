@@ -9,7 +9,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Services",
   description:
-    "Explore RankStack services for web development, technical SEO audits, programmable SEO, hosting optimization, and digital growth.",
+    "Explore PeoNode services for web development, technical SEO audits, programmable SEO, hosting optimization, and digital growth.",
   path: "/services",
   keywords: [
     "technical SEO audit",
@@ -29,8 +29,8 @@ const ServicesPage = () => {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://rankstack.dev" },
-              { "@type": "ListItem", position: 2, name: "Services", item: "https://rankstack.dev/services" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://peonode.com" },
+              { "@type": "ListItem", position: 2, name: "Services", item: "https://peonode.com/services" },
             ],
           }),
         }}

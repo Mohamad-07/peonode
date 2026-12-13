@@ -39,13 +39,13 @@ const FastCometContent = () => {
             },
             "author": {
               "@type": "Person",
-              "name": "RankStack",
+              "name": "PeoNode",
               "jobTitle": "Web Hosting Expert",
               "description": "Independent hosting analyst with 3 years of testing experience"
             },
             "publisher": {
               "@type": "Organization",
-              "name": "RankStack",
+              "name": "PeoNode",
               "logo": {
                 "@type": "ImageObject",
                 "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1762348026/Untitled-design-_1__jj2e4n.avif"
@@ -55,7 +55,7 @@ const FastCometContent = () => {
             "dateModified": new Date().toISOString().slice(0, 10),
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://rankstack.dev/blogs/fastcomet-review"
+              "@id": "https://peonode.com/blogs/fastcomet-review"
             },
             "reviewAspect": ["Performance", "Pricing", "Features", "Support", "Security"],
             "positiveNotes": "Fast servers, free migrations, excellent support, global data centers",
@@ -68,7 +68,10 @@ const FastCometContent = () => {
       <section className="">
         <img
           src="/fastcomet-review.avif"
-          alt="hosting.com review cover image showing hosting services and performance metrics"
+          alt="FastComet review cover image showing hosting services and performance metrics"
+          width={1024}
+          height={558}
+          className="w-full h-auto"
         />
       </section>
 
@@ -129,7 +132,7 @@ const FastCometContent = () => {
                 BL
               </div>
               <div>
-                <div className="font-bold text-xl">RankStack Hosting Analysis</div>
+                <div className="font-bold text-xl">PeoNode Hosting Analysis</div>
                 <div className="text-gray-600">90 Days Real Testing • 7 WordPress Sites • 2.5M Websites Analyzed</div>
                 <div className="flex items-center mt-2">
                   <span className="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded mr-2">Cloud Hosting Expert</span>
@@ -1588,12 +1591,12 @@ const FastCometContent = () => {
 const fastcomet = {
   slug: "fastcomet-review",
   title: "FastComet Review: Hosting Features, Performance, and Pricing",
-  author: "RankStack Hosting Experts",
+  author: "PeoNode Hosting Experts",
   date: "February 2, 2026",
   updatedDate: "February 2, 2026",
   description: "Updated 2026 FastComet review based on 90 days of real testing. We analyze 1.2s load times, 99.98% uptime, free migrations, and hidden renewal costs. Compare FastComet vs Hostinger, SiteGround, JetHost, Hosting.com.",
   
-  imageUrl: "https://rankstack.dev/fastcomet-review.avif",
+  imageUrl: "https://peonode.com/fastcomet-review.avif",
   
   keywords: [
     "FastComet review 2026",

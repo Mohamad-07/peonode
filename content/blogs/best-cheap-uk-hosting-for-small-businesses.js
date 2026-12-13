@@ -76,7 +76,7 @@ const BestUKHostingContent = () => {
                 BL
               </div>
               <div className="ml-4">
-                <h3 className="font-bold text-gray-900">RankStack UK Business Hosting Review</h3>
+                <h3 className="font-bold text-gray-900">PeoNode UK Business Hosting Review</h3>
                 <p className="text-sm text-gray-600">8 Months of Testing • 200+ UK Speed Tests • Real Business Sites</p>
               </div>
             </div>
@@ -1169,7 +1169,7 @@ const BestUKHostingContent = () => {
 const bestUkHosting = {
   slug: "best-web-hosting-small-business-uk",
   title: "Best Web Hosting for UK Small Businesses: Provider Comparison",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 25, 2026",
   updatedDate: "November 12, 2026",
   description: "Compare web hosting for UK small businesses by renewal cost, support, backups, performance for your audience, and provider data-processing terms. Verify plan details and legal requirements for your use case.",

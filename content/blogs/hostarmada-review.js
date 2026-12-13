@@ -58,26 +58,26 @@ const ReviewJsonLd = () => {
     "@context": "https://schema.org",
     "@type": "Review",
     "headline": "HostArmada Review: Speed, Pricing & Cloud Hosting Tested",
-    "image": "https://rankstack.dev/hostarmada-review.jpg",
+    "image": "https://peonode.com/hostarmada-review.jpg",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2025-12-05",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://rankstack.dev/rankstack-logo.png"
+        "url": "https://peonode.com/peonode-logo.png"
       }
     },
     "itemReviewed": {
       "@type": "Service",
       "name": "HostArmada Cloud SSD Hosting",
       "description": "Cloud-based SSD web hosting with global data centers",
-      "image": "https://rankstack.dev/hostarmada-review.jpg",
+      "image": "https://peonode.com/hostarmada-review.jpg",
       "provider": {
         "@type": "Organization",
         "name": "HostArmada",
@@ -98,7 +98,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/hostarmada-review-2025"
+      "@id": "https://peonode.com/blogs/hostarmada-review-2025"
     }
   };
 
@@ -194,7 +194,7 @@ const HostArmadaContent = () => {
           src="/hostarmada-review.jpg"
           alt="HostArmada review cover showing cloud SSD hosting performance, pricing plans, and global data-center coverage"
           title="HostArmada Review: Speed, Pricing & Cloud Hosting Tested"
-          caption="HostArmada review snapshot: cloud SSD architecture, pricing tiers, security features, and benchmark results tested by RankStack."
+          caption="HostArmada review snapshot: cloud SSD architecture, pricing tiers, security features, and benchmark results tested by PeoNode."
           width={1376}
           height={768}
           priority
@@ -351,7 +351,7 @@ const HostArmadaContent = () => {
           src="/hostarmada-performance.jpg"
           alt="HostArmada performance test results compared with HostAdvice and Bluehost across five test locations"
           title="HostArmada speed test results and TTFB comparisons"
-          caption="Observed TTFB and load-time results from RankStack’s HostArmada performance tests, including comparisons with HostAdvice and Bluehost."
+          caption="Observed TTFB and load-time results from PeoNode’s HostArmada performance tests, including comparisons with HostAdvice and Bluehost."
           width={1408}
           height={768}
         />
@@ -734,10 +734,10 @@ const HostArmadaContent = () => {
 const hostarmadaReview = {
   slug: "hostarmada-review-2025",
   title: "HostArmada Review: Speed, Pricing & Cloud Hosting Tested",
-  author: "RankStack",
+  author: "PeoNode",
   date: "December 5, 2025",
   description: "See what 7 months of HostArmada testing found: cloud SSD performance, data-center coverage, plan pricing, uptime, security features, and key trade-offs.",
-  imageUrl: "https://rankstack.dev/hostarmada-review.jpg",
+  imageUrl: "https://peonode.com/hostarmada-review.jpg",
   keywords: [
     "HostArmada review",
     "HostArmada review 2026",

@@ -1,4 +1,5 @@
 import {
+  CONTACT_EMAIL,
   SITE_NAME,
   SITE_TAGLINE,
   SITE_URL,
@@ -21,14 +22,14 @@ export default function SchemaMarkup() {
         url: SITE_URL,
         logo: {
           "@type": "ImageObject",
-          url: `${SITE_URL}/rankstack-logo.png`,
+          url: `${SITE_URL}/peonode-logo.png`,
         },
-        email: "hello@rankstack.dev",
+        email: CONTACT_EMAIL,
         description: SITE_TAGLINE,
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer support",
-          email: "hello@rankstack.dev",
+          email: CONTACT_EMAIL,
           availableLanguage: ["English"],
         },
         sameAs: SOCIAL_LINKS,
@@ -48,7 +49,7 @@ export default function SchemaMarkup() {
         name: SITE_NAME,
         url: SITE_URL,
         description: SITE_TAGLINE,
-        applicationCategory: "DeveloperApplication",
+        applicationCategory: "WebApplication",
         operatingSystem: "Any",
         browserRequirements: "Requires JavaScript. Compatible with all modern browsers.",
         isAccessibleForFree: true,

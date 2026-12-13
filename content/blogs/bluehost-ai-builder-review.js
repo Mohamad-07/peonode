@@ -964,7 +964,7 @@ const BluehostAiBuilderReviewContent = () => (
 const bluehostAiBuilderReview = {
   slug: "bluehost-ai-builder-review",
   title: "Bluehost AI Builder Review: I Built a Website Using AI – Here’s What Happened",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-28",
   updatedDate: "2026-12-01",
   type: "Review",

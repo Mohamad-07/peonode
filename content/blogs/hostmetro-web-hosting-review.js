@@ -32,13 +32,13 @@ const ReviewJsonLd = () => {
     "headline": "HostMetro Review: Budget Hosting Features and Trade-offs",
     "author": {
       "@type": "Person",
-      "name": "RankStack"
+      "name": "PeoNode"
     },
     "datePublished": "2025-10-15",
     "dateModified": new Date().toISOString().slice(0, 10),
     "publisher": {
       "@type": "Organization",
-      "name": "RankStack",
+      "name": "PeoNode",
       "logo": {
         "@type": "ImageObject",
         "url": "https://res.cloudinary.com/dpgspconw/image/upload/v1759425714/hostmetro-review-cover.avif"
@@ -68,7 +68,7 @@ const ReviewJsonLd = () => {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://rankstack.dev/blogs/hostmetro-web-hosting-review"
+      "@id": "https://peonode.com/blogs/hostmetro-web-hosting-review"
     }
   };
 
@@ -589,7 +589,7 @@ const HostmetroContent = () => {
 const hostmetroReview = {
   slug: "hostmetro-web-hosting-review",
   title: "HostMetro Review: Budget Hosting Features and Trade-offs",
-  author: "RankStack",
+  author: "PeoNode",
   date: "October 15, 2025",
   description: "After 6 months of rigorous testing, discover if Hostmetro's $2.95/month hosting delivers adequate performance for budget-conscious website owners. Real data and honest assessment.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1769671329/hostmestro_kjt4yw.png",

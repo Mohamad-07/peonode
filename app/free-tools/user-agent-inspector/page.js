@@ -128,7 +128,7 @@ export default function UserAgentInspectorPage() {
     applicationCategory: 'BrowserApplication',
     description:
       'Check my user agent with a free user agent checker that decodes browser, OS, device, and crawler details and cross-checks live browser values.',
-    url: 'https://rankstack.dev/free-tools/user-agent-inspector',
+    url: 'https://peonode.com/free-tools/user-agent-inspector',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 

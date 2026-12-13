@@ -688,7 +688,7 @@ const BestPaymentGatewayWooCommercePakistanContent = () => (
 const article = {
   slug: "best-payment-gateway-woocommerce-pakistan",
   title: "Best Payment Gateway for WooCommerce Pakistan: Complete Guide for Online Stores (2026)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-22",
   updatedDate: "2026-11-22",
   type: "Guide",

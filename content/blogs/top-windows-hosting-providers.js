@@ -78,7 +78,7 @@ const WindowsHostingContent = () => {
                 BL
               </div>
               <div className="ml-4">
-                <h3 className="font-bold text-gray-900">RankStack Windows Hosting Analysis</h3>
+                <h3 className="font-bold text-gray-900">PeoNode Windows Hosting Analysis</h3>
                 <p className="text-sm text-gray-600">6 Months Real Testing • 37 ASP.NET Applications • 12 Providers Compared</p>
               </div>
             </div>
@@ -1788,7 +1788,7 @@ const WindowsHostingContent = () => {
 const windowsHosting = {
   slug: "best-windows-hosting-providers",
   title: "The Windows Hosting Secret Developers Don't Want You to Know: 10 Providers Compared",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 25, 2026",
   description: "After 6 months testing 12 Windows hosting providers, discover which ones actually deliver for ASP.NET, MSSQL, and .NET Core applications. Expert comparison of SmarterASP.NET ($2.95), Hostinger ($1.99), AccuWeb ($3.49) and 7 more.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1769509963/15_aluhfn.jpg",

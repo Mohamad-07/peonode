@@ -61,7 +61,7 @@ const FacebookReelsPakistanContent = () => (
         </ul>
       </aside>
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. Meta changes programs and eligibility. This is general information, not legal or tax advice.</p>
-      <p className="text-base"><Link href="/services" className="text-emerald-800 underline">Explore RankStack content and digital marketing services</Link>.</p>
+      <p className="text-base"><Link href="/services" className="text-emerald-800 underline">Explore PeoNode content and digital marketing services</Link>.</p>
     </article>
   </main>
 );
@@ -69,7 +69,7 @@ const FacebookReelsPakistanContent = () => (
 const article = {
   slug: "facebook-reels-monetization-pakistan",
   title: "Facebook Reels Monetization in Pakistan: Eligibility, Policies, and Payouts",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-12",
   updatedDate: "2026-11-12",
   type: "Guide",

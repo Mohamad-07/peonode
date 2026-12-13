@@ -85,7 +85,7 @@ const LinuxHostingContent = () => {
                 BL
               </div>
               <div className="ml-4">
-                <h3 className="font-bold text-gray-900">RankStack Linux Hosting Analysis</h3>
+                <h3 className="font-bold text-gray-900">PeoNode Linux Hosting Analysis</h3>
                 <p className="text-sm text-gray-600">9 Months of Testing • 500+ Speed Tests • Real WordPress Sites</p>
               </div>
             </div>
@@ -1049,7 +1049,7 @@ const LinuxHostingContent = () => {
             <p className="text-lg text-center opacity-90">
               "After 9 months of testing, Cloudways delivers the ultimate Linux hosting experience with perfect uptime and cloud scalability. For traditional shared hosting, A2 Hosting's Turbo servers provide unmatched speed, while Hostinger offers unbeatable value for beginners. Remember: always choose LiteSpeed or Nginx over traditional Apache for better performance."
             </p>
-            <p className="text-center mt-4 text-blue-200">— RankStack Linux Hosting Analysis, January 2026</p>
+            <p className="text-center mt-4 text-blue-200">— PeoNode Linux Hosting Analysis, January 2026</p>
           </div>
         </div>
 
@@ -1188,7 +1188,7 @@ const LinuxHostingContent = () => {
 const linuxHosting = {
   slug: "best-linux-hosting-providers",
   title: "Best Linux Hosting Providers: Compare Plans and Use Cases",
-  author: "RankStack",
+  author: "PeoNode",
   date: "January 25, 2026",
   description: "Comprehensive guide to the best Linux hosting providers for 2026. We tested 18 providers for 9 months. Compare Cloudways, A2 Hosting, SiteGround, Hostinger, Bluehost prices, performance, speed tests, and features.",
   imageUrl: "https://res.cloudinary.com/dpgspconw/image/upload/v1769670628/linux_hosting_a80ssg.png",

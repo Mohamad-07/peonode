@@ -1146,7 +1146,7 @@ const BestWordPressHostingAustraliaContent = () => {
 const bestWordpressHostingAustralia = {
   slug: "best-wordpress-hosting-australia",
   title: "Best WordPress Hosting Australia (2026/2027): 7 Compared",
-  author: "RankStack",
+  author: "PeoNode",
   date: "November 24, 2026",
   description:
     "Compare the best WordPress hosting in Australia for 2026/2027: 7 providers with prices verified on 24 Nov 2026, Sydney data centres, renewal costs and the right plan for your site.",

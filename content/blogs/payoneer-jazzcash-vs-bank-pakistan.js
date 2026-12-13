@@ -36,7 +36,7 @@ const PayoneerPakistanContent = () => (
         <li>Enter the values in the worksheet. If fees are deducted from USD before conversion, enter the fee percentage; if deducted in PKR, enter it as a local fee.</li>
         <li>Compare the net PKR and repeat on another day before switching your regular payout method.</li>
       </ol>
-      <p>This guide is a comparison method, not a claim that RankStack completed a live $500 transfer. We were not provided transaction receipts or matched live quotes, so no tested rate, spread, timing, screenshot, or winner is reported here. That distinction matters: displayed quotes can change and a final settlement can include charges not visible in an early step.</p>
+      <p>This guide is a comparison method, not a claim that PeoNode completed a live $500 transfer. We were not provided transaction receipts or matched live quotes, so no tested rate, spread, timing, screenshot, or winner is reported here. That distinction matters: displayed quotes can change and a final settlement can include charges not visible in an early step.</p>
 
       <h2 className="text-2xl font-bold">How to think about the result</h2>
       <p>Use your actual net PKR, not only the headline fee percentage. If both routes convert the same $500 balance, the effective rate is the final PKR received divided by $500. The route with the smaller explicit fee may still pay less PKR if it uses a weaker exchange rate. Also account for convenience, cash access, transfer timing, wallet limits, and what happens if a transaction is held for review.</p>
@@ -68,7 +68,7 @@ const PayoneerPakistanContent = () => (
 const article = {
   slug: "payoneer-jazzcash-vs-bank-pakistan",
   title: "Payoneer to JazzCash vs Pakistani Bank: Compare the Net PKR Payout",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-12",
   updatedDate: "2026-11-12",
   type: "Comparison",

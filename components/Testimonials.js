@@ -32,7 +32,7 @@ const Testimonials = () => {
           <h2 className="section-title mt-4">Hear from people we have helped</h2>
           <p className="section-copy mt-4">
             Real feedback from founders, marketers, and publishers who use
-            RankStack research and tools.
+            PeoNode research and tools.
           </p>
         </div>
 

@@ -58,7 +58,7 @@ const StripeEntityContent = () => (
         <li>Compare a UK LTD, a US LLC, and compliant payment providers that onboard Pakistan-based businesses directly.</li>
         <li>Incorporate only if the company has a real business reason and you can maintain the required local presence, records, and filings.</li>
       </ol>
-      <p>RankStack does not promise Stripe approval or provide legal or tax advice. If you evaluate a paid setup service, ask for exact deliverables, exclusions, renewal costs, refund terms, and the professional responsible for tax advice. Formation assistance must never involve false identity, address, ownership, or banking details.</p>
+      <p>PeoNode does not promise Stripe approval or provide legal or tax advice. If you evaluate a paid setup service, ask for exact deliverables, exclusions, renewal costs, refund terms, and the professional responsible for tax advice. Formation assistance must never involve false identity, address, ownership, or banking details.</p>
 
       <h2 className="text-2xl font-bold">Frequently asked questions</h2>
       <h3 className="text-xl font-semibold">Can I open Stripe in Pakistan with a UK LTD?</h3>
@@ -79,7 +79,7 @@ const StripeEntityContent = () => (
         </ul>
       </aside>
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. Fees and policies change. This guide is educational information, not legal, tax, or financial advice.</p>
-      <p className="text-base"><Link href="/services" className="text-emerald-800 underline">Explore RankStack business services</Link> or <Link href="/contact" className="text-emerald-800 underline">ask a question</Link>.</p>
+      <p className="text-base"><Link href="/services" className="text-emerald-800 underline">Explore PeoNode business services</Link> or <Link href="/contact" className="text-emerald-800 underline">ask a question</Link>.</p>
     </article>
   </main>
 );
@@ -87,7 +87,7 @@ const StripeEntityContent = () => (
 const article = {
   slug: "stripe-pakistan-uk-ltd-vs-us-llc",
   title: "Stripe from Pakistan: UK LTD vs US LLC, Costs, and Eligibility",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-12",
   updatedDate: "2026-11-12",
   type: "Guide",

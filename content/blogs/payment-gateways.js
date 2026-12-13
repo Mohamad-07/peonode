@@ -655,7 +655,7 @@ const PaymentGatewaysUsContent = () => (
 const article = {
   slug: "payment-gateways",
   title: "Payment Gateways: A Complete Guide for US Businesses (2026)",
-  author: "RankStack",
+  author: "PeoNode",
   date: "2026-11-22",
   updatedDate: "2026-11-22",
   type: "Guide",
