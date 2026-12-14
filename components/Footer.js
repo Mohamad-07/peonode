@@ -3,12 +3,12 @@ import Link from "next/link";
 import logo from "@/public/peonode-logo.png";
 
 const serviceLinks = [
-  { label: "AI & Automation", href: "/services" },
-  { label: "Performance Marketing", href: "/services" },
-  { label: "AI SEO & Search Visibility", href: "/services" },
-  { label: "Revenue & Conversion", href: "/services" },
-  { label: "Branding & Creative", href: "/services" },
-  { label: "Data Analytics", href: "/services" },
+  { label: "AI & Automation", href: "/services/ai-automation" },
+  { label: "Performance Marketing", href: "/services/performance-marketing" },
+  { label: "AI SEO & Search Visibility", href: "/services/ai-seo" },
+  { label: "Revenue & Conversion", href: "/services/revenue-optimization" },
+  { label: "Branding & Creative", href: "/services/branding-creative" },
+  { label: "Data Analytics", href: "/services/data-analytics" },
 ];
 
 const resourceLinks = [

@@ -15,6 +15,7 @@ const categories = [
     index: "01",
     icon: Bot,
     title: "AI & Automation",
+    href: "/services/ai-automation",
     description:
       "Deploy agents and automations that take repetitive work off your team's plate — qualification, support, and internal workflows running around the clock.",
     items: [
@@ -42,6 +43,7 @@ const categories = [
     index: "02",
     icon: Megaphone,
     title: "Performance Marketing",
+    href: "/services/performance-marketing",
     description:
       "Paid campaigns managed platform by platform, with creative, targeting, and budgets tuned toward return — not vanity impressions.",
     items: [
@@ -67,6 +69,7 @@ const categories = [
     index: "03",
     icon: Radar,
     title: "AI SEO & Search Visibility",
+    href: "/services/ai-seo",
     description:
       "Rank in classic results and get cited in AI answers — from crawl health to entity-led content architecture.",
     items: [
@@ -93,6 +96,7 @@ const categories = [
     index: "04",
     icon: Target,
     title: "Revenue & Conversion Optimization",
+    href: "/services/revenue-optimization",
     description:
       "Find where visitors drop off and fix it — research, testing, and funnels built around how people actually buy.",
     items: [
@@ -118,6 +122,7 @@ const categories = [
     index: "05",
     icon: Palette,
     title: "Branding & Creative Solutions",
+    href: "/services/branding-creative",
     description:
       "Identity and creative that carry one message across every surface — from the logo to the scroll-stopping short-form video.",
     items: [
@@ -144,6 +149,7 @@ const categories = [
     index: "06",
     icon: BarChart3,
     title: "Data Analytics & Intelligence",
+    href: "/services/data-analytics",
     description:
       "Instrument everything you run so decisions rest on clean, connected data — every campaign, funnel, and automation feeding one picture.",
     items: [
@@ -290,10 +296,10 @@ const Capabilities = () => {
                     className={`mt-6 border-t pt-4 ${category.split ? "lg:mt-8" : ""} ${category.dividerClass}`}
                   >
                     <Link
-                      href="/services"
+                      href={category.href}
                       className={`inline-flex items-center gap-1.5 text-sm font-semibold transition ${category.linkClass}`}
                     >
-                      Discuss this capability
+                      Explore this capability
                       <ArrowRight
                         className={`h-4 w-4 transition group-hover:translate-x-1 ${category.arrowClass || ""}`}
                         aria-hidden="true"

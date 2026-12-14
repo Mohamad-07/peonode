@@ -2,12 +2,28 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 const capabilities = [
-  { index: "01", label: "AI & Automation" },
-  { index: "02", label: "Performance Marketing" },
-  { index: "03", label: "AI SEO & Search Visibility" },
-  { index: "04", label: "Revenue & Conversion Optimization" },
-  { index: "05", label: "Branding & Creative Solutions" },
-  { index: "06", label: "Data Analytics & Intelligence" },
+  { index: "01", label: "AI & Automation", href: "/services/ai-automation" },
+  {
+    index: "02",
+    label: "Performance Marketing",
+    href: "/services/performance-marketing",
+  },
+  { index: "03", label: "AI SEO & Search Visibility", href: "/services/ai-seo" },
+  {
+    index: "04",
+    label: "Revenue & Conversion Optimization",
+    href: "/services/revenue-optimization",
+  },
+  {
+    index: "05",
+    label: "Branding & Creative Solutions",
+    href: "/services/branding-creative",
+  },
+  {
+    index: "06",
+    label: "Data Analytics & Intelligence",
+    href: "/services/data-analytics",
+  },
 ];
 
 const HeroSection = () => {
@@ -109,7 +125,7 @@ const HeroSection = () => {
               {capabilities.map((item) => (
                 <li key={item.index}>
                   <Link
-                    href="/services"
+                    href={item.href}
                     className="group flex items-center gap-4 border-t border-white/10 px-5 py-4 transition hover:bg-white/[0.06]"
                   >
                     <span className="font-display text-sm italic text-brand-red">

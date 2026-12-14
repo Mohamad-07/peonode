@@ -1,8 +1,8 @@
 # Internal Link Validation Report
 
-Generated: 2026-12-01T08:07:46.012Z
-Routes known: 72
-Files scanned: 201
+Generated: 2026-12-14T08:16:16.498Z
+Routes known: 78
+Files scanned: 207
 
 ## Broken internal links (0)
 
@@ -10,8 +10,15 @@ Files scanned: 201
 
 ## Trailing-slash links (0)
 
-## Duplicate links within a file (21)
+## Duplicate links within a file (28)
 - app/free-tools/page.jsx -> /free-tools/hosting-recommender (x2)
+- app/services/ai-automation/page.js -> /contact (x2)
+- app/services/ai-seo/page.js -> /contact (x2)
+- app/services/branding-creative/page.js -> /contact (x2)
+- app/services/data-analytics/page.js -> /contact (x2)
+- app/services/performance-marketing/page.js -> /contact (x2)
+- app/services/revenue-optimization/page.js -> /contact (x2)
+- components/Footer.js -> /contact (x2)
 - components/Header.js -> /contact (x2)
 - content/blogs/best-payment-gateway-woocommerce-pakistan.js -> /blogs/payment-gateway-in-pakistan (x3)
 - content/blogs/best-payment-gateways-australia.js -> /blogs/payment-gateways-shopify-woocommerce-australia (x2)
@@ -33,9 +40,8 @@ Files scanned: 201
 - content/blogs/stripe-payment-gateway-australia.js -> /blogs/eway-vs-westpac-vs-nab-payment-gateway-australia (x2)
 - content/blogs/stripe-payment-gateway-australia.js -> /blogs/payment-gateways-shopify-woocommerce-australia (x2)
 
-## Orphaned blog articles (5)
+## Orphaned blog articles (4)
 - /blogs/receive-wise-payments-pakistan
 - /blogs/stripe-pakistan-uk-ltd-vs-us-llc
-- /blogs/virtual-dollar-cards-pakistan
 - /blogs/payoneer-jazzcash-vs-bank-pakistan
 - /blogs/facebook-reels-monetization-pakistan

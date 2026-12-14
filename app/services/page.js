@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
+import ServiceDirectory from "@/components/services/ServiceDirectory";
 import Services from "@/components/Services";
 import Tech from "@/components/Tech";
 import Teams from "@/components/Teams";
@@ -9,13 +10,13 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Services",
   description:
-    "Explore PeoNode services for web development, technical SEO audits, programmable SEO, hosting optimization, and digital growth.",
+    "Explore PeoNode service areas — AI & automation, performance marketing, AI SEO, revenue optimization, branding & creative and data analytics — plus technical audits and hosting optimization.",
   path: "/services",
   keywords: [
     "technical SEO audit",
     "programmable SEO",
     "web development",
-    "SEO services",
+    "PeoNode services",
   ],
 });
 
@@ -47,6 +48,7 @@ const ServicesPage = () => {
             { label: "Services" },
           ]}
         />
+        <ServiceDirectory />
         <Services />
         <Tech />
         <Teams />
