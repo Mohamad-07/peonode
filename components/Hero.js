@@ -1,94 +1,132 @@
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
-import { SITE_TAGLINE, TARGET_KEYWORDS } from "@/lib/seo";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 
-const stats = [
-  { value: "10", label: "Free web tools" },
-  { value: "3", label: "Diagnostic engines" },
-  { value: "100%", label: "Free to use" },
+const capabilities = [
+  { index: "01", label: "AI & Automation" },
+  { index: "02", label: "Performance Marketing" },
+  { index: "03", label: "AI SEO & Search Visibility" },
+  { index: "04", label: "Revenue & Conversion Optimization" },
+  { index: "05", label: "Branding & Creative Solutions" },
+  { index: "06", label: "Data Analytics & Intelligence" },
 ];
 
 const HeroSection = () => {
   return (
     <section
-      className="relative isolate overflow-hidden bg-slate-950"
-      aria-label="PeoNode hero"
+      className="relative isolate overflow-hidden bg-brand-ink"
+      aria-label="PeoNode introduction"
     >
-      <div className="absolute inset-0 -z-10 bg-gradient-radial" />
-      <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(148,163,184,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.06)_1px,transparent_1px)] bg-[length:64px_64px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_60%,transparent_100%)]" />
-      <div className="absolute -top-24 left-1/4 -z-10 h-80 w-80 rounded-full bg-indigo-500/25 blur-3xl" />
-      <div className="absolute right-1/4 top-10 -z-10 h-72 w-72 rounded-full bg-fuchsia-500/15 blur-3xl" />
-      <div className="absolute -bottom-24 left-1/3 -z-10 h-72 w-72 rounded-full bg-cyan-400/15 blur-3xl" />
+      {/* Structured backdrop: subtle brand-red glow + hairline grid, no floating blobs. */}
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_65%_55%_at_50%_0%,rgba(229,9,20,0.16)_0%,rgba(229,9,20,0.05)_45%,rgba(20,20,20,0)_75%)]" />
+      <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[length:72px_72px] [mask-image:radial-gradient(ellipse_75%_65%_at_50%_0%,#000_55%,transparent_100%)]" />
+      <div className="absolute inset-x-0 top-0 -z-10 h-px bg-gradient-to-r from-transparent via-[#E50914]/70 to-transparent" />
 
-      <div className="mx-auto w-full max-w-7xl px-4 pb-20 pt-20 sm:px-6 sm:pb-24 sm:pt-24 lg:px-8 lg:pb-28 lg:pt-28">
-        <div className="mx-auto max-w-4xl text-center">
-          <div className="eyebrow-dark mx-auto">
-            <span className="h-2 w-2 rounded-full bg-emerald-400" />
-            Reviews, comparisons, tutorials, and free tools in one place
-          </div>
+      <div className="shell grid gap-12 pb-20 pt-16 sm:pb-24 sm:pt-20 lg:grid-cols-12 lg:gap-10 lg:pb-28 lg:pt-24">
+        {/* ---------------- Headline column ---------------- */}
+        <div className="lg:col-span-7 lg:pr-8">
+          <span
+            className="eyebrow-dark animate-fade-up"
+            style={{ animationDelay: "0ms" }}
+          >
+            <span className="h-2 w-2 rounded-full bg-brand-red" aria-hidden="true" />
+            Digital growth &amp; AI solutions company
+          </span>
 
-          <h1 className="mt-7 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-[3.75rem] lg:leading-[1.05]">
-            Technology resources for
-            <span className="mt-2 block text-gradient">
-              the modern web
-            </span>
+          <h1
+            className="mt-7 max-w-3xl text-[2.6rem] font-extrabold leading-[1.06] tracking-tight text-white animate-fade-up sm:text-6xl lg:text-[4.15rem]"
+            style={{ animationDelay: "70ms" }}
+          >
+            We Build, Automate &amp; Grow Businesses in the{" "}
+            <em className="font-display font-normal italic text-brand-red">
+              AI Era.
+            </em>
           </h1>
 
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-            {SITE_TAGLINE}
+          <p
+            className="mt-6 max-w-2xl text-base leading-relaxed text-white/80 animate-fade-up sm:text-lg"
+            style={{ animationDelay: "150ms" }}
+          >
+            From intelligent automation and performance marketing to AI-powered
+            search optimization, we help businesses navigate the digital
+            landscape with smarter strategies and technology.
           </p>
 
-          <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-slate-400 sm:text-base">
-            Compare web hosting, research domains, follow practical tutorials,
-            and run a {TARGET_KEYWORDS[1]}, an {TARGET_KEYWORDS[2]}, or a free{" "}
-            {TARGET_KEYWORDS[3]} &mdash; no signup, no paywall.
-          </p>
-
-          <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
+          <div
+            className="mt-9 flex flex-col gap-3 animate-fade-up sm:flex-row sm:items-center"
+            style={{ animationDelay: "230ms" }}
+          >
             <Link
-              href="/free-tools"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-indigo-50 sm:text-base"
-              aria-label="Explore PeoNode free tools"
+              href="#capabilities"
+              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-brand-red px-6 py-3.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-dark sm:text-base"
             >
-              Explore free tools
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              Explore Our Capabilities
+              <ArrowRight
+                className="h-4 w-4 transition group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
             </Link>
             <Link
-              href="/hosting"
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:border-white/25 hover:bg-white/10 sm:text-base"
-              aria-label="Browse hosting reviews"
+              href="/contact"
+              className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/50 hover:bg-white/10 sm:text-base"
             >
-              Browse hosting reviews
+              Discuss a Project
+              <ArrowUpRight
+                className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
             </Link>
           </div>
 
-          <p className="mt-5 flex items-center justify-center gap-2 text-xs font-medium text-slate-400 sm:text-sm">
-            <Check className="h-4 w-4 text-emerald-400" aria-hidden="true" />
-            No signup. No paywall. Just useful tools.
+          <p
+            className="mt-8 max-w-xl border-l-2 border-brand-red pl-4 text-sm leading-relaxed text-white/70 animate-fade-up"
+            style={{ animationDelay: "310ms" }}
+          >
+            AI agents and automation, paid media, search visibility, conversion
+            systems, creative, and analytics — planned and executed by
+            specialists.
           </p>
-
-          <div className="mx-auto mt-12 grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-3">
-            {stats.map((stat) => (
-              <div
-                key={stat.label}
-                className="rounded-2xl border border-white/10 bg-white/[0.04] px-5 py-5 backdrop-blur-sm"
-              >
-                <div className="text-2xl font-bold text-white">{stat.value}</div>
-                <div className="mt-1 text-sm text-slate-400">{stat.label}</div>
-              </div>
-            ))}
-          </div>
         </div>
 
-        <div className="mx-auto mt-14 flex max-w-4xl flex-wrap items-center justify-center gap-2 border-t border-white/10 pt-8">
-          {TARGET_KEYWORDS.map((keyword) => (
-            <span
-              key={keyword}
-              className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-slate-400"
-            >
-              {keyword}
-            </span>
-          ))}
+        {/* ---------------- Capability index ---------------- */}
+        <div className="lg:col-span-5">
+          <div
+            className="animate-fade-up rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-sm"
+            style={{ animationDelay: "200ms" }}
+          >
+            <div className="flex items-center justify-between px-5 py-4">
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-white/60">
+                Capabilities
+              </span>
+              <Link
+                href="/services"
+                className="text-xs font-medium text-white/80 underline-offset-4 transition hover:text-white hover:underline"
+              >
+                Overview &rarr;
+              </Link>
+            </div>
+
+            <ul>
+              {capabilities.map((item) => (
+                <li key={item.index}>
+                  <Link
+                    href="/services"
+                    className="group flex items-center gap-4 border-t border-white/10 px-5 py-4 transition hover:bg-white/[0.06]"
+                  >
+                    <span className="font-display text-sm italic text-brand-red">
+                      {item.index}
+                    </span>
+                    <span className="flex-1 text-sm font-medium text-white/90 transition group-hover:text-white sm:text-[0.95rem]">
+                      {item.label}
+                    </span>
+                    <ArrowUpRight
+                      className="h-4 w-4 shrink-0 text-white/40 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand-red"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

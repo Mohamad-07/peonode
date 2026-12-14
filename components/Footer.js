@@ -2,29 +2,37 @@ import Image from "next/image";
 import Link from "next/link";
 import logo from "@/public/peonode-logo.png";
 
-const exploreLinks = [
-  { label: "Web Hosting", href: "/hosting" },
-  { label: "Domains", href: "/domain" },
-  { label: "Blogs", href: "/blogs" },
-  { label: "Courses", href: "/courses" },
-  { label: "Portfolio", href: "/portfolio" },
+const serviceLinks = [
+  { label: "AI & Automation", href: "/services" },
+  { label: "Performance Marketing", href: "/services" },
+  { label: "AI SEO & Search Visibility", href: "/services" },
+  { label: "Revenue & Conversion", href: "/services" },
+  { label: "Branding & Creative", href: "/services" },
+  { label: "Data Analytics", href: "/services" },
 ];
 
-const toolLinks = [
-  { label: "All Free Tools", href: "/free-tools" },
-  { label: "IP Checker", href: "/free-tools/ipchecker" },
-  { label: "DNS Propagation", href: "/free-tools/dns-propagation" },
-  { label: "WHOIS Lookup", href: "/free-tools/whois-lookup" },
-  { label: "Image Compressor", href: "/free-tools/image-compressor" },
-  { label: "Proxy Detector", href: "/free-tools/proxy-detector" },
-  { label: "Privacy Audit", href: "/free-tools/privacy-audit" },
-  { label: "User-Agent Inspector", href: "/free-tools/user-agent-inspector" },
+const resourceLinks = [
+  { label: "Hosting Reviews", href: "/hosting" },
+  { label: "Domain Research", href: "/domain" },
+  { label: "Articles & Guides", href: "/blogs" },
+  { label: "Free Online Tools", href: "/free-tools" },
+  { label: "Courses", href: "/courses" },
+  { label: "Portfolio", href: "/portfolio" },
 ];
 
 const companyLinks = [
   { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Contact", href: "/contact" },
+];
+
+const contactLinks = [
+  { label: "hello@peonode.com", href: "mailto:hello@peonode.com" },
+  { label: "+44 7360 506217", href: "tel:+447360506217" },
+  { label: "Bahria Town Phase 7, Rawalpindi", href: "/contact" },
+];
+
+const legalLinks = [
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Terms & Conditions", href: "/terms" },
   { label: "Disclaimer", href: "/disclaimer" },
@@ -48,21 +56,35 @@ const socialLinks = [
   },
 ];
 
-const FooterLink = ({ href, children }) => (
-  <Link href={href} className="text-sm text-slate-400 transition hover:text-white">
-    {children}
-  </Link>
-);
+const FooterColumn = ({ title, links, titleAs = "h2" }) => {
+  const Title = titleAs;
+  return (
+    <div>
+      <Title className="text-sm font-semibold text-white">{title}</Title>
+      <ul className="mt-4 space-y-3">
+        {links.map((link) => (
+          <li key={`${link.label}-${link.href}`}>
+            <Link
+              href={link.href}
+              className="text-sm text-white/70 underline-offset-4 transition hover:text-white hover:underline"
+            >
+              {link.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+};
 
 const Footer = () => {
   return (
-    <footer className="relative overflow-hidden bg-slate-950 text-slate-300">
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-500/70 to-transparent" />
-      <div className="pointer-events-none absolute -right-32 top-0 h-80 w-80 rounded-full bg-indigo-600/10 blur-3xl" />
-      <div className="pointer-events-none absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-fuchsia-600/10 blur-3xl" />
+    <footer className="relative overflow-hidden bg-brand-ink text-[#E5E5E5]">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-red to-transparent" />
 
       <div className="relative mx-auto w-full max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-8">
+          {/* -------- Company information -------- */}
           <div className="lg:col-span-4">
             <Link
               href="/"
@@ -78,58 +100,47 @@ const Footer = () => {
                 loading="lazy"
               />
             </Link>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-400">
-              Technology resources, hosting research, free online tools, and
-              practical tutorials for people who build and grow online.
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/70">
+              Digital growth and AI solutions — plus honest technology
+              resources, hosting research, and free online tools for people who
+              build and grow online.
             </p>
             <a
               href="mailto:hello@peonode.com"
-              className="mt-5 inline-flex text-sm font-medium text-indigo-300 transition hover:text-white"
+              className="mt-5 inline-flex text-sm font-medium text-white underline-offset-4 transition hover:underline"
             >
               hello@peonode.com
             </a>
           </div>
 
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8">
-            <div>
-              <h2 className="text-sm font-semibold text-white">Explore</h2>
-              <ul className="mt-4 space-y-3">
-                {exploreLinks.map((link) => (
-                  <li key={link.href}>
-                    <FooterLink href={link.href}>{link.label}</FooterLink>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div>
-              <h2 className="text-sm font-semibold text-white">Free Tools</h2>
-              <ul className="mt-4 space-y-3">
-                {toolLinks.map((link) => (
-                  <li key={link.href}>
-                    <FooterLink href={link.href}>{link.label}</FooterLink>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div>
-              <h2 className="text-sm font-semibold text-white">Company</h2>
-              <ul className="mt-4 space-y-3">
-                {companyLinks.map((link) => (
-                  <li key={link.href}>
-                    <FooterLink href={link.href}>{link.label}</FooterLink>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          {/* -------- Link columns -------- */}
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-8">
+            <FooterColumn title="Services" links={serviceLinks} />
+            <FooterColumn title="Resources" links={resourceLinks} />
+            <FooterColumn title="Company" links={companyLinks} />
+            <FooterColumn title="Contact" links={contactLinks} />
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-5 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs text-slate-500 sm:text-sm">
-            © {new Date().getFullYear()} PeoNode. All rights reserved.
-          </p>
+        {/* -------- Legal + social bar -------- */}
+        <div className="mt-12 flex flex-col gap-5 border-t border-white/10 pt-6 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+            <p className="text-xs text-white/60 sm:text-sm">
+              &copy; {new Date().getFullYear()} PeoNode. All rights reserved.
+            </p>
+            <ul className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              {legalLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-xs text-white/60 underline-offset-4 transition hover:text-white hover:underline sm:text-sm"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
 
           <div className="flex items-center gap-2">
             {socialLinks.map((social) => (
@@ -139,7 +150,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`PeoNode on ${social.label}`}
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 transition hover:border-indigo-400/40 hover:bg-white/10 hover:text-white"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white/70 transition hover:border-brand-red hover:bg-white/10 hover:text-brand-red"
               >
                 <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4" aria-hidden="true">
                   <path d={social.path} />

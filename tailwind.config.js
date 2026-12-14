@@ -12,6 +12,17 @@ module.exports = {
   ],
   theme: {
     extend: {
+      colors: {
+        // PeoNode brand palette (red / white / black direction)
+        brand: {
+          red: '#E50914',
+          dark: '#B20710',
+          ink: '#141414',
+          gray: '#555555',
+          line: '#E5E5E5',
+          off: '#F8F8F8',
+        },
+      },
       fontFamily: {
         sans: [
           'var(--font-inter)',
@@ -24,6 +35,7 @@ module.exports = {
           'Arial',
           'sans-serif',
         ],
+        display: ['var(--font-display)', 'Georgia', 'Times New Roman', 'serif'],
       },
       maxWidth: {
         '8xl': '88rem',

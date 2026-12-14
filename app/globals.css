@@ -18,7 +18,7 @@
   }
 
   body {
-    @apply bg-white font-sans text-slate-600 antialiased;
+    @apply bg-white font-sans text-[#555555] antialiased;
     text-rendering: optimizeLegibility;
   }
 
@@ -28,7 +28,7 @@
   h4,
   h5,
   h6 {
-    @apply font-semibold tracking-tight text-slate-950;
+    @apply font-semibold tracking-tight text-[#141414];
     text-wrap: balance;
   }
 
@@ -49,11 +49,11 @@
   }
 
   :focus-visible {
-    @apply outline-none ring-2 ring-indigo-500 ring-offset-2 ring-offset-white;
+    @apply outline-none ring-2 ring-[#E50914] ring-offset-2 ring-offset-white;
   }
 
   ::selection {
-    @apply bg-indigo-600 text-white;
+    @apply bg-[#E50914] text-white;
   }
 
   img,
@@ -81,27 +81,27 @@
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-indigo-700;
+    @apply inline-flex items-center gap-2 rounded-full border border-[#E5E5E5] bg-[#F8F8F8] px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#E50914];
   }
 
   .eyebrow-dark {
-    @apply inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-indigo-100 backdrop-blur;
+    @apply inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-white backdrop-blur;
   }
 
   .section-title {
-    @apply text-3xl font-bold leading-tight text-slate-950 sm:text-4xl lg:text-[2.65rem];
+    @apply text-3xl font-bold leading-tight text-[#141414] sm:text-4xl lg:text-[2.65rem];
   }
 
   .section-copy {
-    @apply text-base leading-relaxed text-slate-600 sm:text-lg;
+    @apply text-base leading-relaxed text-[#555555] sm:text-lg;
   }
 
   .card {
-    @apply rounded-2xl border border-slate-200 bg-white shadow-soft;
+    @apply rounded-2xl border border-[#E5E5E5] bg-white shadow-soft;
   }
 
   .card-hover {
-    @apply transition duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-lift;
+    @apply transition duration-300 hover:-translate-y-1 hover:border-[#E50914] hover:shadow-lift;
   }
 
   .btn,
@@ -114,19 +114,19 @@
   }
 
   .btn-primary {
-    @apply bg-indigo-600 text-white shadow-sm hover:bg-indigo-500 hover:shadow-glow;
+    @apply bg-[#E50914] text-white hover:bg-[#B20710];
   }
 
   .btn-secondary {
-    @apply border border-slate-200 bg-white text-slate-900 hover:border-indigo-300 hover:bg-slate-50;
+    @apply border border-[#E5E5E5] bg-white text-[#141414] hover:border-[#E50914] hover:bg-[#F8F8F8] hover:text-[#E50914];
   }
 
   .btn-ghost {
-    @apply text-slate-700 hover:bg-slate-100 hover:text-slate-950;
+    @apply text-brand-gray hover:bg-brand-off hover:text-brand-ink;
   }
 
   .btn-dark {
-    @apply bg-slate-950 text-white hover:bg-slate-800;
+    @apply bg-[#141414] text-white hover:bg-black;
   }
 
   .btn-gradient {
@@ -138,19 +138,19 @@
   }
 
   .field {
-    @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-sm text-slate-900 shadow-sm transition placeholder:text-slate-400 hover:border-slate-300 focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/10;
+    @apply w-full rounded-xl border border-[#E5E5E5] bg-white px-3.5 py-3 text-sm text-[#141414] shadow-sm transition placeholder:text-[#555555]/70 hover:border-[#555555]/60 focus:border-[#E50914] focus:outline-none focus:ring-4 focus:ring-[#E50914]/10;
   }
 
   .field-label {
-    @apply mb-1.5 block text-sm font-medium text-slate-700;
+    @apply mb-1.5 block text-sm font-medium text-[#141414];
   }
 
   .link-muted {
-    @apply text-slate-600 hover:text-indigo-600;
+    @apply text-[#555555] hover:text-[#E50914];
   }
 
   .link-inline {
-    @apply font-medium text-indigo-600 underline-offset-4 hover:text-indigo-700 hover:underline;
+    @apply font-medium text-[#E50914] underline-offset-4 hover:text-[#B20710] hover:underline;
   }
 
   .prose-site {

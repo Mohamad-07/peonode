@@ -14,24 +14,32 @@ export const metadata = createMetadata({
   ],
 });
 
-// Critical components for initial load
 import Header from '../components/Header';
 import Hero from '@/components/Hero';
-import Tutorials from '@/components/Tutorials'; 
-import FeaturedBlogs from '@/components/FeaturedBlogs';
-import HomeDeferredSections from '@/components/HomeDeferredSections';
+import Capabilities from '@/components/home/Capabilities';
+import Platforms from '@/components/home/Platforms';
+import SelectedWork from '@/components/home/SelectedWork';
+import Process from '@/components/home/Process';
+import Resources from '@/components/home/Resources';
+import ContactCta from '@/components/home/ContactCta';
+import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
     <>
-      <div className="bg-slate-950">
+      <div className="bg-brand-ink">
         <Header />
         <Hero />
       </div>
-      <FeaturedBlogs />
-      <HomeDeferredSections>
-        <Tutorials />
-      </HomeDeferredSections>
+      <main>
+        <Capabilities />
+        <Platforms />
+        <SelectedWork />
+        <Process />
+        <Resources />
+        <ContactCta />
+      </main>
+      <Footer />
     </>
   );
 }

@@ -32,7 +32,7 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
         onClick={onClose}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        className="absolute inset-0 h-full w-full cursor-default bg-slate-950/50 backdrop-blur-sm"
+        className="absolute inset-0 h-full w-full cursor-default bg-brand-ink/60 backdrop-blur-sm"
       />
 
       <motion.aside
@@ -42,7 +42,7 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
         className="absolute inset-y-0 right-0 flex w-full max-w-sm flex-col bg-white shadow-2xl"
         aria-label="Mobile navigation"
       >
-        <div className="flex h-16 items-center justify-between border-b border-slate-100 px-5">
+        <div className="flex h-16 items-center justify-between border-b border-brand-line px-5">
           <Link href="/" onClick={onClose} aria-label="PeoNode home">
             <Image
               src={logo}
@@ -55,7 +55,7 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
           <button
             type="button"
             onClick={onClose}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-slate-200"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-off text-brand-gray transition hover:bg-brand-line"
             aria-label="Close menu"
           >
             <X className="h-5 w-5" aria-hidden="true" />
@@ -63,7 +63,7 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
         </div>
 
         <div className="flex-1 overflow-y-auto px-5 py-6">
-          <p className="px-2 text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
+          <p className="px-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gray">
             Explore
           </p>
           <nav className="mt-3" aria-label="Mobile primary navigation">
@@ -73,19 +73,19 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
                   <Link
                     href={link.href}
                     onClick={onClose}
-                    className="flex items-center justify-between rounded-xl px-3 py-3 text-base font-medium text-slate-800 transition hover:bg-indigo-50 hover:text-indigo-700"
+                    className="flex items-center justify-between rounded-xl px-3 py-3 text-base font-medium text-brand-ink transition hover:bg-brand-off hover:text-brand-red"
                   >
                     {link.label}
-                    <ArrowUpRight className="h-4 w-4 text-slate-400" aria-hidden="true" />
+                    <ArrowUpRight className="h-4 w-4 text-brand-gray" aria-hidden="true" />
                   </Link>
                 </li>
               ))}
             </ul>
           </nav>
 
-          <div className="my-5 h-px bg-slate-100" />
+          <div className="my-5 h-px bg-brand-line" />
 
-          <p className="px-2 text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
+          <p className="px-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gray">
             Company
           </p>
           <nav className="mt-3" aria-label="Mobile secondary navigation">
@@ -95,10 +95,10 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
                   <Link
                     href={link.href}
                     onClick={onClose}
-                    className="flex items-center justify-between rounded-xl px-3 py-3 text-base font-medium text-slate-800 transition hover:bg-indigo-50 hover:text-indigo-700"
+                    className="flex items-center justify-between rounded-xl px-3 py-3 text-base font-medium text-brand-ink transition hover:bg-brand-off hover:text-brand-red"
                   >
                     {link.label}
-                    <ArrowUpRight className="h-4 w-4 text-slate-400" aria-hidden="true" />
+                    <ArrowUpRight className="h-4 w-4 text-brand-gray" aria-hidden="true" />
                   </Link>
                 </li>
               ))}
@@ -106,15 +106,15 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
           </nav>
         </div>
 
-        <div className="border-t border-slate-100 p-5">
+        <div className="border-t border-brand-line p-5">
           <Link
             href="/contact"
             onClick={onClose}
-            className="flex w-full items-center justify-center rounded-xl bg-slate-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+            className="flex w-full items-center justify-center rounded-xl bg-brand-red px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-dark"
           >
             Let&apos;s Connect
           </Link>
-          <p className="mt-3 text-center text-xs text-slate-500">
+          <p className="mt-3 text-center text-xs text-brand-gray">
             hello@peonode.com
           </p>
         </div>

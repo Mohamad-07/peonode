@@ -41,7 +41,7 @@ const Header = () => {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 w-full border-b border-brand-line bg-white/90 backdrop-blur-xl">
         <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-[4.5rem] lg:px-8">
           <Link
             href="/"
@@ -59,7 +59,7 @@ const Header = () => {
           </Link>
 
           <nav className="hidden lg:flex lg:items-center" aria-label="Main navigation">
-            <ul className="flex items-center gap-1 rounded-full border border-slate-200 bg-slate-50/80 p-1">
+            <ul className="flex items-center gap-1 rounded-full border border-brand-line bg-brand-off/90 p-1">
               {navLinks.map((link) => {
                 const active = isActivePath(pathname, link.href);
                 return (
@@ -69,8 +69,8 @@ const Header = () => {
                       aria-current={active ? "page" : undefined}
                       className={`inline-flex items-center rounded-full px-4 py-2 text-sm font-medium transition ${
                         active
-                          ? "bg-white text-slate-950 shadow-sm"
-                          : "text-slate-600 hover:bg-white/70 hover:text-slate-950"
+                          ? "bg-white text-brand-ink shadow-sm"
+                          : "text-brand-gray hover:bg-white hover:text-brand-red"
                       }`}
                     >
                       {link.label}
@@ -84,7 +84,7 @@ const Header = () => {
           <div className="flex items-center gap-2">
             <Link
               href="/contact"
-              className="hidden rounded-full bg-slate-950 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800 lg:inline-flex"
+              className="hidden rounded-full bg-brand-red px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-dark lg:inline-flex"
             >
               Let&apos;s Connect
             </Link>
@@ -92,7 +92,7 @@ const Header = () => {
             <button
               type="button"
               onClick={() => setIsOpen(true)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-900 transition hover:bg-slate-50 lg:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-line bg-white text-brand-ink transition hover:bg-brand-off lg:hidden"
               aria-label="Open menu"
               aria-expanded={isOpen}
               aria-controls="mobile-navigation"
