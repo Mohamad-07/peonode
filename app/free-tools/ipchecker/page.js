@@ -14,13 +14,8 @@ import useNetworkData from "@/hooks/useNetworkData";
 import { ErrorNotice, MetricCard, ScanControls, ToolCrossLinks, formatDiagnosticErrors } from "@/components/NetworkToolUI";
 import { ToolHelpSection } from "@/components/ToolContent";
 import { 
-  ShieldCheckIcon, 
-  GlobeAltIcon, 
-  LockClosedIcon,
-  CheckCircleIcon,
-  UserGroupIcon,
-  ChartBarIcon,
-  ClockIcon
+  GlobeAltIcon,
+  UserGroupIcon
 } from '@heroicons/react/24/outline';
 
 const RESULT_GUIDE = [
@@ -91,6 +86,65 @@ const FAQS = [
     answer:
       'Yes. The check needs no sign-in, runs client-side, and is not used to build a browsing profile. You can optionally refine with live GPS, but that happens only after you grant browser permission.',
   },
+  {
+    question: 'How can I find my IP address?',
+    answer:
+      'The fastest way is to run the check at the top of this page — it shows your public IP number immediately. On a computer you can also find it manually: on Windows run ipconfig in Command Prompt, on macOS open System Settings > Network, and on a phone open the details of your current Wi-Fi network. Your public IP is what websites see; the same screens show your local IP for the router network.',
+  },
+  {
+    question: 'What is my local IP address and how is it different from my public IP?',
+    answer:
+      'Your local IP (for example 192.168.1.24) is the address your router assigns to your device inside your home or office network. Your public IP is the single address your whole network presents to the internet. Websites see the public IP; devices on your network communicate using the local IP. Check the local address in your network settings or with ipconfig (Windows) and ifconfig or ipconfig getifaddr en0 (macOS).',
+  },
+  {
+    question: 'How do I trace an IP address?',
+    answer:
+      'Copy the IP address you want to trace, paste it into PeoNode’s IP lookup tool, and read the country, region, city estimate, ISP, and network type it returns. Tracing shows the registered network area of the address — not the person using it and not a street-level location. Treat the result as a starting point for investigation, never as proof of identity.',
+  },
+  {
+    question: 'Can an IP address tracker find someone’s exact location?',
+    answer:
+      'No. IP geolocation maps an address to the registered network region of its provider, so the city can be off by tens of kilometres and the result describes the network, not a person. Exact location would require device-level data such as GPS permission, which no third party can obtain from an IP address alone.',
+  },
+  {
+    question: 'What IP address does Google see for me?',
+    answer:
+      'Google sees the same public IP address that every website sees — your network’s egress address, which may be your ISP’s or your VPN provider’s. Search “what is my ip” or run the check above to see that number yourself. If you use a VPN or mobile carrier NAT, the address Google logs may be shared with many other users.',
+  },
+  {
+    question: 'How do I find the IP address of www.google.com?',
+    answer:
+      'Resolve it with the DNS tools on your computer: run nslookup www.google.com in Command Prompt or Terminal, or dig www.google.com on macOS and Linux. PeoNode’s DNS propagation checker also shows the A records a domain resolves to from multiple locations. Note that www.google.com is served from many addresses that can vary by region.',
+  },
+  {
+    question: 'How do I check whether my IP address is in Great Britain?',
+    answer:
+      'Run the check above and read the country field. If it shows United Kingdom, your connection currently exits through a British network — either your ISP or a VPN endpoint. The region and city fields narrow it further, and the ISP field tells you which network is announcing the address.',
+  },
+];
+
+// Device-by-device steps for the "How to find my IP address" guide section.
+const FIND_IP_STEPS = [
+  {
+    os: 'Windows',
+    detail:
+      'Settings > Network & Internet > Ethernet (or Wi-Fi) > your connection shows the IPv4 address. In Command Prompt, ipconfig prints the same values.',
+  },
+  {
+    os: 'macOS',
+    detail:
+      'System Settings > Network shows the address next to your active connection. In Terminal, ipconfig getifaddr en0 returns the Wi-Fi address directly.',
+  },
+  {
+    os: 'iPhone & Android',
+    detail:
+      'On iPhone: Settings > Wi-Fi, then tap the connected network. On Android: Settings > Network & internet > internet, then tap the connected network.',
+  },
+  {
+    os: 'Router & other devices',
+    detail:
+      'Your router’s admin page (often 192.168.1.1) lists every device lease on the network. For the public address, use the check at the top of this page.',
+  },
 ];
 
 export default function IPCheckerPage() {
@@ -115,8 +169,8 @@ export default function IPCheckerPage() {
     operatingSystem: "Any",
     applicationCategory: "NetworkApplication",
     browserRequirements: "Requires JavaScript. Compatible with all major browsers.",
-    description: "Run a free IP address lookup to check my public IP, see IPv4 and IPv6 details, and review approximate location and network information.",
-    url: "https://peonode.com/free-tools/ipchecker/",
+    description: "Free IP address checker: find my IP address, see IPv4 and IPv6 details, review approximate location, and learn how to trace any IP address.",
+    url: "https://peonode.com/free-tools/ipchecker",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -131,7 +185,7 @@ export default function IPCheckerPage() {
         url: "https://peonode.com/peonode-logo.png",
       },
     },
-    featureList: "Public IP detection, ISP Lookup, Geolocation finding, IPv4/IPv6 check",
+    featureList: "Public IP detection, local IP vs public IP guide, ISP Lookup, Geolocation finding, IPv4/IPv6 check, how to trace an IP address guide",
   };
 
   // JSON-LD: FAQ schema
@@ -232,8 +286,8 @@ export default function IPCheckerPage() {
         <PageHero
           eyebrow="Free tool"
           title="What is my IP address?"
-          description="Get an instant IP address lookup: see your public IP, IPv4/IPv6 details, and approximate location without an account or setup."
-          actions={<a href="#diagnostic-tool" className="btn-primary">Run free IP lookup</a>}
+          description="Get my IP instantly: see your public IP number, IPv4/IPv6 details, and approximate location — then learn how to find your local IP or trace any IP address. No account or setup."
+          actions={<a href="#diagnostic-tool" className="btn-primary">Check my IP now</a>}
           breadcrumb={[
             { label: "Home", href: "/" },
             { label: "Free Tools", href: "/free-tools" },
@@ -483,123 +537,191 @@ export default function IPCheckerPage() {
         </div>
 
 
-        {/* Trust & Statistics Section - Creative Design */}
-        <section className="mb-20">
-          <div className="text-center mb-10">
-            <div className="inline-flex items-center bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-medium mb-4">
-              <CheckCircleIcon className="h-4 w-4 mr-2" />
-              Trusted by Thousands Worldwide
-            </div>
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Why Users Choose Our IP Checker
+        {/* ------------------------------------------------- How to find my IP */}
+        <section className="mb-16">
+          <div className="card p-6 sm:p-8">
+            <span className="eyebrow">Find my IP</span>
+            <h2 className="mt-4 text-2xl font-bold text-[#141414] sm:text-3xl">
+              How to find my IP address
             </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Join thousands of satisfied users who rely on our accurate, private, and instant IP detection tool.
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#555555] sm:text-base">
+              Your public IP is the number every website records when you connect — and it is
+              what this page shows at the top. The check needs no account and appears in
+              seconds. If you would rather find the address manually, or you need the local IP
+              your router assigned to your device, follow the steps below.
+            </p>
+
+            <h3 className="mt-8 text-lg font-bold text-[#141414] sm:text-xl">
+              Local IP vs public IP
+            </h3>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <div className="text-sm font-semibold text-[#141414]">Public IP address</div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  The single address your whole network presents to the internet. Websites
+                  record it when you connect, your ISP assigns it, and it can change when you
+                  reconnect or switch networks.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <div className="text-sm font-semibold text-[#141414]">Local IP address</div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  The private address your router hands out inside your home or office network —
+                  usually starting with 192.168. Only devices on the same network see it, and
+                  websites never do.
+                </p>
+              </div>
+            </div>
+
+            <h3 className="mt-8 text-lg font-bold text-[#141414] sm:text-xl">
+              Find your IP address on any device
+            </h3>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {FIND_IP_STEPS.map((step) => (
+                <div
+                  key={step.os}
+                  className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4"
+                >
+                  <div className="text-sm font-semibold text-[#141414]">{step.os}</div>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                    {step.detail}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <p className="mt-6 text-sm leading-relaxed text-[#555555]">
+              Want the number your connection presents to the internet?{" "}
+              <a href="#diagnostic-tool" className="link-inline">
+                Run the IP check at the top of the page
+              </a>{" "}
+              — it is the same address a site such as Google would log for you.
             </p>
           </div>
+        </section>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-            <div className="bg-gradient-to-br from-blue-50 to-white rounded-xl p-6 border border-blue-100 shadow-sm hover:shadow-md transition-shadow duration-300">
-              <div className="flex items-center mb-4">
-                <div className="p-3 bg-blue-100 rounded-lg mr-4">
-                  <UserGroupIcon className="h-6 w-6 text-blue-600" />
+        {/* ------------------------------------------------------- Trace an IP */}
+        <section className="mb-16">
+          <div className="card p-6 sm:p-8">
+            <span className="eyebrow">Trace an IP</span>
+            <h2 className="mt-4 text-2xl font-bold text-[#141414] sm:text-3xl">
+              How to trace an IP address
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#555555] sm:text-base">
+              A trace answers one question: which registered network does this address belong
+              to? It takes three steps, and it has honest limits — an IP address never points
+              at a person or a street.
+            </p>
+            <ol className="mt-6 grid gap-4 sm:grid-cols-3">
+              <li className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E50914] text-xs font-bold text-white">
+                  1
+                </span>
+                <div className="mt-3 text-sm font-semibold text-[#141414]">
+                  Copy the IP address
                 </div>
-                <div>
-                  <div className="text-3xl font-bold text-blue-600">10K+</div>
-                  <div className="text-sm text-gray-500">Monthly Active Users</div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  Take it from a server log, a comment, a game chat, or anywhere else the
+                  address was recorded.
+                </p>
+              </li>
+              <li className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E50914] text-xs font-bold text-white">
+                  2
+                </span>
+                <div className="mt-3 text-sm font-semibold text-[#141414]">
+                  Run it through an IP lookup
                 </div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  PeoNode&rsquo;s{" "}
+                  <a href="/free-tools/iplookup" className="link-inline">
+                    free IP lookup tool
+                  </a>{" "}
+                  returns the country, region, city estimate, ISP, and network type for any
+                  address you paste in.
+                </p>
+              </li>
+              <li className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E50914] text-xs font-bold text-white">
+                  3
+                </span>
+                <div className="mt-3 text-sm font-semibold text-[#141414]">
+                  Read it as a network, not a person
+                </div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  The result describes where the provider registered the block — useful as a
+                  starting clue, never as proof of who is behind it.
+                </p>
+              </li>
+            </ol>
+            <div className="mt-6 rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+              <div className="text-sm font-semibold text-[#141414]">
+                Why an IP tracker cannot give an exact location
               </div>
-              <p className="text-gray-600 text-sm">
-                Trusted by individuals and professionals worldwide for accurate IP detection.
-              </p>
-            </div>
-
-            <div className="bg-gradient-to-br from-green-50 to-white rounded-xl p-6 border border-green-100 shadow-sm hover:shadow-md transition-shadow duration-300">
-              <div className="flex items-center mb-4">
-                <div className="p-3 bg-green-100 rounded-lg mr-4">
-                  <ChartBarIcon className="h-6 w-6 text-green-600" />
-                </div>
-                <div>
-                  <div className="text-3xl font-bold text-green-600">99.9%</div>
-                  <div className="text-sm text-gray-500">Accuracy Rate</div>
-                </div>
-              </div>
-              <p className="text-gray-600 text-sm">
-                Industry-leading precision in IP geolocation and network data detection.
-              </p>
-            </div>
-
-            <div className="bg-gradient-to-br from-purple-50 to-white rounded-xl p-6 border border-purple-100 shadow-sm hover:shadow-md transition-shadow duration-300">
-              <div className="flex items-center mb-4">
-                <div className="p-3 bg-purple-100 rounded-lg mr-4">
-                  <ClockIcon className="h-6 w-6 text-purple-600" />
-                </div>
-                <div>
-                  <div className="text-3xl font-bold text-purple-600">&lt;1s</div>
-                  <div className="text-sm text-gray-500">Instant Results</div>
-                </div>
-              </div>
-              <p className="text-gray-600 text-sm">
-                Get your IP information instantly with our optimized detection system.
-              </p>
-            </div>
-
-            <div className="bg-gradient-to-br from-amber-50 to-white rounded-xl p-6 border border-amber-100 shadow-sm hover:shadow-md transition-shadow duration-300">
-              <div className="flex items-center mb-4">
-                <div className="p-3 bg-amber-100 rounded-lg mr-4">
-                  <ShieldCheckIcon className="h-6 w-6 text-amber-600" />
-                </div>
-                <div>
-                  <div className="text-3xl font-bold text-amber-600">100%</div>
-                  <div className="text-sm text-gray-500">Privacy Focused</div>
-                </div>
-              </div>
-              <p className="text-gray-600 text-sm">
-                No data storage or tracking. Your privacy is our priority.
+              <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                IP geolocation maps an address to the registered network region of its
+                provider, so the estimated city can be off by tens of kilometres. No service
+                can derive a street address, a device, or GPS coordinates from an IP alone —
+                that would require data only the device itself can grant. Treat every location
+                result as an estimate and combine it with other evidence before drawing
+                conclusions.
               </p>
             </div>
           </div>
+        </section>
 
-
-
-
-          {/* Expert Section */}
-          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-8 border border-blue-200">
-            <div className="flex flex-col lg:flex-row items-center">
-              <div className="lg:w-2/3 lg:pr-8 mb-6 lg:mb-0">
-                <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                  Built by PeoNode Experts
-                </h3>
-                <p className="text-gray-700 mb-4">
-                  Our team of web hosting specialists, network engineers, and cybersecurity experts ensure every tool is:
+        {/* ----------------------------------------- Why this tool / how it works */}
+        <section className="mb-16">
+          <div className="card p-6 sm:p-8">
+            <span className="eyebrow">Why this tool</span>
+            <h2 className="mt-4 text-2xl font-bold text-[#141414] sm:text-3xl">
+              Why use this IP checker
+            </h2>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <div className="text-sm font-semibold text-[#141414]">
+                  Runs in your browser
+                </div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  The lookup happens directly from your device over HTTPS — PeoNode servers
+                  never receive or log the result.
                 </p>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                  <div className="flex items-center">
-                    <CheckCircleIcon className="h-5 w-5 text-green-500 mr-2 flex-shrink-0" />
-                    <span className="text-gray-700">Accurate & Reliable</span>
-                  </div>
-                  <div className="flex items-center">
-                    <CheckCircleIcon className="h-5 w-5 text-green-500 mr-2 flex-shrink-0" />
-                    <span className="text-gray-700">Transparent & Trustworthy</span>
-                  </div>
-                  <div className="flex items-center">
-                    <CheckCircleIcon className="h-5 w-5 text-green-500 mr-2 flex-shrink-0" />
-                    <span className="text-gray-700">Privacy-First Design</span>
-                  </div>
-                  <div className="flex items-center">
-                    <CheckCircleIcon className="h-5 w-5 text-green-500 mr-2 flex-shrink-0" />
-                    <span className="text-gray-700">Continuously Updated</span>
-                  </div>
-                </div>
               </div>
-              <div className="lg:w-1/3 text-center lg:text-right">
-                <div className="inline-block bg-white px-6 py-4 rounded-lg shadow-sm border border-gray-200">
-                  <div className="text-4xl font-bold text-blue-600 mb-2">24/7</div>
-                  <div className="text-sm text-gray-600">Tool Availability</div>
-                  <div className="text-xs text-gray-500 mt-1">Always accessible</div>
+              <div className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <div className="text-sm font-semibold text-[#141414]">Free, no signup</div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  No account, no daily limit, no credit card — run the check as often as you
+                  need.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <div className="text-sm font-semibold text-[#141414]">
+                  Full network profile
                 </div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  IPv4 and IPv6, ISP, proxy flags, location estimate, device, and browser —
+                  one scan, one screen.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] p-4">
+                <div className="text-sm font-semibold text-[#141414]">Optional GPS refine</div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#555555]">
+                  Compare the IP estimate with your real position — only after you grant
+                  browser permission, and only for this tab.
+                </p>
               </div>
             </div>
+
+            <h3 className="mt-8 text-lg font-bold text-[#141414] sm:text-xl">
+              How this IP lookup works
+            </h3>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#555555] sm:text-base">
+              When you open this page, your browser already knows the address it is using. It
+              requests the matching network and location details over HTTPS, and the response
+              is rendered straight into the result cards above. Nothing is written to PeoNode
+              servers — the data lives in this browser tab only, which is why leaving the tab
+              clears it.
+            </p>
           </div>
         </section>
           </div>
