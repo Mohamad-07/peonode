@@ -29,7 +29,7 @@ const instrumentSerif = Instrument_Serif({
 export const viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0f172a",
+  themeColor: "#E50914",
 };
 
 export const metadata = {

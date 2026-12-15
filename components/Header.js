@@ -52,8 +52,8 @@ const Header = () => {
               src={logo}
               alt="PeoNode"
               className="h-9 w-auto sm:h-10"
-              width={640}
-              height={109}
+              width={693}
+              height={185}
               priority
             />
           </Link>

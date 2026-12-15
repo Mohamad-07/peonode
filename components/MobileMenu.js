@@ -48,8 +48,8 @@ const MobileMenu = ({ navLinks = [], secondaryLinks = [], onClose }) => {
               src={logo}
               alt="PeoNode"
               className="h-8 w-auto"
-              width={640}
-              height={109}
+              width={693}
+              height={185}
             />
           </Link>
           <button
