@@ -45,6 +45,10 @@ const TOOL_META = {
     title: "User-Agent Inspector",
     description: "Decode your user-agent into browser, OS, device, and crawler details.",
   },
+  "/free-tools/ai-image-detector": {
+    title: "AI Image Detector",
+    description: "Check whether a photo is real, AI-generated, or AI-edited with a confidence score.",
+  },
 };
 
 // Short, natural anchor text for article links (unique per target page).
@@ -105,6 +109,7 @@ const PILLAR_TEXT = {
   C: "compress images before you optimise speed",
   D: "browse all hosting reviews and comparisons",
   E: "explore all free developer tools",
+  G: "check an image with the free AI image detector",
 };
 
 /**

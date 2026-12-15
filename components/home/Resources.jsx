@@ -28,6 +28,7 @@ const tools = [
   { label: "DNS Propagation", href: "/free-tools/dns-propagation" },
   { label: "IP Checker", href: "/free-tools/ipchecker" },
   { label: "Image Compressor", href: "/free-tools/image-compressor" },
+  { label: "AI Image Detector", href: "/free-tools/ai-image-detector" },
   { label: "Proxy Detector", href: "/free-tools/proxy-detector" },
   { label: "Privacy Audit", href: "/free-tools/privacy-audit" },
 ];

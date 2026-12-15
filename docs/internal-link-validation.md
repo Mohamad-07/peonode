@@ -1,8 +1,8 @@
 # Internal Link Validation Report
 
-Generated: 2026-12-14T08:16:16.498Z
-Routes known: 78
-Files scanned: 207
+Generated: 2026-12-15T08:31:01.656Z
+Routes known: 79
+Files scanned: 211
 
 ## Broken internal links (0)
 
@@ -10,7 +10,8 @@ Files scanned: 207
 
 ## Trailing-slash links (0)
 
-## Duplicate links within a file (28)
+## Duplicate links within a file (29)
+- app/free-tools/ai-image-detector/page.jsx -> /free-tools (x2)
 - app/free-tools/page.jsx -> /free-tools/hosting-recommender (x2)
 - app/services/ai-automation/page.js -> /contact (x2)
 - app/services/ai-seo/page.js -> /contact (x2)

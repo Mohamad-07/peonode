@@ -43,6 +43,7 @@ export default function sitemap() {
     { path: '/free-tools/proxy-detector', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/free-tools/privacy-audit', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/free-tools/user-agent-inspector', changeFrequency: 'weekly', priority: 0.9 },
+    { path: '/free-tools/ai-image-detector', changeFrequency: 'weekly', priority: 0.9 },
   ].map((route) => ({
     ...route,
     lastModified: currentDate,

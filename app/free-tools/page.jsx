@@ -15,6 +15,7 @@ import {
   ShieldAlert,
   ScanEye,
   MonitorSmartphone,
+  ScanSearch,
 } from "lucide-react";
 
 export const metadata = createMetadata({
@@ -51,6 +52,15 @@ const ToolsPage = () => {
         "Compress JPG, PNG, WebP & GIF images instantly with AI. Reduce file size by up to 80% without quality loss. Perfect for SEO & faster websites.",
       url: "/free-tools/image-compressor",
       bg: "from-cyan-500 to-blue-500",
+      featured: true
+    },
+    {
+      icon: <ScanSearch className="w-8 h-8 text-white" />,
+      title: "AI Image Detector",
+      description:
+        "Check whether a photo is real, AI-generated, or AI-edited. Get a verdict with a confidence score — free, no signup, no daily limit.",
+      url: "/free-tools/ai-image-detector",
+      bg: "from-red-500 to-rose-600",
       featured: true
     },
     {
