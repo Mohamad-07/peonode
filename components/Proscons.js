@@ -4,8 +4,8 @@ import { CheckCircle, XCircle } from "lucide-react";
 
 const ProsConsCard = ({ pros = [], cons = [], title = "Pros and Cons" }) => {
   return (
-    <section className="w-full py-10 px-4">
-      <div className="max-w-5xl mx-auto">
+    <section className="w-full py-10">
+      <div>
 
         {/* Cards Wrapper */}
         <div className="grid md:grid-cols-2 gap-6">

@@ -8,7 +8,7 @@ import AffiliateLink from "@/components/AffiliateLink";
 
 const EmailHostingContent = () => {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
 
       {/* Top Image Section */}
       <section className="container mx-auto max-w-6xl px-4 pt-10">
@@ -1119,7 +1119,7 @@ const EmailHostingContent = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 };
 
@@ -1168,6 +1168,8 @@ const emailHosting = {
     "email hosting services",
     "business email provider",
   ],
+  columnClass: "max-w-6xl mx-auto px-4",
+
   content: EmailHostingContent,
 };
 

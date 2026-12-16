@@ -5,7 +5,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 
 const UltimateWebsiteCachingGuideContent = () => {
   return (
-    <main>
+    <div>
        <img
         src="https://res.cloudinary.com/dpgspconw/image/upload/v1769260255/boost_your_website_hfd2x3.png"
         alt="Website caching guide covering browser, server, and CDN cache configuration"
@@ -489,7 +489,7 @@ echo "Cache warming complete!"`}
 
         {/* CTA */}
       </section>
-    </main>
+    </div>
   )
 }
 
@@ -531,6 +531,8 @@ const ultimateWebsiteCachingGuide = {
     "reduce server load with caching",
     "reduce hosting load with caching"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: UltimateWebsiteCachingGuideContent,
 }
 

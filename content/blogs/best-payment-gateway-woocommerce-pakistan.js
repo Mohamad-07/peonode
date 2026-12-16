@@ -122,7 +122,7 @@ const JumpLinks = () => (
 );
 
 const BestPaymentGatewayWooCommercePakistanContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
 
     <section className="relative flex w-full items-center justify-center overflow-hidden bg-gradient-to-br from-emerald-950 via-slate-900 to-indigo-950 text-white">
@@ -682,7 +682,7 @@ const BestPaymentGatewayWooCommercePakistanContent = () => (
         before implementation.
       </p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

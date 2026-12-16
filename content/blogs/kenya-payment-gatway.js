@@ -138,7 +138,7 @@ const JumpLinks = () => (
 );
 
 const KenyaPaymentGatewayContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
 
     <section className="relative flex w-full items-center justify-center overflow-hidden bg-gradient-to-br from-emerald-950 via-teal-950 to-slate-950 text-white">
@@ -885,7 +885,7 @@ const KenyaPaymentGatewayContent = () => (
         advice.
       </p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

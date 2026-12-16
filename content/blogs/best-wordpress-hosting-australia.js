@@ -108,7 +108,7 @@ const BestWordPressHostingAustraliaContent = () => {
   ];
 
   return (
-    <main>
+    <div>
       <section className="container mx-auto px-5 md:px-0 max-w-3xl py-10 font-serif leading-relaxed text-lg text-gray-800 space-y-6">
         <figure>
           <img
@@ -1139,7 +1139,7 @@ const BestWordPressHostingAustraliaContent = () => {
       <AuthorBox />
 
       <FaqJsonLd />
-    </main>
+    </div>
   );
 };
 
@@ -1175,6 +1175,8 @@ const bestWordpressHostingAustralia = {
     "wordpress hosting renewal prices australia",
     "which wordpress host is best in australia",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: BestWordPressHostingAustraliaContent,
 };
 

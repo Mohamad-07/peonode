@@ -133,7 +133,7 @@ const HostisoContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -679,7 +679,7 @@ const HostisoContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -706,6 +706,8 @@ const hostisoReview = {
     "cheap European hosting",
     "Hostiso features"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: HostisoContent,
 };
 

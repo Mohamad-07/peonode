@@ -931,6 +931,8 @@ const bestAiWebsiteBuilders = {
     "ai store builder",
     "website builder comparison",
   ],
+  columnClass: "max-w-none",
+
   content: AiWebsiteBuildersContent,
 };
 

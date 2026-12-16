@@ -124,7 +124,7 @@ const JumpLinks = () => (
 );
 
 const StripePaymentGatewayAustraliaContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
 
     <section className="relative flex w-full items-center justify-center overflow-hidden bg-gradient-to-br from-indigo-950 via-slate-900 to-sky-950 text-white">
@@ -570,7 +570,7 @@ const StripePaymentGatewayAustraliaContent = () => (
         advice. Confirm all terms with Stripe.
       </p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

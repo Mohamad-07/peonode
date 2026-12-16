@@ -5,7 +5,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 
 const QuickImageOptimizationGuideContent = () => {
   return (
-    <main>
+    <div>
     <img
         src="https://res.cloudinary.com/dpgspconw/image/upload/v1769267277/13_aucbov.png"
         alt="Image optimization guide showing image compression and format choices"
@@ -475,7 +475,7 @@ const QuickImageOptimizationGuideContent = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   )
 }
 
@@ -519,6 +519,8 @@ const quickImageOptimizationGuide = {
     "quick website performance boost",
     "simple site speed improvements",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: QuickImageOptimizationGuideContent,
 }
 

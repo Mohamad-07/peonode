@@ -9,7 +9,7 @@ import AffiliateLink from "@/components/AffiliateLink";
 
 const SharedHostingContent = () => {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
 
       {/* Top Image Section */}
       <section className="container mx-auto max-w-6xl px-4 pt-10">
@@ -1226,7 +1226,7 @@ const SharedHostingContent = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 };
 
@@ -1274,6 +1274,8 @@ const sharedHosting = {
     "hosting for beginners",
     "small business hosting"
   ],
+  columnClass: "max-w-6xl mx-auto px-4",
+
   content: SharedHostingContent,
 };
 

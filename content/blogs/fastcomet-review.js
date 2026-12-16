@@ -12,7 +12,7 @@ import { getAffiliateUrl } from "@/lib/affiliates";
 
 const FastCometContent = () => {
   return (
-    <main>
+    <div>
 
       {/* Comprehensive JSON-LD Structured Data */}
       <script
@@ -77,7 +77,7 @@ const FastCometContent = () => {
 
       {/* Hero Content Section */}
       <section className="py-16 md:py-20">
-        <div className="container mx-auto px-4 max-w-6xl">
+        <div className="container mx-auto px-5 md:px-0 max-w-5xl">
           <div className="text-center max-w-4xl mx-auto">
             <span className="inline-block mb-6 px-4 py-2 text-sm font-semibold text-blue-700 bg-blue-100 rounded-full shadow-sm">
               UPDATED: {new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })} •
@@ -1583,7 +1583,7 @@ const FastCometContent = () => {
 </div>
 
       <AuthorBox />
-    </main>
+    </div>
   )
 }
 
@@ -1624,6 +1624,8 @@ const fastcomet = {
     "FastComet real test results",
     "FastComet 90-day review"
   ],
+  columnClass: "max-w-5xl mx-auto px-5 md:px-0",
+
   content: FastCometContent,
 }
 

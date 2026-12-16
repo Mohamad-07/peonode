@@ -137,7 +137,7 @@ const MissHostingContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -680,7 +680,7 @@ const MissHostingContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -711,6 +711,8 @@ const misshosting = {
     "MissHosting uptime",
     "danish web hosting",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: MissHostingContent,
 };
 

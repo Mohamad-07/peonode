@@ -4,7 +4,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import QuickSummary from "@/components/QuickSummary";
 
 const VirtualCardsPakistanContent = () => (
-  <main>
+  <div>
     <section className="relative flex h-64 items-center justify-center overflow-hidden bg-teal-950 text-white md:h-80">
       <img src="/online-banking-banner-website-internet-mobile-phone-blue-background-electronic-bank-payment-copy-space-digital-204929150.webp" alt="Digital banking interface for international online payments" className="absolute inset-0 h-full w-full object-cover opacity-40" />
       <div className="relative max-w-4xl px-6 text-center">
@@ -75,7 +75,7 @@ const VirtualCardsPakistanContent = () => (
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. This is general information, not tax or financial advice. Confirm current terms with the card issuer and FBR.</p>
       <p className="text-base"><Link href="/services" className="text-emerald-800 underline">See PeoNode digital marketing services</Link> for help planning and tracking ad campaigns.</p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

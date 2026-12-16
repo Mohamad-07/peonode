@@ -4,7 +4,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import QuickSummary from "@/components/QuickSummary";
 
 const WisePakistanContent = () => (
-  <main>
+  <div>
     <section className="relative flex h-64 items-center justify-center overflow-hidden bg-emerald-950 text-white md:h-80">
       <img src="/online-banking-banner-website-internet-mobile-phone-blue-background-electronic-bank-payment-copy-space-digital-204929150.webp" alt="Online banking and international payments" className="absolute inset-0 h-full w-full object-cover opacity-45" />
       <div className="relative max-w-4xl px-6 text-center">
@@ -57,7 +57,7 @@ const WisePakistanContent = () => (
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. This is general information, not financial, tax, or legal advice. Provider terms and eligibility can change.</p>
       <p className="text-base"><Link href="/contact" className="text-emerald-800 underline">Contact PeoNode</Link> with corrections or source updates.</p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

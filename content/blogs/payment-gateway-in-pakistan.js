@@ -123,7 +123,7 @@ const JumpLinks = () => (
 );
 
 const PaymentGatewayPakistanContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
 
     <section className="relative flex w-full items-center justify-center overflow-hidden bg-emerald-950 text-white">
@@ -772,7 +772,7 @@ const PaymentGatewayPakistanContent = () => (
         labelled check with provider.
       </p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

@@ -8,7 +8,7 @@ import AffiliateLink from "@/components/AffiliateLink";
 
 const HostingDotComReviewContent = () => {
   return (
-    <main>
+    <div>
       {/* Cover Section */}
       <section className="">
         <img
@@ -20,7 +20,7 @@ const HostingDotComReviewContent = () => {
 
       {/* Author Credibility & Testing Methodology */}
       <div className="bg-gradient-to-r from-gray-50 to-blue-50 border-b border-gray-200 py-6">
-        <div className="container mx-auto px-4 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-0 max-w-4xl">
           <div className="flex flex-col md:flex-row items-start md:items-center gap-6">
             <div className="flex items-center">
               <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-cyan-600 rounded-full flex items-center justify-center text-white text-2xl font-bold">
@@ -46,7 +46,7 @@ const HostingDotComReviewContent = () => {
 
       {/* Quick Navigation */}
       <div className="sticky top-0 z-40 bg-white border-b border-gray-200 py-3">
-        <div className="container mx-auto px-4 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-0 max-w-4xl">
           <div className="flex flex-wrap gap-2 justify-center text-sm">
             <a href="#overview" className="text-gray-600 hover:text-blue-600 px-3 py-1 hover:bg-blue-50 rounded">Overview</a>
             <a href="#performance" className="text-gray-600 hover:text-blue-600 px-3 py-1 hover:bg-blue-50 rounded">Performance</a>
@@ -1097,7 +1097,7 @@ const HostingDotComReviewContent = () => {
           </p>
         </div>
       </section>
-    </main>
+    </div>
   )
 }
 
@@ -1154,6 +1154,8 @@ const hostingDotComReview = {
 
 
   ],
+  columnClass: "max-w-4xl mx-auto px-4 md:px-0",
+
   content: HostingDotComReviewContent,
 }
 

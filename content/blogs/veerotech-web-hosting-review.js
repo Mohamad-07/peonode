@@ -132,7 +132,7 @@ const VeeroTechContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -660,7 +660,7 @@ const VeeroTechContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -687,6 +687,8 @@ const veerotechReview = {
     "VeeroTech WordPress",
     "web hosting with good support"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: VeeroTechContent,
 };
 

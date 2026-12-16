@@ -9,7 +9,7 @@ import PerformanceFeedback from "@/components/PerformanceFeedback"
 
 const JetHostReviewContent = () => {
   return (
-    <main>
+    <div>
       {/* Cover Section with Breadcrumbs */}
       <section className="relative w-full h-72 md:h-96 flex items-center justify-center  text-white">
         <img
@@ -380,7 +380,7 @@ const JetHostReviewContent = () => {
 
       </section>
       <AuthorBox />
-    </main>
+    </div>
   )
 }
 
@@ -417,6 +417,8 @@ const JetHostReview = {
     "JetHost for small businesses",
     "JetHost ecommerce hosting"
   ],
+  columnClass: "max-w-5xl mx-auto px-5 md:px-0",
+
   content: JetHostReviewContent,
 }
 

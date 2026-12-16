@@ -281,7 +281,7 @@ const ScalaHostingContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -980,7 +980,7 @@ const ScalaHostingContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -1007,6 +1007,8 @@ const scalahosting = {
     "ScalaHosting features",
     "best VPS hosting"
   ],
+  columnClass: "max-w-4xl mx-auto px-5 md:px-0",
+
   content: ScalaHostingContent,
 };
 

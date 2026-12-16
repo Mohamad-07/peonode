@@ -7,7 +7,7 @@ import HostInfoBox from "@/components/HostInfoBox";
 
 const BestHostingContent = () => {
   return (
-    <main>
+    <div>
       {/* Cover / header (you can replace image & alt as needed) */}
       <section className="relative w-full h-72 md:h-96 flex items-center justify-center bg-gray-800 text-white">
         <img
@@ -453,7 +453,7 @@ const BestHostingContent = () => {
           buttonLink={getAffiliateVariantUrl("jethost", "deep-link-lowercase-aid")}
         />
       </section>
-    </main>
+    </div>
   );
 };
 
@@ -479,6 +479,8 @@ const bestHosting = {
     "beginner blog hosting recommendations",
     "cheap reliable web hosting for WordPress",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: BestHostingContent,
 };
 

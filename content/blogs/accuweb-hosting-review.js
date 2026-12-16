@@ -289,7 +289,7 @@ const AccuWebHostingContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -983,7 +983,7 @@ const AccuWebHostingContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -1010,6 +1010,8 @@ const accuweb = {
     "SSD hosting",
     "20+ data centers"
   ],
+  columnClass: "max-w-4xl mx-auto px-5 md:px-0",
+
   content: AccuWebHostingContent,
 };
 

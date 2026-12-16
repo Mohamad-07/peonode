@@ -4,7 +4,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import QuickSummary from "@/components/QuickSummary";
 
 const FacebookReelsPakistanContent = () => (
-  <main>
+  <div>
     <section className="relative flex h-64 items-center justify-center overflow-hidden bg-blue-950 text-white md:h-80">
       <img src="/blog-banner-1200x675.webp" alt="Creator publishing video content for social platforms" className="absolute inset-0 h-full w-full object-cover opacity-35" />
       <div className="relative max-w-4xl px-6 text-center">
@@ -63,7 +63,7 @@ const FacebookReelsPakistanContent = () => (
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. Meta changes programs and eligibility. This is general information, not legal or tax advice.</p>
       <p className="text-base"><Link href="/services" className="text-emerald-800 underline">Explore PeoNode content and digital marketing services</Link>.</p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

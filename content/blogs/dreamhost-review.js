@@ -149,7 +149,7 @@ const DreamHostContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -870,7 +870,7 @@ const DreamHostContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -897,6 +897,8 @@ const dreamhost = {
     "DreamHost features",
     "DreamHost speed test"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: DreamHostContent,
 };
 

@@ -132,7 +132,7 @@ const Cloud86Content = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -653,7 +653,7 @@ const Cloud86Content = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -687,6 +687,8 @@ const cloud86Review = {
     "Cloud86 vs Hostinger",
     "Cloud86 hosting plans"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: Cloud86Content,
 };
 

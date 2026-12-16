@@ -144,7 +144,7 @@ const CrazyDomainsContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -704,7 +704,7 @@ const CrazyDomainsContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -753,6 +753,8 @@ const crazydomainsReview = {
     "best hosting australia 2026"
 
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: CrazyDomainsContent,
 };
 

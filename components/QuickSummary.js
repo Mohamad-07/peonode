@@ -4,8 +4,8 @@ import { CheckCircle, Zap, Star, Info } from "lucide-react";
 
 const QuickSummary = ({ intro, points = [] }) => {
   return (
-    <section className="w-full py-12 px-4 bg-gray-50">
-      <div className="max-w-5xl mx-auto">
+    <section className="w-full py-12 bg-gray-50">
+      <div>
         {/* Title */}
         <h2 className="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-6">
           Quick Summary

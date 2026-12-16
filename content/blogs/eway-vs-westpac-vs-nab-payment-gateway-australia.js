@@ -129,7 +129,7 @@ const JumpLinks = () => (
 );
 
 const EwayVsWestpacVsNabContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
 
     <section className="relative flex w-full items-center justify-center overflow-hidden bg-gradient-to-br from-sky-950 via-slate-900 to-indigo-950 text-white">
@@ -608,7 +608,7 @@ const EwayVsWestpacVsNabContent = () => (
         advice. Verify all terms with the provider before applying.
       </p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

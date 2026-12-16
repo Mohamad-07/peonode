@@ -132,7 +132,7 @@ const InterServerContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -643,7 +643,7 @@ const InterServerContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -670,6 +670,8 @@ const interServerReview = {
     "web hosting for bloggers",
     "affordable web hosting 2025"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: InterServerContent,
 };
 

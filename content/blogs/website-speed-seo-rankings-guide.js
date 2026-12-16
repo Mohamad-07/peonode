@@ -6,7 +6,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 
 const WebsiteSpeedSEORankingsContent = () => {
   return (
-    <main>
+    <div>
       {/* Cover Section */}
       <section className="relative w-full h-72 md:h-96 flex items-center justify-center bg-gradient-to-r from-red-800 to-orange-700 text-white">
         <div className="absolute inset-0 bg-black opacity-50"></div>
@@ -663,7 +663,7 @@ const WebsiteSpeedSEORankingsContent = () => {
           buttonLink="https://peonode.com/speed-audit"
         />
       </section>
-    </main>
+    </div>
   )
 }
 
@@ -696,6 +696,8 @@ const websiteSpeedSEORankingsGuide = {
     "speed and search rankings",
     "technical SEO speed"
   ],
+  columnClass: "max-w-4xl mx-auto px-5 md:px-0",
+
   content: WebsiteSpeedSEORankingsContent,
 }
 

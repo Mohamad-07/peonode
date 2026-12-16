@@ -142,6 +142,9 @@ const BlogPage = ({ params }) => {
   const modifiedIso = toIso(modifiedDate(blog))
   const updatedLabel = displayDateLong(blog)
   const jsonLd = buildJsonLd(blog)
+  // Content column contract: breadcrumbs, title and body text share one edge.
+  // Pages whose body uses a wider column declare it via blog.columnClass.
+  const columnClass = blog.columnClass || 'max-w-3xl mx-auto px-5'
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
@@ -159,7 +162,7 @@ const BlogPage = ({ params }) => {
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
           <nav
             aria-label="Breadcrumb"
-            className="flex items-center gap-2 text-sm font-medium text-slate-500"
+            className={`flex items-center gap-2 text-sm font-medium text-slate-500 ${columnClass}`}
           >
             <Link
               href="/"
@@ -180,7 +183,7 @@ const BlogPage = ({ params }) => {
             </span>
           </nav>
 
-          <header className="mt-8 max-w-4xl">
+          <header className={`mt-8 ${columnClass}`}>
             <div className="flex flex-wrap gap-2">
               {blog.categories?.map((category, index) => (
                 <span

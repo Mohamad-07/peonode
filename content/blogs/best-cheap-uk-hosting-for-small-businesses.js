@@ -8,7 +8,7 @@ import AffiliateLink from "@/components/AffiliateLink";
 
 const BestUKHostingContent = () => {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
 
       {/* Top Image Section */}
       <section className="container mx-auto max-w-6xl px-4 pt-10">
@@ -1161,7 +1161,7 @@ const BestUKHostingContent = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 };
 
@@ -1202,6 +1202,8 @@ const bestUkHosting = {
     "uk hosting for portfolios",
     "uk hosting for personal websites",
   ],
+  columnClass: "max-w-6xl mx-auto px-4",
+
   content: BestUKHostingContent,
 };
 

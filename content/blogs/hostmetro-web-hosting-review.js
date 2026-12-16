@@ -133,7 +133,7 @@ const HostmetroContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -581,7 +581,7 @@ const HostmetroContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -608,6 +608,8 @@ const hostmetroReview = {
     "web hosting for beginners",
     "affordable web hosting"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: HostmetroContent,
 };
 

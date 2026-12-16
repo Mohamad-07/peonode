@@ -149,7 +149,7 @@ const A2HostingContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -808,7 +808,7 @@ const A2HostingContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -835,6 +835,8 @@ const a2hosting = {
     "web hosting for speed",
     "A2 Hosting features"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: A2HostingContent,
 };
 

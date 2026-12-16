@@ -129,7 +129,7 @@ const TEST_CHECKS = [
 ];
 
 const BluehostAiBuilderReviewContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
 
     <section className="container mx-auto px-5 md:px-0 max-w-3xl py-10 font-serif leading-relaxed text-lg text-gray-800 space-y-6">
@@ -958,7 +958,7 @@ const BluehostAiBuilderReviewContent = () => (
     </section>
 
     <AuthorBox />
-  </main>
+  </div>
 );
 
 const bluehostAiBuilderReview = {
@@ -992,6 +992,8 @@ const bluehostAiBuilderReview = {
     "Bluehost AI Builder",
     
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: BluehostAiBuilderReviewContent,
 };
 

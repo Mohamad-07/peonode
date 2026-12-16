@@ -5,7 +5,7 @@ import QuickSummary from "@/components/QuickSummary";
 import PakistanPayoutCalculator from "@/components/PakistanPayoutCalculator";
 
 const PayoneerPakistanContent = () => (
-  <main>
+  <div>
     <section className="relative flex h-64 items-center justify-center overflow-hidden bg-emerald-950 text-white md:h-80">
       <img src="/blog-banner-1200x675.webp" alt="Comparing international freelancer payout options" className="absolute inset-0 h-full w-full object-cover opacity-40" />
       <div className="relative max-w-4xl px-6 text-center">
@@ -62,7 +62,7 @@ const PayoneerPakistanContent = () => (
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. Fee details are provider-controlled and can change. This is general information, not financial advice.</p>
       <p className="text-base"><Link href="/contact" className="text-emerald-800 underline">Send us a dated quote or correction</Link>; private account details should be removed.</p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

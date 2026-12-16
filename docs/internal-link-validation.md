@@ -1,6 +1,6 @@
 # Internal Link Validation Report
 
-Generated: 2026-12-15T08:31:01.656Z
+Generated: 2026-12-16T06:01:51.675Z
 Routes known: 79
 Files scanned: 211
 

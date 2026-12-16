@@ -32,7 +32,7 @@ const BlueHostReviewContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       {/* Comprehensive JSON-LD Structured Data */}
       <script
@@ -85,7 +85,7 @@ const BlueHostReviewContent = () => {
       />
 
       
-      <section className="container mx-auto max-w-6xl px-4 pt-10">
+      <section className="container mx-auto px-5 md:px-0 max-w-5xl pt-10">
         <img
           src="https://res.cloudinary.com/dpgspconw/image/upload/v1769602185/bluehost_xnoyag.jpg"
           alt="Bluehost hosting review covering current plan pricing and features"
@@ -97,7 +97,7 @@ const BlueHostReviewContent = () => {
       </section>
             {/* Hero Content Section */}
             <section className="py-16 md:py-20">
-        <div className="container mx-auto px-4 max-w-6xl">
+        <div className="container mx-auto px-5 md:px-0 max-w-5xl">
           <div className="text-center max-w-4xl mx-auto">
 
             {/* Trust Badge */}
@@ -2209,7 +2209,7 @@ const BlueHostReviewContent = () => {
 </div>
 
 <AuthorBox />
-</main>
+</div>
 )
 }
 
@@ -2250,6 +2250,8 @@ const BlueHostReview = {
     "BlueHost review honest",
     "BlueHost real test results"
   ],
+  columnClass: "max-w-5xl mx-auto px-5 md:px-0",
+
   content: BlueHostReviewContent,
 }
 

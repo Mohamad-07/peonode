@@ -184,7 +184,7 @@ const HostArmadaContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -726,7 +726,7 @@ const HostArmadaContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -757,6 +757,8 @@ const hostarmadaReview = {
     "budget cloud hosting",
     "WordPress cloud hosting"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: HostArmadaContent,
 };
 

@@ -8,7 +8,7 @@ import AffiliateLink from "@/components/AffiliateLink";
 
 const WindowsHostingContent = () => {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
 
       {/* Top Image Section */}
       <section className="container mx-auto max-w-6xl px-4 pt-10">
@@ -1780,7 +1780,7 @@ const WindowsHostingContent = () => {
   </div>
 </div>
       </section>
-    </main>
+    </div>
   );
 };
 
@@ -1823,6 +1823,8 @@ const windowsHosting = {
     "microsoft hosting providers",
     "windows web hosting"
   ],
+  columnClass: "max-w-6xl mx-auto px-4",
+
   content: WindowsHostingContent,
 };
 

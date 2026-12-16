@@ -162,7 +162,7 @@ const WebCentralContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -787,7 +787,7 @@ const WebCentralContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -835,6 +835,8 @@ const webcentralReview = {
     "webcentral discount code",
     "webcentral hosting discounts",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: WebCentralContent,
 };
 

@@ -138,7 +138,7 @@ const JumpLinks = () => (
 );
 
 const PaymentGatewaysUsContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
 
     <section className="relative flex w-full items-center justify-center overflow-hidden bg-slate-950 text-white">
@@ -649,7 +649,7 @@ const PaymentGatewaysUsContent = () => (
         general information, not legal, tax, or financial advice.
       </p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

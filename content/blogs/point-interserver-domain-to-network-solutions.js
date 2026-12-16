@@ -28,7 +28,7 @@ const quickSummaryPoints = [
 
 const InterserverToNetworkSolutionsContent = () => {
   return (
-    <main>
+    <div>
       {/* Cover Section */}
       <section className="relative w-full h-72 md:h-96 flex items-center justify-center bg-gray-800 text-white">
         <img
@@ -231,7 +231,7 @@ const InterserverToNetworkSolutionsContent = () => {
           brand="interserver"
         />
       </section>
-    </main>
+    </div>
   )
 }
 
@@ -259,6 +259,8 @@ const interserverDomainBlog = {
     "Domain propagation guide",
     "InterServer to Network Solutions tutorial",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: InterserverToNetworkSolutionsContent,
 }
 

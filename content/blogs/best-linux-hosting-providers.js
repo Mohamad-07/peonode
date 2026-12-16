@@ -18,7 +18,7 @@ const LinuxHostingContent = () => {
   ];
 
   return (
-    <main className="bg-white">
+    <div className="bg-white">
 
       {/* Top Image Section */}
       <section className="container mx-auto max-w-6xl px-4 pt-10">
@@ -1180,7 +1180,7 @@ const LinuxHostingContent = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 };
 
@@ -1230,6 +1230,8 @@ const linuxHosting = {
     "linux hosting for developers",
     "linux hosting for businesses"
   ],
+  columnClass: "max-w-6xl mx-auto px-4",
+
   content: LinuxHostingContent,
 };
 

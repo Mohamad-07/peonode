@@ -2,8 +2,8 @@ import React from "react";
 
 const RatingBreakdown = ({ ratings = [] }) => {
   return (
-    <section className="w-full py-12 px-4 bg-gray-50">
-      <div className="max-w-4xl mx-auto">
+    <section className="w-full py-12 bg-gray-50">
+      <div>
         {/* Title */}
         <h2 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-8">
           Rating Breakdown

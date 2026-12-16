@@ -4,7 +4,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import QuickSummary from "@/components/QuickSummary";
 
 const StripeEntityContent = () => (
-  <main>
+  <div>
     <section className="relative flex h-64 items-center justify-center overflow-hidden bg-slate-950 text-white md:h-80">
       <img src="/blog-banner-1200x675.webp" alt="Business owner reviewing online payment and company setup options" className="absolute inset-0 h-full w-full object-cover opacity-40" />
       <div className="relative max-w-4xl px-6 text-center">
@@ -81,7 +81,7 @@ const StripeEntityContent = () => (
       <p className="text-sm text-slate-500">Reviewed November 12, 2026. Fees and policies change. This guide is educational information, not legal, tax, or financial advice.</p>
       <p className="text-base"><Link href="/services" className="text-emerald-800 underline">Explore PeoNode business services</Link> or <Link href="/contact" className="text-emerald-800 underline">ask a question</Link>.</p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {

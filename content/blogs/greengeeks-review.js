@@ -163,7 +163,7 @@ const GreenGeeksContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -966,7 +966,7 @@ const GreenGeeksContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -995,6 +995,8 @@ const greengeeksReview = {
     "WordPress green hosting",
     "GreenGeeks uptime"
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: GreenGeeksContent,
 };
 

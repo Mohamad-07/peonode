@@ -2,8 +2,8 @@ import React from "react"
 
 const KeyTakeaways = ({ points = [], title = "Key Takeaways" }) => {
   return (
-    <section className="mt-12 px-4">
-      <div className="relative rounded-xl p-[2px] max-w-4xl mx-auto bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 shadow-lg">
+    <section className="mt-12">
+      <div className="relative rounded-xl p-[2px] bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 shadow-lg">
         
         {/* Decorative Badge (now floats above border, bigger size) */}
         <div className="absolute -top-6 right-6 bg-gradient-to-r from-indigo-500 to-purple-500 text-white p-3 sm:p-4 rounded-full shadow-lg z-20">

@@ -35,7 +35,7 @@ const keyTakeaways = [
 
 const JetHostVsMissHostingContent = () => {
   return (
-    <main>
+    <div>
       {/* Cover Section with Breadcrumbs */}
       <section className="relative w-full h-48 sm:h-72 md:h-96 bg-gray-900">
       <img
@@ -321,7 +321,7 @@ const JetHostVsMissHostingContent = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   )
 }
 
@@ -349,6 +349,8 @@ const jetVsMissHosting = {
     "budget web hosting comparison",
     "jet hosting pricing",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: JetHostVsMissHostingContent,
 }
 

@@ -144,7 +144,7 @@ const InMotionContent = () => {
   ];
 
   return (
-    <main>
+    <div>
 
       <ReviewJsonLd />
 
@@ -606,7 +606,7 @@ const InMotionContent = () => {
           })
         }}
       />
-    </main>
+    </div>
   );
 };
 
@@ -641,6 +641,8 @@ const inmotionReview = {
     "inmotion hosting performance test",
     "inmotion hosting user reviews",
   ],
+  columnClass: "max-w-3xl mx-auto px-5 md:px-0",
+
   content: InMotionContent,
 };
 

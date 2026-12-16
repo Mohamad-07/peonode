@@ -479,7 +479,7 @@ const JumpLinks = () => (
 );
 
 const BestPaymentGatewaysAustraliaContent = () => (
-  <main>
+  <div>
     <FAQJsonLd />
     <ImagesJsonLd />
 
@@ -950,7 +950,7 @@ const BestPaymentGatewaysAustraliaContent = () => (
         advice. Verify all terms with the provider before applying.
       </p>
     </article>
-  </main>
+  </div>
 );
 
 const article = {
