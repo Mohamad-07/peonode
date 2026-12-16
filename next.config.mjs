@@ -27,12 +27,11 @@ const nextConfig = {
         destination: '/blogs',
         permanent: true,
       },
-      // Legacy uppercase slug -> lowercase canonical
-      {
-        source: '/blogs/JetHost-review-can-it-really-beat-bluehost-hostinger',
-        destination: '/blogs/jethost-review-can-it-really-beat-bluehost-hostinger',
-        permanent: true,
-      },
+      // NOTE: the legacy uppercase JetHost slug is NOT redirected here.
+      // next.config redirects match paths case-insensitively, so a rule whose
+      // destination equals its source modulo case becomes an infinite
+      // self-redirect (the canonical lowercase URL looped on 308). It is
+      // handled case-sensitively in middleware.js instead.
       // Renamed Kenya article -> new canonical slug
       {
         source: '/blogs/kenya-payment-gateway-options-small-business',
