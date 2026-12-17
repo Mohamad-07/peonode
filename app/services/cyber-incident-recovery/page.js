@@ -13,6 +13,18 @@ import RelatedLinks from "@/components/services/RelatedLinks";
 import SiblingNav from "@/components/services/SiblingNav";
 import ServiceCta from "@/components/services/ServiceCta";
 import ServiceSchema from "@/components/services/ServiceSchema";
+import {
+  SiFacebook,
+  SiGoogle,
+  SiGooglesearchconsole,
+  SiInstagram,
+  SiLinkedin,
+  SiMeta,
+  SiTiktok,
+  SiWhatsapp,
+  SiX,
+  SiYoutube,
+} from "react-icons/si";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -333,7 +345,7 @@ const CyberIncidentRecoveryPage = () => {
           ]}
           primaryCta={{ href: "/contact", label: "Report an Incident" }}
           secondaryCta={{ href: "#what-we-deliver", label: "See what we deliver" }}
-          visual="workflow"
+          visual="recovery"
         />
 
         <ProblemSection
@@ -388,6 +400,18 @@ const CyberIncidentRecoveryPage = () => {
           title="Where we work during a recovery"
           copy="Servers, platforms and account systems your business owns — accessed with your authorization and documented as we go."
           tone="dark"
+          logos={[
+            { name: "WhatsApp", Icon: SiWhatsapp },
+            { name: "Facebook", Icon: SiFacebook },
+            { name: "Instagram", Icon: SiInstagram },
+            { name: "LinkedIn", Icon: SiLinkedin },
+            { name: "X", Icon: SiX },
+            { name: "YouTube", Icon: SiYoutube },
+            { name: "TikTok", Icon: SiTiktok },
+            { name: "Meta", Icon: SiMeta },
+            { name: "Google", Icon: SiGoogle },
+            { name: "Search Console", Icon: SiGooglesearchconsole },
+          ]}
           groups={[
             {
               label: "Websites",

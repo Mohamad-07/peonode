@@ -1,4 +1,12 @@
 import { ArrowDown, ArrowRight, Search } from "lucide-react";
+import {
+  SiFacebook,
+  SiInstagram,
+  SiLinkedin,
+  SiWhatsapp,
+  SiX,
+  SiYoutube,
+} from "react-icons/si";
 
 /**
  * Category-specific hero diagrams for the service pages.
@@ -296,6 +304,52 @@ const MeasurementVisual = () => (
   </Panel>
 );
 
+/* ------------------------------------------------------------------ 07 */
+
+const recoveryPlatforms = [
+  { name: "WhatsApp", Icon: SiWhatsapp },
+  { name: "Facebook", Icon: SiFacebook },
+  { name: "Instagram", Icon: SiInstagram },
+  { name: "LinkedIn", Icon: SiLinkedin },
+  { name: "X", Icon: SiX },
+  { name: "YouTube", Icon: SiYoutube },
+];
+
+const RecoveryVisual = () => (
+  <Panel
+    caption="Cyber incident recovery"
+    note="Recovery runs in accounts you own, with a written record of every change."
+  >
+    <Node tone="red">Incident reported — site flagged or account locked</Node>
+    <DownArrow />
+    <Node>Contained: sessions revoked, site isolated</Node>
+    <div
+      className="flex items-center justify-center gap-2 py-1"
+      aria-hidden="true"
+    >
+      <ArrowRight className="h-4 w-4 rotate-90 text-brand-red" />
+    </div>
+    <div className="grid grid-cols-2 gap-2">
+      <Node>Malware removed, access reclaimed</Node>
+      <Node>Google warning cleared</Node>
+    </div>
+    <div className="mt-2">
+      <Node tone="muted">Verified — then hardened so it cannot repeat</Node>
+    </div>
+    <div className="mt-3 flex flex-wrap gap-1.5" aria-hidden="true">
+      {recoveryPlatforms.map(({ name, Icon }) => (
+        <span
+          key={name}
+          className="inline-flex items-center gap-1.5 rounded-full border border-brand-line bg-white px-2.5 py-1 text-[11px] text-brand-gray"
+        >
+          <Icon className="h-3.5 w-3.5 text-brand-red" />
+          {name}
+        </span>
+      ))}
+    </div>
+  </Panel>
+);
+
 /* ------------------------------------------------------------- directory */
 
 const areas = [
@@ -304,7 +358,7 @@ const areas = [
   "AI SEO",
   "Revenue Optimization",
   "Branding & Creative",
-  "Data Analytics",
+  "Cyber Incident Recovery",
 ];
 
 const DirectoryVisual = () => (
@@ -337,6 +391,7 @@ const variants = {
   journey: JourneyVisual,
   identity: IdentityVisual,
   measurement: MeasurementVisual,
+  recovery: RecoveryVisual,
   directory: DirectoryVisual,
 };
 

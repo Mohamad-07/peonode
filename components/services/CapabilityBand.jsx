@@ -54,7 +54,11 @@ const CapabilityBand = ({
             )}
 
             {groups.length > 0 && (
-              <div className="grid gap-4 sm:grid-cols-2">
+              <div
+                className={`grid gap-4 sm:grid-cols-2 ${
+                  logos.length > 0 ? "mt-4" : ""
+                }`}
+              >
                 {groups.map((group) => (
                   <div
                     key={group.label}
