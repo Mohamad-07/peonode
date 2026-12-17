@@ -1,11 +1,11 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  BarChart3,
   Bot,
   Megaphone,
   Palette,
   Radar,
+  ShieldAlert,
   Target,
 } from "lucide-react";
 import Reveal from "./Reveal";
@@ -147,17 +147,17 @@ const categories = [
   },
   {
     index: "06",
-    icon: BarChart3,
-    title: "Data Analytics & Intelligence",
-    href: "/services/data-analytics",
+    icon: ShieldAlert,
+    title: "Cyber Incident Recovery",
+    href: "/services/cyber-incident-recovery",
     description:
-      "Instrument everything you run so decisions rest on clean, connected data — every campaign, funnel, and automation feeding one picture.",
+      "Get back in control after a breach - hacked site cleanup, account and email recovery, Google warning removal, and hardening so it does not happen twice.",
     items: [
-      "Google Analytics 4",
-      "Google Tag Manager",
-      "Conversion Tracking",
-      "Marketing Attribution",
-      "Business Intelligence Dashboards",
+      "Website Hack Recovery",
+      "Social Media Account Recovery",
+      "Business Email Recovery",
+      "Google Warning Removal",
+      "Post-Incident Hardening",
     ],
     // Full-width split card: intro left, capabilities right.
     span: "lg:col-span-12",

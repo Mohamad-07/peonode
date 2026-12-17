@@ -12,7 +12,7 @@ const pages = [
   "ai-seo",
   "revenue-optimization",
   "branding-creative",
-  "data-analytics",
+  "cyber-incident-recovery",
 ];
 
 let problems = 0;

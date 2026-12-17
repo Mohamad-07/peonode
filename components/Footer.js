@@ -8,7 +8,7 @@ const serviceLinks = [
   { label: "AI SEO & Search Visibility", href: "/services/ai-seo" },
   { label: "Revenue & Conversion", href: "/services/revenue-optimization" },
   { label: "Branding & Creative", href: "/services/branding-creative" },
-  { label: "Data Analytics", href: "/services/data-analytics" },
+  { label: "Cyber Incident Recovery", href: "/services/cyber-incident-recovery" },
 ];
 
 const resourceLinks = [

@@ -21,8 +21,8 @@ const capabilities = [
   },
   {
     index: "06",
-    label: "Data Analytics & Intelligence",
-    href: "/services/data-analytics",
+    label: "Cyber Incident Recovery",
+    href: "/services/cyber-incident-recovery",
   },
 ];
 

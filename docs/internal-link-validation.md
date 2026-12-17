@@ -1,6 +1,6 @@
 # Internal Link Validation Report
 
-Generated: 2026-12-16T06:01:51.675Z
+Generated: 2026-12-17T08:08:52.173Z
 Routes known: 79
 Files scanned: 211
 
@@ -16,7 +16,7 @@ Files scanned: 211
 - app/services/ai-automation/page.js -> /contact (x2)
 - app/services/ai-seo/page.js -> /contact (x2)
 - app/services/branding-creative/page.js -> /contact (x2)
-- app/services/data-analytics/page.js -> /contact (x2)
+- app/services/cyber-incident-recovery/page.js -> /contact (x2)
 - app/services/performance-marketing/page.js -> /contact (x2)
 - app/services/revenue-optimization/page.js -> /contact (x2)
 - components/Footer.js -> /contact (x2)

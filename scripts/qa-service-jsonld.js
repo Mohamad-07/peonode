@@ -12,7 +12,7 @@ const pages = [
   "ai-seo",
   "revenue-optimization",
   "branding-creative",
-  "data-analytics",
+  "cyber-incident-recovery",
 ];
 
 const FORBIDDEN = /aggregateRating|"review"|priceRange|"offers"|"address"|openingHours|ratingValue/i;

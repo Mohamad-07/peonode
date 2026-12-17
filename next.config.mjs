@@ -32,6 +32,12 @@ const nextConfig = {
       // destination equals its source modulo case becomes an infinite
       // self-redirect (the canonical lowercase URL looped on 308). It is
       // handled case-sensitively in middleware.js instead.
+      // data-analytics service page retired -> replaced by cyber incident recovery
+      {
+        source: '/services/data-analytics',
+        destination: '/services/cyber-incident-recovery',
+        permanent: true,
+      },
       // Renamed Kenya article -> new canonical slug
       {
         source: '/blogs/kenya-payment-gateway-options-small-business',

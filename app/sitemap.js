@@ -16,7 +16,7 @@ export default function sitemap() {
     { path: '/services/ai-seo', changeFrequency: 'monthly', priority: 0.9 },
     { path: '/services/revenue-optimization', changeFrequency: 'monthly', priority: 0.9 },
     { path: '/services/branding-creative', changeFrequency: 'monthly', priority: 0.9 },
-    { path: '/services/data-analytics', changeFrequency: 'monthly', priority: 0.9 },
+    { path: '/services/cyber-incident-recovery', changeFrequency: 'monthly', priority: 0.9 },
     { path: '/portfolio', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/hosting', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/domain', changeFrequency: 'weekly', priority: 0.8 },
