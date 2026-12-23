@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { SERVICES } from "@/lib/services";
 
 /**
- * "Six service areas" directory section for the /services index — links to
+ * Service areas directory section for the /services index — links to
  * each dedicated service page. Kept distinct from the technical-fixes
  * sections below it so the index stays a navigational hub.
  */
@@ -15,7 +15,7 @@ const ServiceDirectory = () => {
           <div className="lg:col-span-4">
             <span className="eyebrow">Service areas</span>
             <h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-brand-ink sm:text-4xl">
-              Six ways we work with you
+              Ten ways we work with you
             </h2>
             <p className="mt-4 text-base leading-relaxed text-brand-gray">
               Each area has its own page — the full scope, the process we

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, MapPin, Phone, Send } from "lucide-react";
+import { Mail, MapPin, Send } from "lucide-react";
 
 const contactDetails = [
   {
@@ -14,12 +14,6 @@ const contactDetails = [
     label: "Email",
     value: "hello@peonode.com",
     href: "mailto:hello@peonode.com",
-  },
-  {
-    icon: Phone,
-    label: "Phone",
-    value: "+44 7360 506217",
-    href: "tel:+447360506217",
   },
 ];
 

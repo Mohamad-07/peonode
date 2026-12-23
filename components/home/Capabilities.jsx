@@ -3,10 +3,13 @@ import {
   ArrowRight,
   Bot,
   Megaphone,
-  Palette,
   Radar,
+  ShoppingCart,
+  ShieldCheck,
   ShieldAlert,
   Target,
+  Users,
+  Video,
 } from "lucide-react";
 import Reveal from "./Reveal";
 
@@ -120,33 +123,6 @@ const categories = [
   },
   {
     index: "05",
-    icon: Palette,
-    title: "Branding & Creative Solutions",
-    href: "/services/branding-creative",
-    description:
-      "Identity and creative that carry one message across every surface — from the logo to the scroll-stopping short-form video.",
-    items: [
-      "Brand Strategy & Identity",
-      "Graphic Design",
-      "Social Media Creatives",
-      "Short-Form Video Production",
-      "UI/UX Design",
-    ],
-    // White card with chip-style capabilities.
-    span: "lg:col-span-4",
-    card: "bg-white border border-brand-line hover:shadow-lift",
-    indexClass: "text-brand-red",
-    titleClass: "text-brand-ink",
-    descriptionClass: "text-brand-gray",
-    itemClass:
-      "rounded-lg border border-brand-line bg-brand-off px-3 py-1.5 text-sm text-brand-gray",
-    itemWrapperClass: "flex flex-wrap gap-2",
-    linkClass: "text-brand-red hover:text-brand-dark",
-    dividerClass: "border-brand-line",
-    iconClass: "bg-brand-off text-brand-red border border-brand-line",
-  },
-  {
-    index: "06",
     icon: ShieldAlert,
     title: "Cyber Incident Recovery",
     href: "/services/cyber-incident-recovery",
@@ -171,6 +147,98 @@ const categories = [
     dividerClass: "border-brand-line",
     iconClass: "bg-brand-off text-brand-red",
     split: true,
+  },
+  {
+    index: "06",
+    icon: ShoppingCart,
+    title: "Conversion & E-Commerce Growth",
+    href: "/services/conversion-ecommerce-growth",
+    description:
+      "Turn existing traffic into customers with stronger landing pages, cleaner checkouts and e-commerce journeys built for action.",
+    items: ["Landing Page & Funnel CRO", "Shopify & WooCommerce", "Payment Gateways", "Checkout Fixes", "Fast Startup Websites"],
+    span: "lg:col-span-6",
+    card: "bg-white border border-brand-line hover:shadow-lift",
+    indexClass: "text-brand-red",
+    titleClass: "text-brand-ink",
+    descriptionClass: "text-brand-gray",
+    itemClass: "flex items-start gap-2.5 text-sm text-brand-gray before:h-1.5 before:w-1.5 before:mt-1.5 before:shrink-0 before:rounded-full before:bg-brand-red",
+    linkClass: "text-brand-red hover:text-brand-dark",
+    dividerClass: "border-brand-line",
+    iconClass: "bg-brand-off text-brand-red border border-brand-line",
+  },
+  {
+    index: "07",
+    icon: Users,
+    title: "Community & Reddit/Forum Growth",
+    href: "/services/community-reddit-growth",
+    description:
+      "Build credible brand presence through authentic participation, useful answers and relevant third-party discussions.",
+    items: ["Reddit & Subreddit Seeding", "Quora Authority Answers", "Third-Party Placements", "Brand Mention Monitoring"],
+    span: "lg:col-span-6",
+    card: "bg-brand-off border border-brand-line hover:shadow-lift",
+    indexClass: "text-brand-gray",
+    titleClass: "text-brand-ink",
+    descriptionClass: "text-brand-gray",
+    itemClass: "flex items-start gap-2.5 text-sm text-brand-gray before:h-1.5 before:w-1.5 before:mt-1.5 before:shrink-0 before:rounded-full before:bg-brand-red",
+    linkClass: "text-brand-red hover:text-brand-dark",
+    dividerClass: "border-brand-line",
+    iconClass: "bg-white text-brand-red border border-brand-line",
+  },
+  {
+    index: "08",
+    icon: Users,
+    title: "Micro-Influencer & Creator Seeding",
+    href: "/services/micro-influencer-creator-seeding",
+    description:
+      "Run relevant nano- and micro-creator campaigns that generate useful product awareness and adaptable user-generated content.",
+    items: ["Creator Discovery & Vetting", "Product Seeding", "Briefing & Deliverables", "Whitelisting & Spark Ads"],
+    span: "lg:col-span-4",
+    card: "bg-white border border-brand-line border-t-2 border-t-brand-red hover:shadow-lift",
+    indexClass: "text-brand-red",
+    titleClass: "text-brand-ink",
+    descriptionClass: "text-brand-gray",
+    itemClass: "flex items-start gap-2.5 text-sm text-brand-gray before:h-1.5 before:w-1.5 before:mt-1.5 before:shrink-0 before:rounded-full before:bg-brand-red",
+    linkClass: "text-brand-red hover:text-brand-dark",
+    dividerClass: "border-brand-line",
+    iconClass: "bg-brand-off text-brand-red",
+  },
+  {
+    index: "09",
+    icon: Video,
+    title: "AI Video & Ad Creative",
+    href: "/services/ai-video-ad-creative",
+    description:
+      "Produce more platform-native creative variations for testing, without the bottleneck of a traditional studio cycle.",
+    items: ["Product Video Ads", "Hook & Script Variations", "Static & Carousel Packs", "Localized Reels & TikToks"],
+    span: "lg:col-span-4",
+    card: "bg-brand-ink border border-white/10 text-white hover:border-white/25",
+    indexClass: "text-white/25",
+    titleClass: "text-white",
+    descriptionClass: "text-white/70",
+    itemClass: "rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-sm text-white/90",
+    itemWrapperClass: "flex flex-wrap gap-2",
+    linkClass: "text-white hover:text-white",
+    arrowClass: "group-hover:text-brand-red",
+    dividerClass: "border-white/10",
+    iconClass: "bg-white/10 text-brand-red",
+  },
+  {
+    index: "10",
+    icon: ShieldCheck,
+    title: "Website Security Hardening",
+    href: "/services/website-security-hardening",
+    description:
+      "Reduce common website and email risks with practical hardening, patch management, WAF protection and reliable backups.",
+    items: ["Security Hardening", "Cloudflare WAF", "Automated Backups", "DMARC Protection"],
+    span: "lg:col-span-4",
+    card: "bg-white border border-brand-line hover:shadow-lift",
+    indexClass: "text-brand-red",
+    titleClass: "text-brand-ink",
+    descriptionClass: "text-brand-gray",
+    itemClass: "flex items-start gap-2.5 text-sm text-brand-gray before:h-1.5 before:w-1.5 before:mt-1.5 before:shrink-0 before:rounded-full before:bg-brand-red",
+    linkClass: "text-brand-red hover:text-brand-dark",
+    dividerClass: "border-brand-line",
+    iconClass: "bg-brand-off text-brand-red border border-brand-line",
   },
 ];
 
@@ -220,7 +288,7 @@ const Capabilities = () => {
           <div className="max-w-2xl">
             <span className="eyebrow">What we do</span>
             <h2 className="section-title mt-4">
-              Six capabilities, planned and executed by{" "}
+              Ten capabilities, planned and executed by{" "}
               <span className="text-brand-red">specialists</span>.
             </h2>
           </div>

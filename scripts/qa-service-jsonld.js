@@ -1,5 +1,5 @@
 /**
- * QA: validate JSON-LD on the six service pages in the production build.
+ * QA: validate JSON-LD on the service pages in the production build.
  * - every ld+json block must parse
  * - Service/FAQPage/BreadcrumbList blocks must not carry fabricated fields
  * - FAQPage question count must equal visible <details> count in the HTML
@@ -11,8 +11,12 @@ const pages = [
   "performance-marketing",
   "ai-seo",
   "revenue-optimization",
-  "branding-creative",
   "cyber-incident-recovery",
+  "conversion-ecommerce-growth",
+  "community-reddit-growth",
+  "micro-influencer-creator-seeding",
+  "ai-video-ad-creative",
+  "website-security-hardening",
 ];
 
 const FORBIDDEN = /aggregateRating|"review"|priceRange|"offers"|"address"|openingHours|ratingValue/i;

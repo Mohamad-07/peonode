@@ -3,7 +3,7 @@ import { ChevronRight } from "lucide-react";
 import ServiceVisual from "./ServiceVisuals";
 
 /**
- * Shared hero for the six service pages and the /services directory.
+ * Shared hero for the service pages and the /services directory.
  *
  * Server component. Breadcrumbs are plain links (no client JS); the
  * diagram is decorative markup — HTML/CSS, not SVG text — so labels stay

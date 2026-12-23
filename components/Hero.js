@@ -16,13 +16,33 @@ const capabilities = [
   },
   {
     index: "05",
-    label: "Branding & Creative Solutions",
-    href: "/services/branding-creative",
+    label: "Cyber Incident Recovery",
+    href: "/services/cyber-incident-recovery",
   },
   {
     index: "06",
-    label: "Cyber Incident Recovery",
-    href: "/services/cyber-incident-recovery",
+    label: "Conversion & E-Commerce Growth",
+    href: "/services/conversion-ecommerce-growth",
+  },
+  {
+    index: "07",
+    label: "Community & Reddit/Forum Growth",
+    href: "/services/community-reddit-growth",
+  },
+  {
+    index: "08",
+    label: "Micro-Influencer & Creator Seeding",
+    href: "/services/micro-influencer-creator-seeding",
+  },
+  {
+    index: "09",
+    label: "AI Video & Ad Creative Production",
+    href: "/services/ai-video-ad-creative",
+  },
+  {
+    index: "10",
+    label: "Website Security Hardening",
+    href: "/services/website-security-hardening",
   },
 ];
 
@@ -98,8 +118,8 @@ const HeroSection = () => {
             style={{ animationDelay: "310ms" }}
           >
             AI agents and automation, paid media, search visibility, conversion
-            systems, creative, and analytics — planned and executed by
-            specialists.
+            systems, creator campaigns, ad creative, security protection, and
+            recovery — planned and executed by specialists.
           </p>
         </div>
 

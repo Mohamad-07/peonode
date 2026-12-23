@@ -10,7 +10,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Services",
   description:
-    "Explore PeoNode service areas — AI & automation, performance marketing, AI SEO, revenue optimization, branding & creative and data analytics — plus technical audits and hosting optimization.",
+    "Explore PeoNode service areas — AI, performance marketing, AI SEO, conversion, community growth, creator seeding, ad creative and website security.",
   path: "/services",
   keywords: [
     "technical SEO audit",

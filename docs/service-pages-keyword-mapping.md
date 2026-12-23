@@ -13,7 +13,7 @@ Companion audit notes live in `docs/internal-link-validation.md`.
 - **International:** natural international English, no "best #1 agency"
   phrasing, no claims of physical offices outside Pakistan.
 - **Verified business facts used:** office in Rawalpindi (Bahria Town Phase 7),
-  hello@peonode.com, +44 7360 506217, founders named on `/about`, six
+  hello@peonode.com, founders named on `/about`, ten
   capability areas as published on the homepage. No invented metrics,
   testimonials, certifications, or pricing.
 
@@ -79,21 +79,6 @@ Positioning: **Turn More Website Visitors Into Qualified Leads and Customers**
 | Intent | Commercial — problem-aware buyers with existing traffic |
 | Cannibalization | None found. |
 
-### Page 5 — `/services/branding-creative`
-Positioning: **Build a Distinctive Brand and Creative Identity That Connects With Your Audience**
-
-| Field | Keywords |
-| --- | --- |
-| Primary | `brand identity design` |
-| Secondary | `branding agency`, `brand strategy services`, `graphic design services`, `social media design services`, `social media creative agency`, `short-form video production`, `UI UX design agency`, `website UI UX design` |
-| Long-tail | `brand identity for startup`, `social media design system`, `landing page UI UX design`, `short-form video for product launches` |
-| Pakistan | `branding agency Pakistan` |
-| International | `graphic design agency USA`, `branding agency UK` |
-| Questions | What is the difference between branding and graphic design? What is delivered in an identity project? How long does identity work take? Do you produce short-form video? (Concepts + production for short-form only; no studio/animation claims.) |
-| Entities | positioning, visual identity, logo, typography, color system, brand guidelines, design system, wireframe, prototype, Figma, creative direction |
-| Intent | Commercial investigation — evaluating taste, process and deliverables |
-| Cannibalization | `/portfolio` (real projects) supports this page; no blog competes on branding terms. |
-
 ### Page 6 — `/services/cyber-incident-recovery`
 Positioning: **Take Back Control After a Breach With Verified Website, Account & Email Recovery**
 (Replaced `/services/data-analytics` on 2026-12-17 — permanent redirect in `next.config.mjs`; research in `docs/cyber-incident-recovery-serp-research.md`.)
@@ -116,11 +101,11 @@ Positioning: **Take Back Control After a Breach With Verified Website, Account &
 - GEO/AEO educational queries are answered **on** `/services/ai-seo` (no new
   thin informational pages).
 - `/services` index stays navigational ("PeoNode services"); it links to all
-  six pages and keeps its technical-audits identity.
+  ten pages and keeps their distinct commercial identities.
 - Blog articles remain the home of informational queries; service pages link
   to them with descriptive anchors, never re-target their terms.
 - Homepage capability cards, hero capability index, and footer service column
-  link to the six pages (replacing placeholder `/services` links).
+  link to the ten pages (replacing placeholder `/services` links).
 
 ## 4. Confirmed internal links (per page)
 
@@ -128,9 +113,6 @@ All slugs below were verified against `content/blogs/index.js`, `app/free-tools`
 and `app/` routes before use — and re-verified by `scripts/validate-links.js`
 (0 broken links).
 
-| Target | ai-automation | performance-marketing | ai-seo | revenue-optimization | branding-creative | cyber-incident-recovery |
-| --- | --- | --- | --- | --- | --- | --- |
-| `/services` (directory) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Sibling service pages (SiblingNav) | all six | all six | all six | all six | all six | all six |
 | `/contact` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `/portfolio` | — | ✓ | — | — | ✓ | — |

@@ -1,5 +1,5 @@
 /**
- * QA: heading hierarchy and in-page anchor targets for the six service pages.
+ * QA: heading hierarchy and in-page anchor targets for the service pages.
  * - exactly one <h1> per page
  * - no skipped heading levels (h1→h2→h3→h4)
  * - every href="#anchor" has a matching id on the page
@@ -11,8 +11,12 @@ const pages = [
   "performance-marketing",
   "ai-seo",
   "revenue-optimization",
-  "branding-creative",
   "cyber-incident-recovery",
+  "conversion-ecommerce-growth",
+  "community-reddit-growth",
+  "micro-influencer-creator-seeding",
+  "ai-video-ad-creative",
+  "website-security-hardening",
 ];
 
 let problems = 0;

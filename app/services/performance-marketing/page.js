@@ -277,6 +277,16 @@ const faqs = [
 
 const relatedLinks = [
   {
+    href: "/services/conversion-ecommerce-growth",
+    label: "Conversion and e-commerce growth",
+    note: "Improve the landing pages and checkout experience behind the advertising traffic.",
+  },
+  {
+    href: "/services/micro-influencer-creator-seeding",
+    label: "Micro-influencer and creator seeding",
+    note: "Create usable creator content that can become a consistent paid-social test library.",
+  },
+  {
     href: "/blogs/virtual-dollar-cards-pakistan",
     label: "Funding Meta ads from Pakistan",
     note: "Our guide to virtual dollar cards and the payment checks Pakistani advertisers face.",

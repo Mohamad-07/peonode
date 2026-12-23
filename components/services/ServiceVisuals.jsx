@@ -357,13 +357,17 @@ const areas = [
   "Performance Marketing",
   "AI SEO",
   "Revenue Optimization",
-  "Branding & Creative",
   "Cyber Incident Recovery",
+  "E-Commerce Growth",
+  "Community Growth",
+  "Creator Seeding",
+  "Ad Creative",
+  "Website Security",
 ];
 
 const DirectoryVisual = () => (
   <Panel
-    caption="Six service areas"
+    caption="Service areas"
     note="Each area has its own page, process, and deliverables — start where your problem is."
   >
     <div className="grid grid-cols-2 gap-2">

@@ -38,6 +38,12 @@ const nextConfig = {
         destination: '/services/cyber-incident-recovery',
         permanent: true,
       },
+      // Branding & Creative page retired; preserve the old URL as a service-hub redirect.
+      {
+        source: '/services/branding-creative',
+        destination: '/services',
+        permanent: true,
+      },
       // Renamed Kenya article -> new canonical slug
       {
         source: '/blogs/kenya-payment-gateway-options-small-business',

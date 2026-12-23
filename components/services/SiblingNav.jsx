@@ -3,7 +3,7 @@ import { SERVICES } from "@/lib/services";
 
 /**
  * Cross-links to the other service pages. Strong internal-linking surface:
- * every service page links to all six (current one marked) plus the hub.
+ * every service page links to all registered areas (current one marked) plus the hub.
  */
 const SiblingNav = ({ current }) => {
   return (

@@ -1,9 +1,6 @@
-import React from "react";
 import Link from "next/link";
 
 const CourseText = () => {
-    const whatsappNumber = '447360506217'; 
-        const message = encodeURIComponent('Hello, I would like to know more about your courses.'); 
     return (
         <>
         
@@ -22,7 +19,7 @@ const CourseText = () => {
                         <li><strong>IBAN:</strong> PK38BKIP0312800027550001</li>
                     </ul>
                     <p className="mt-4 text-gray-700">
-                        To confirm your <strong>payment</strong>, send the payment screenshot on whatsApp to <strong></strong>.
+                        To confirm your <strong>payment</strong>, send the payment screenshot to <a className="font-semibold text-blue-600 underline" href="mailto:hello@peonode.com">hello@peonode.com</a>.
                     </p>
                 </div>
 
@@ -41,7 +38,7 @@ const CourseText = () => {
 
                 <div className="mt-8">
                     <Link
-                        href={`https://wa.me/${whatsappNumber}?text=${message}`}
+                        href="/contact"
                         className="px-6 py-2 bg-gradient-to-r from-purple-400 to-blue-500 text-white rounded-full hover:shadow-lg transition"
                     >
                         Lets Connect

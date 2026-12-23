@@ -1,7 +1,7 @@
 /**
  * Industry use cases — "grid" renders cards, "rows" renders an
  * editorial industry → application list. Pages pick the variant that
- * suits their content so the six pages do not read identically.
+ * suits their content so the service pages do not read identically.
  */
 const UseCases = ({ eyebrow, title, copy, cases = [], variant = "grid" }) => {
   if (!cases.length) return null;

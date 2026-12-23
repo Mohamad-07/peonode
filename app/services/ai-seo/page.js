@@ -265,6 +265,11 @@ const faqs = [
 
 const relatedLinks = [
   {
+    href: "/services/community-reddit-growth",
+    label: "Community and Reddit growth",
+    note: "Support broader search visibility with authentic third-party participation and credible brand mentions.",
+  },
+  {
     href: "/blogs/website-speed-seo-rankings-guide",
     label: "How page speed affects rankings",
     note: "Core Web Vitals explained, and why performance remains a ranking input.",

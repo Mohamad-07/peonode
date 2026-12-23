@@ -1,8 +1,8 @@
 # Internal Link Validation Report
 
-Generated: 2026-12-17T10:25:40.915Z
-Routes known: 79
-Files scanned: 211
+Generated: 2026-12-22T12:55:07.529Z
+Routes known: 83
+Files scanned: 215
 
 ## Broken internal links (0)
 
@@ -10,15 +10,19 @@ Files scanned: 211
 
 ## Trailing-slash links (0)
 
-## Duplicate links within a file (29)
+## Duplicate links within a file (33)
 - app/free-tools/ai-image-detector/page.jsx -> /free-tools (x2)
 - app/free-tools/page.jsx -> /free-tools/hosting-recommender (x2)
 - app/services/ai-automation/page.js -> /contact (x2)
 - app/services/ai-seo/page.js -> /contact (x2)
-- app/services/branding-creative/page.js -> /contact (x2)
+- app/services/ai-video-ad-creative/page.js -> /contact (x2)
+- app/services/community-reddit-growth/page.js -> /contact (x2)
+- app/services/conversion-ecommerce-growth/page.js -> /contact (x2)
 - app/services/cyber-incident-recovery/page.js -> /contact (x2)
+- app/services/micro-influencer-creator-seeding/page.js -> /contact (x2)
 - app/services/performance-marketing/page.js -> /contact (x2)
 - app/services/revenue-optimization/page.js -> /contact (x2)
+- app/services/website-security-hardening/page.js -> /contact (x2)
 - components/Footer.js -> /contact (x2)
 - components/Header.js -> /contact (x2)
 - content/blogs/best-payment-gateway-woocommerce-pakistan.js -> /blogs/payment-gateway-in-pakistan (x3)

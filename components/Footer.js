@@ -7,8 +7,12 @@ const serviceLinks = [
   { label: "Performance Marketing", href: "/services/performance-marketing" },
   { label: "AI SEO & Search Visibility", href: "/services/ai-seo" },
   { label: "Revenue & Conversion", href: "/services/revenue-optimization" },
-  { label: "Branding & Creative", href: "/services/branding-creative" },
   { label: "Cyber Incident Recovery", href: "/services/cyber-incident-recovery" },
+  { label: "Conversion & E-Commerce", href: "/services/conversion-ecommerce-growth" },
+  { label: "Community & Reddit Growth", href: "/services/community-reddit-growth" },
+  { label: "Creator Seeding", href: "/services/micro-influencer-creator-seeding" },
+  { label: "AI Video & Ad Creative", href: "/services/ai-video-ad-creative" },
+  { label: "Website Security Hardening", href: "/services/website-security-hardening" },
 ];
 
 const resourceLinks = [
@@ -28,7 +32,6 @@ const companyLinks = [
 
 const contactLinks = [
   { label: "hello@peonode.com", href: "mailto:hello@peonode.com" },
-  { label: "+44 7360 506217", href: "tel:+447360506217" },
   { label: "Bahria Town Phase 7, Rawalpindi", href: "/contact" },
 ];
 

@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Teams from "@/components/Teams";
 import PageHero from "@/components/PageHero";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -28,12 +28,6 @@ const contactCards = [
     title: "Email us",
     value: "hello@peonode.com",
     href: "mailto:hello@peonode.com",
-  },
-  {
-    icon: Phone,
-    title: "Call us",
-    value: "+44 7360 506217",
-    href: "tel:+447360506217",
   },
 ];
 
